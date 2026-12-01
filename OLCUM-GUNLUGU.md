@@ -121,3 +121,10 @@ Kıyas: 3 Ekim ölçümü (haftalık) ve 22 Eylül başlangıcı. Sitede 3 Ekim'
 **Okuma:** Trafik 3 haftada 4-5 kat arttı, ağırlıkla Instagram'dan (organik bir kaynak değil, doğrudan bio bağlantısı). Google'dan gelen küçük ama gerçek: 13 ziyaretçi, ilk hizmet sorgusu, anahtar teslim stüdyoda 4 tıklama. Görüşme talebi hâlâ sıfır; ziyaret görüşmeye dönmüyor. Sonraki ölçüm: 24 Kasım.
 
 **27 Ekim notu:** Semih bu ay müşterilere bağlantı/yorum mesajı **göndermedi** (kendisi söyledi). Asistan mesajları hazırladı: `~/Desktop/musteri-mesajlari.md` (A grubu: 5 kişiden Google yorumu; B grubu: bir hafta sonra "Video: Fennix Medya" bağlantısı). Google yorum bağlantısı: `https://g.page/r/CTu_ksa2qglbEBM/review` (İşletme Profili → Yorum isteme; 27 Ekim'de doğrulandı). 24 Kasım ölçümünde bakılacak: dış bağlantı sayısı, Google yorum sayısı.
+
+## 2026-12-02 — İLK YAPAY ZEKÂ KAYNAKLI MÜŞTERİ
+
+Semih'in bildirimi (sesli mesaj, 2 Aralık 2026): bir müşteri Fennix Medya'yı **bir yapay zekâ asistanına sorarak buldu** ve **aylık üretim paketini (30.000 ₺) satın aldı.** Sitenin hedeflediği tam dönüşüm: soğuk bir yabancı → görüşme → aylık paket.
+- Hangi asistan (ChatGPT / Perplexity / Gemini / Google AI Modu / Copilot) ve hangi soru: henüz bilinmiyor — Semih'e sorulacak; GEO çalışmasının yönünü belirleyen en değerli veri bu.
+- Bağlam: 24 Eylül'de Perplexity 5 soruda 0/5; 3 Ekim'de "Fennix Medya kimdir?" sorusunda siteyi bulmaya başladı. Müşteri muhtemelen bu iki ay arasında görünürlüğün oturmasıyla geldi.
+- Karar: ağırlık GEO'ya kayıyor. Araştırma ve rapor: `GEO-RAPORU.md`.
