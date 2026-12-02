@@ -74,6 +74,10 @@ const FAQS: Faq[] = [
     a: "Kendi işini Instagram'da anlatmak isteyen ama kamera karşısında rahat olmayan ya da bununla uğraşacak vakti olmayan işletme sahipleri ve kişisel markalar için. Metni önceden hazırlıyoruz, sette kendi tonunuzu bulana kadar birlikte çalışıyoruz.",
   },
   {
+    q: "Kamera karşısında rahat değilim, yine de çekebilir miyiz?",
+    a: "Evet, işimin asıl kısmı bu. Dört yıl tiyatro oyunculuğu ve yaratıcı drama liderliği geçmişim var; sette donduğunuz yerde devreye girerim. Metin çekimden önce hazır olur, ne söyleyeceğinizi bilerek gelirsiniz; kendi tonunuzu bulana kadar birlikte tekrar ederiz.",
+  },
+  {
     q: "Ödemeyi ne zaman yapıyorum, sözleşme var mı?",
     a: "Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum. Yıllık sözleşme yok; aydan aya devam ediyoruz.",
   },
