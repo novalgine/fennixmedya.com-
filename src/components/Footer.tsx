@@ -117,6 +117,7 @@ const Footer = () => {
         <div className="mt-10 pt-6 border-t border-border/30 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground/70">
             © {new Date().getFullYear()} Fennix Medya. Tüm hakları saklıdır.
+            <span className="block mt-1">Semih Hasanoğlu · Şahıs şirketi</span>
           </p>
           <div className="flex items-center gap-4 flex-wrap justify-center">
             <Link

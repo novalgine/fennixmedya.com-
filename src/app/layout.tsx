@@ -93,6 +93,7 @@ export default function RootLayout({
               logo: "https://fennixmedya.com/apple-icon",
               description: "İstanbul'da işletmeler ve kişisel markalar için Instagram Reels, TikTok ve YouTube Shorts'a dikey video çekiyorum; metin, çekim ve kurgu tek elden. Aylık üretim 30.000 ₺'den başlıyor. Kurumsal tanıtım filmi ve anahtar teslim stüdyo kurulumu da yapıyorum.",
               url: "https://fennixmedya.com",
+              legalName: "Semih Hasanoğlu (şahıs şirketi)",
               telephone: "+905467407084",
               areaServed: { "@type": "City", name: "İstanbul" },
               address: { "@type": "PostalAddress", addressLocality: "İstanbul", addressCountry: "TR" },

@@ -45,7 +45,7 @@ budur — "tek kişi" bir eksiklik değil, ürünün kendisi.
 - **Teslim:** Kurgu ertesi gün başlar, videolar bittikçe sırayla teslim edilir — ay sonu
   toplu teslim yok.
 - **Ödeme:** İlk çekim gününün sonunda, ayın tamamı için alınır.
-- **Revizyon, fatura, haklar (Semih, 3 Aralık 2026):** Video başına 2 revizyon hakkı. Şirket üzerinden fatura kesilir. Videoların kullanım hakkı müşteride.
+- **Revizyon, fatura, haklar (Semih, 3 Aralık 2026):** Video başına 2 revizyon hakkı. Şirket üzerinden fatura kesilir. Videoların kullanım hakkı müşteride. Ham görüntü istenirse Drive'a yüklenir (log çekim — renk işlemi gerekir). Yasal yapı: Semih Hasanoğlu şahıs şirketi.
 - **Randevu:** Cal.com gömülü widget (`WizardShell`). Form gönderimleri Web3Forms üzerinden. Akış 22-23 Eylül 2026'da uçtan uca test edildi: sihirbaz → form → takvim çalışıyor.
 - **Ölçüm:** Vercel Analytics (çerezsiz) + GA4 `G-VY99XYWRS0` + Meta Pixel (ikisi çerez onaylı); tek giriş `src/lib/track.ts`. Olaylar: wizard_open, booking_success, form_submit, pdf_download, video_play, telefon/WhatsApp/e-posta tıklamaları.
 - **Sette kullanılan ekipman:** Sony FX30, Tamron 17–70mm, DJI RS4 Gimbal, tripod,

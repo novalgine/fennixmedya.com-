@@ -14,6 +14,8 @@
 - Revizyon: her video için 2 revizyon hakkı
 - Fatura: şirket üzerinden fatura kesilir
 - Kullanım hakkı: teslim edilen videoların kullanım hakkı müşteriye aittir
+- Ham görüntü: istenirse Drive'a yüklenir (log formatında çekildiği için renk işlemi gerekir)
+- Yasal yapı: Semih Hasanoğlu şahıs şirketi
 - Ekipman: Sony FX30, Tamron 17-70mm, DJI RS4 gimbal, Rode Wireless GO II
 - İletişim: 15 dakikalık ücretsiz görüşme — https://fennixmedya.com/#basvuru
 

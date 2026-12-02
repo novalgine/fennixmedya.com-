@@ -82,6 +82,10 @@ const FAQS: Faq[] = [
     a: "Evet, şirketim üzerinden fatura kesiyorum. Teslim ettiğim videoların kullanım hakkı sizde; kendi hesaplarınızda, reklamlarınızda ve sitenizde dilediğiniz gibi kullanabilirsiniz.",
   },
   {
+    q: "Ham görüntüleri de teslim ediyor musunuz?",
+    a: "İsterseniz ham görüntüleri Drive'a yüklerim. Yalnız log formatında çekiyorum: renk işlenmeden görüntü soluk ve düz görünür, bu yüzden ham kayıtları kullanabilmek için renk düzeltmesi bilen birinin kurgulaması gerekir. Teslim ettiğim videolar ise renk ve kurgusu bitmiş, paylaşıma hazır hâlde gelir.",
+  },
+  {
     q: "Kamera karşısında rahat değilim, yine de çekebilir miyiz?",
     a: "Evet, işimin asıl kısmı bu. Dört yıl tiyatro oyunculuğu ve yaratıcı drama liderliği geçmişim var; sette donduğunuz yerde devreye girerim. Metin çekimden önce hazır olur, ne söyleyeceğinizi bilerek gelirsiniz; kendi tonunuzu bulana kadar birlikte tekrar ederiz.",
   },
