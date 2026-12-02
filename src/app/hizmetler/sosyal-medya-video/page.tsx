@@ -74,6 +74,14 @@ const FAQS: Faq[] = [
     a: "Kendi işini Instagram'da anlatmak isteyen ama kamera karşısında rahat olmayan ya da bununla uğraşacak vakti olmayan işletme sahipleri ve kişisel markalar için. Metni önceden hazırlıyoruz, sette kendi tonunuzu bulana kadar birlikte çalışıyoruz.",
   },
   {
+    q: "Videoyu beğenmezsem ne oluyor? Revizyon hakkım var mı?",
+    a: "Her video için iki revizyon hakkınız var: kurgu, ritim, renk, altyazı gibi aşamalarda. Videoları ay sonunu beklemeden bittikçe gönderdiğim için geri bildiriminizi erken alır, sonraki videolarda da uygularım.",
+  },
+  {
+    q: "Fatura kesiyor musunuz? Videoların kullanım hakkı kimde?",
+    a: "Evet, şirketim üzerinden fatura kesiyorum. Teslim ettiğim videoların kullanım hakkı sizde; kendi hesaplarınızda, reklamlarınızda ve sitenizde dilediğiniz gibi kullanabilirsiniz.",
+  },
+  {
     q: "Kamera karşısında rahat değilim, yine de çekebilir miyiz?",
     a: "Evet, işimin asıl kısmı bu. Dört yıl tiyatro oyunculuğu ve yaratıcı drama liderliği geçmişim var; sette donduğunuz yerde devreye girerim. Metin çekimden önce hazır olur, ne söyleyeceğinizi bilerek gelirsiniz; kendi tonunuzu bulana kadar birlikte tekrar ederiz.",
   },

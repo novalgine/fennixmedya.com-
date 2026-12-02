@@ -11,6 +11,9 @@
 - Kimlerle çalışır: tek bir sektöre bağlı değil — kendi işini Instagram'da göstermek isteyen işletme sahipleri ve kişisel markalar. Bugüne kadar: diş hekimleri, veteriner klinikleri, beslenme uzmanları, koçlar ve danışmanlar, kuyumcu, ev tekstili ve içecek markaları, tiyatro oyunları
 - Ayırt edici yan: kamera önü koçluğu — dört yıl tiyatro oyunculuğu ve yaratıcı drama liderliği geçmişi, kamera karşısında donan kişiyi kendi doğal tonuna getirmek için kullanılır
 - Teslim: kurgu ertesi gün başlar, videolar bittikçe sırayla teslim edilir
+- Revizyon: her video için 2 revizyon hakkı
+- Fatura: şirket üzerinden fatura kesilir
+- Kullanım hakkı: teslim edilen videoların kullanım hakkı müşteriye aittir
 - Ekipman: Sony FX30, Tamron 17-70mm, DJI RS4 gimbal, Rode Wireless GO II
 - İletişim: 15 dakikalık ücretsiz görüşme — https://fennixmedya.com/#basvuru
 

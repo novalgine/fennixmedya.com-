@@ -23,7 +23,7 @@ const faqs = [
     },
     {
         question: "Çekilen videoları ya beğenmezsem? Revizyon hakkım var mı?",
-        answer: "Teslim ettiğim içeriğin içinize sinmesi benim kırmızı çizgim. Kurgu, ritim, renk, altyazı gibi post-prodüksiyon aşamalarında revizyon hakkınız var. Videoları ay sonunu bekletmeden bittikçe teslim ettiğim için geri bildirimi erken alır, sonraki videolarda uygularım.",
+        answer: "Teslim ettiğim içeriğin içinize sinmesi benim kırmızı çizgim. Her video için iki revizyon hakkınız var: kurgu, ritim, renk, altyazı gibi post-prodüksiyon aşamalarında. Videoları ay sonunu bekletmeden bittikçe teslim ettiğim için geri bildirimi erken alır, sonraki videolarda uygularım.",
     },
     {
         question: "Sadece video düzenleme (kurgu) hizmeti veriyor musunuz? Videoyu ben çekip yollasam?",
