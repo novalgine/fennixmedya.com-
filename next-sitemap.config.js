@@ -33,6 +33,8 @@ module.exports = {
       changefreq = 'daily';
     } else if (path === '/hizmetler' || path.startsWith('/hizmetler/')) {
       priority = 0.9;
+    } else if (path === '/fiyatlar') {
+      priority = 0.9;
     } else if (path === '/portfolyo') {
       priority = 0.8;
     } else if (path.startsWith('/blog/') && path !== '/blog') {

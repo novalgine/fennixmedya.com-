@@ -14,11 +14,13 @@ const navLinks = [
     children: [
       { label: "Sosyal Medya Video", href: "/hizmetler/sosyal-medya-video" },
       { label: "Klinikler için Video", href: "/hizmetler/sosyal-medya-video/klinikler" },
+      { label: "Koçlar ve Eğitmenler için", href: "/hizmetler/sosyal-medya-video/koclar-ve-egitmenler" },
       { label: "Kurumsal Tanıtım Filmi", href: "/hizmetler/kurumsal-tanitim-filmi" },
       { label: "Anahtar Teslim Stüdyo", href: "/hizmetler/anahtar-teslim-studyo" },
     ],
   },
   { label: "Portfolyo", href: "/portfolyo" },
+  { label: "Fiyatlar", href: "/fiyatlar" },
   { label: "Blog", href: "/blog" },
   { label: "Hakkımda", href: "/hakkimizda" },
 ];

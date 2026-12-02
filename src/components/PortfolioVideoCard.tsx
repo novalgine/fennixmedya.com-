@@ -65,6 +65,10 @@ export default function PortfolioVideoCard({ project, isVertical }: { project: P
         {project.subtitle && (
           <p className="mt-1 text-sm text-muted-foreground">{project.subtitle}</p>
         )}
+        {/* Yapay zekâ tarayıcıları videoyu izleyemez, metni okur — açıklama görünür durur */}
+        <p className="mt-3 text-xs leading-relaxed text-muted-foreground/70">
+          {project.description} Çekim ve kurgu: Semih Hasanoğlu.
+        </p>
       </div>
     </div>
   );

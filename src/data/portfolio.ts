@@ -281,7 +281,7 @@ export const portfolioData: PortfolioItem[] = [
     id: "umay",
     sector: "klinik",
     uploadDate: "2026-05-29",
-    description: "Ayzıt Umay için çekilen dikey sosyal medya marka videosu.",
+    description: "Diş hekimi ve ressam Ayzıt Umay için çekilen dikey sosyal medya marka videosu. Bu iş için üç ay boyunca Ankara'ya gidip geldim.",
     title: "Dt. Ayzıt Umay",
     subtitle: "Diş hekimi ve ressam",
     category: "Sosyal Medya",

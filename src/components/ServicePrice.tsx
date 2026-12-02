@@ -50,9 +50,9 @@ export default function ServicePrice({
           </div>
         </div>
         <p className="mt-6 text-muted-foreground">
-          Sosyal medya ve reklam yönetimini de üstlenmemi isterseniz{" "}
-          <Link href="/#fiyat" className="text-primary hover:underline">
-            diğer paketlere bakabilirsiniz
+          Ne dahil, ne dahil değil, revizyon, fatura ve diğer paketler:{" "}
+          <Link href="/fiyatlar" className="text-primary hover:underline">
+            tüm fiyat ayrıntıları
           </Link>
           .
         </p>

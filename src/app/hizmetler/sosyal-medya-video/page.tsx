@@ -198,18 +198,21 @@ export default function SosyalMedyaVideoPage() {
                 klinikte olur. Bir diş hekimi ve iki veteriner kliniğiyle yaptığım işler orada.
               </p>
             </Link>
-            <div className="card-surface p-6 md:p-8 border-dashed">
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">
-                Diğer sektörler
+            <Link
+              href="/hizmetler/sosyal-medya-video/koclar-ve-egitmenler"
+              className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
+            >
+              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary mb-3">
+                Koçlar ve eğitmenler
               </p>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2">
-                Koç, eğitmen, butik marka, tiyatro
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                Koç, eğitmen ve danışmanlar için →
               </h3>
               <p className="text-muted-foreground">
-                Bunlar için ayrı sayfa henüz yok; işler yukarıda ve portfolyoda. Görüşmede
-                sektörünüze göre konuşuruz.
+                Konular size en çok sorulan sorulardan çıkar, sette karşınızda bir dinleyici olur.
+                Butik marka, kafe ya da tiyatroysanız işler yukarıda ve portfolyoda.
               </p>
-            </div>
+            </Link>
           </div>
         </div>
       </section>

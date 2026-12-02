@@ -11,6 +11,8 @@ const STATIC_PATHS = [
   '/hizmetler',
   '/hizmetler/sosyal-medya-video',
   '/hizmetler/sosyal-medya-video/klinikler',
+  '/hizmetler/sosyal-medya-video/koclar-ve-egitmenler',
+  '/fiyatlar',
   '/hizmetler/kurumsal-tanitim-filmi',
   '/hizmetler/anahtar-teslim-studyo',
 ];
