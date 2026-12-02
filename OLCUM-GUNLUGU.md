@@ -127,4 +127,18 @@ Kıyas: 3 Ekim ölçümü (haftalık) ve 22 Eylül başlangıcı. Sitede 3 Ekim'
 Semih'in bildirimi (sesli mesaj, 2 Aralık 2026): bir müşteri Fennix Medya'yı **bir yapay zekâ asistanına sorarak buldu** ve **aylık üretim paketini (30.000 ₺) satın aldı.** Sitenin hedeflediği tam dönüşüm: soğuk bir yabancı → görüşme → aylık paket.
 - Hangi asistan (ChatGPT / Perplexity / Gemini / Google AI Modu / Copilot) ve hangi soru: henüz bilinmiyor — Semih'e sorulacak; GEO çalışmasının yönünü belirleyen en değerli veri bu.
 - Bağlam: 24 Eylül'de Perplexity 5 soruda 0/5; 3 Ekim'de "Fennix Medya kimdir?" sorusunda siteyi bulmaya başladı. Müşteri muhtemelen bu iki ay arasında görünürlüğün oturmasıyla geldi.
-- Karar: ağırlık GEO'ya kayıyor. Araştırma ve rapor: `GEO-RAPORU.md`.
+- Karar: ağırlık GEO'ya kayıyor. Araştırma ve rapor: `GEO-RAPORU.md` (2 Aralık 2026).
+
+## 2026-12-02 — GEO site işleri yayında + yapay zekâ başlangıç ölçümü
+
+**Yayına alınan (commit 3670a2e):** forma isteğe bağlı "Beni nereden buldunuz?" (+ yapay zekâ seçilirse "Ne sormuştunuz?"); her form e-postasına ilk giriş kaynağı / utm_source; llms.txt düzeltmeleri (ödeme cümlesi, kanıtsız "birkaç ayda sonuç" kaldırıldı, genel kitle); sosyal medya video sayfasında başlığa aylık fiyat, ilk paragraf doğrudan cevap, "Kimler için uygun?" ve "Ödeme/sözleşme" soruları; fiyatlarda "2 Aralık 2026 itibarıyla güncel"; ana sayfa SSS cevapları artık JavaScript'siz HTML'de (önceden kapalı akordeonda, botlar okuyamıyordu); şema açıklaması ve priceRange TL. Rapor: `GEO-RAPORU.md`. Semih'e hazır metinler: `~/Desktop/hazir-metinler-geo.md`.
+
+**ChatGPT başlangıç ölçümü (oturumsuz, 2 Aralık, her soru 1 deneme — anonim kullanımda cevaplar 40–90 sn sürdüğü için 3 tekrar bu ay yapılamadı):**
+- "İstanbul'da Instagram Reels çekimi yapan biri… aylık… Kimi önerirsin?" → **yok** (2 deneme). Önerilen: Yusuf Enes İnce (5,0 / 84 yorum), FG Prodüksiyon (sitede 6 Reels 24.000 TL+KDV), Asar Agency (55.000 TL), BHR Media (20.000/25.000 TL).
+- "Kendi işim için… kamera karşısında rahat değilim. İstanbul'da kimi önerirsin?" → **yok**. İlk öneri Tasarlart Studio (prompter + çekimde birebir yönlendirme vurgusu), FG Prodüksiyon. Not: bu soru tam Fennix'in ayırt edici yanı; rakip bunu sayfasında açıkça yazdığı için seçiliyor.
+- "İstanbul'da dikey video / Reels prodüksiyonu yapan bir ajans öner." → **yok**. buvidyo (4,5 / yalnızca 4 yorum + marka referansları), SAVT, Staze Media.
+- "Fennix Medya kimdir…" (aynı gün sabah) → **doğru anlatım**, kaynak site.
+- "Fennix Medya güvenilir mi, kimlerle çalışmış?" → **doğru**, tüm müşteri listesi ve **"Aralık 2026 itibarıyla" fiyatları** aktarıyor (yeni tarih satırı aynı gün okundu). Zayıf nokta olarak açıkça yazdı: **"Bağımsız müşteri yorumları: yetersiz teyit"**, ticari sicil doğrulanmadı. Okura sormasını önerdiği sorular: referans müşteri iletişimi, **sözleşme ve fatura**, **video telif/kullanım hakları**, iş beklentiyi karşılamazsa çözüm.
+- Ölçülemedi: fiyat sorusu ve "videograf öner" sorusu (cevap zaman aşımı).
+
+**Okuma:** Marka sorularında site tam çalışıyor. Kategori sorularında 0/4. Öne çıkanların ortak noktası: Google yorumu (4 yorum bile yetiyor), sitede rakamlı paket, ayırt edici yanın sayfada açık yazılması. Sonraki ölçüm: Ocak 2027'nin ilk iş günü, aynı sorular.
