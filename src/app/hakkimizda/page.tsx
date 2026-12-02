@@ -165,6 +165,12 @@ export default function HakkimdaPage() {
                   üretimin bir parçası.
                 </p>
                 <p>
+                  Radyo, Televizyon ve Sinema bölümünden 2020&apos;de mezun oldum. Okurken iki yaz
+                  boyunca Sarıyer&apos;de İstanbul Film Prodüksiyon&apos;da (IFP) prodüksiyon
+                  asistanı olarak kalabalık reklam setlerinde çalıştım. Mezuniyetten sonra farklı
+                  ajanslarda çalıştım, ardından kendi işimi kurdum.
+                </p>
+                <p>
                   Bugün markalar, girişimler ve bireysel üreticiler için video çekiyorum. Fikirden
                   metne, çekimden kurguya kadar sürecin tamamında varım.
                 </p>
