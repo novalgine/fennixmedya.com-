@@ -44,7 +44,7 @@ export default function HakkimdaPage() {
             "https://www.linkedin.com/in/semih-hasano%C4%9Flu-abaa28137/",
           ],
           url: "https://fennixmedya.com/hakkimizda",
-          alumniOf: { "@type": "CollegeOrUniversity", name: "Radyo, Televizyon ve Sinema" },
+          alumniOf: { "@type": "CollegeOrUniversity", name: "Erciyes Üniversitesi", department: { "@type": "Organization", name: "Radyo, Televizyon ve Sinema" } },
           knowsAbout: ["Video prodüksiyon", "Yönetmenlik", "Oyunculuk", "Yaratıcı drama", "Kurgu"],
           address: { "@type": "PostalAddress", addressLocality: "İstanbul", addressCountry: "TR" },
         }}
@@ -165,7 +165,7 @@ export default function HakkimdaPage() {
                   üretimin bir parçası.
                 </p>
                 <p>
-                  Radyo, Televizyon ve Sinema bölümünden 2020&apos;de mezun oldum. Okurken iki yaz
+                  Erciyes Üniversitesi Radyo, Televizyon ve Sinema bölümünden 2020&apos;de mezun oldum. Okurken iki yaz
                   boyunca Sarıyer&apos;de İstanbul Film Prodüksiyon&apos;da (IFP) prodüksiyon
                   asistanı olarak kalabalık reklam setlerinde çalıştım. Mezuniyetten sonra farklı
                   ajanslarda çalıştım, ardından kendi işimi kurdum.
