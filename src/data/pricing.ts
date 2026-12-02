@@ -48,7 +48,21 @@ export const packages: Package[] = [
   },
 ];
 
+/**
+ * Fiyatların en son doğrulandığı tarih (ISO). Yalnızca fiyat ya da paket içeriği gerçekten
+ * değiştiğinde veya Semih yeniden teyit ettiğinde güncellenir — süs olsun diye ilerletilmez.
+ * Yapay zekâ asistanları tarihli fiyatı daha güvenilir buluyor (GEO raporu, 2 Aralık 2026).
+ */
+export const PRICES_CHECKED = "2026-12-02";
+const pricesCheckedTr = new Date(PRICES_CHECKED).toLocaleDateString("tr-TR", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "Europe/Istanbul",
+});
+
 export const pricingNotes = [
   "Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.",
   "Drone çekimi pakete dahil değil; günlük ayrı kalem olarak fiyatlandırıyorum.",
+  `Fiyatlar ${pricesCheckedTr} itibarıyla güncel.`,
 ];

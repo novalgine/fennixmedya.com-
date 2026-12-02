@@ -6,6 +6,7 @@ import { Analytics } from "@vercel/analytics/next";
 import FacebookPixel from "@/components/FacebookPixel";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { track } from "@/lib/track";
+import { captureAttribution } from "@/lib/attribution";
 
 /**
  * Sitenin tüm ölçümü tek yerde: Vercel Analytics (çerezsiz), GA4 ve Meta Pixel
@@ -14,6 +15,7 @@ import { track } from "@/lib/track";
 export default function SiteAnalytics() {
   useEffect(() => {
     window.trackEvent = track;
+    captureAttribution();
   }, []);
 
   return (

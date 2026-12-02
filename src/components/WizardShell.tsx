@@ -25,6 +25,15 @@ function resolve<T, A>(v: T | ((a: A) => T), a: A): T {
   return typeof v === "function" ? (v as (a: A) => T)(a) : v;
 }
 
+const NEREDEN_AI = "Yapay zekâ asistanı (ChatGPT, Gemini…)";
+const NEREDEN_SECENEKLERI = [
+  "Google araması",
+  NEREDEN_AI,
+  "Instagram",
+  "Tanıdık tavsiyesi",
+  "Diğer",
+];
+
 export default function WizardShell<A extends ContactFields>({
   config,
   open,
@@ -43,6 +52,9 @@ export default function WizardShell<A extends ContactFields>({
   const [answers, setAnswers] = useState<A>(config.initialAnswers);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
+  // "Beni nereden buldunuz?" — isteğe bağlı; yapay zekâ seçilirse soru kutusu açılır
+  const [nereden, setNereden] = useState("");
+  const [aiSoru, setAiSoru] = useState("");
   const advanceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -91,10 +103,13 @@ export default function WizardShell<A extends ContactFields>({
       subject: config.submit.subject(answers),
       from_name: config.submit.fromName,
       ...config.submit.mapPayload(answers),
+      "Beni nereden buldu": nereden || "belirtmedi",
+      ...(nereden === NEREDEN_AI && aiSoru.trim() ? { "Yapay zekâya ne sormuş": aiSoru.trim() } : {}),
     });
 
     setIsSubmitting(false);
     if (result.ok) {
+      if (nereden) track("lead_source", { kaynak: nereden, form: config.id });
       setStepIdx(calIdx);
     } else {
       setError(result.error);
@@ -264,6 +279,41 @@ export default function WizardShell<A extends ContactFields>({
                     placeholder="05XX XXX XX XX"
                   />
                 </div>
+
+                <div>
+                  <label htmlFor={fieldId("nereden")} className="text-sm font-medium text-foreground/70 mb-1 block">
+                    Beni nereden buldunuz? <span className="text-foreground/40">(isteğe bağlı)</span>
+                  </label>
+                  <select
+                    id={fieldId("nereden")}
+                    value={nereden}
+                    onChange={(e) => setNereden(e.target.value)}
+                    className="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 text-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                  >
+                    <option value="">Seçin</option>
+                    {NEREDEN_SECENEKLERI.map((o) => (
+                      <option key={o} value={o}>
+                        {o}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                {nereden === NEREDEN_AI && (
+                  <div>
+                    <label htmlFor={fieldId("aisoru")} className="text-sm font-medium text-foreground/70 mb-1 block">
+                      Ne sormuştunuz? <span className="text-foreground/40">(hatırladığınız kadarıyla)</span>
+                    </label>
+                    <textarea
+                      id={fieldId("aisoru")}
+                      rows={2}
+                      maxLength={500}
+                      value={aiSoru}
+                      onChange={(e) => setAiSoru(e.target.value)}
+                      className="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 text-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                      placeholder="Örn. İstanbul'da Reels çekecek birini önerir misin?"
+                    />
+                  </div>
+                )}
 
                 <div className="flex items-start gap-3 mt-4 mb-2">
                   <div className="flex items-center h-5">

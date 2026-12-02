@@ -1,4 +1,5 @@
 import { track } from "@/lib/track";
+import { attributionFields } from "@/lib/attribution";
 
 const ENDPOINT = "https://api.web3forms.com/submit";
 // NEXT_PUBLIC_ → build sırasında inline edilir; Vercel env'inde tanımlı olmalı
@@ -16,7 +17,7 @@ export async function submitLead(
     const res = await fetch(ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ access_key: ACCESS_KEY, ...payload }),
+      body: JSON.stringify({ access_key: ACCESS_KEY, ...payload, ...attributionFields() }),
     });
     const data = await res.json();
     if (res.ok && data.success) {

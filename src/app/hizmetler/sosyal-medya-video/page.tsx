@@ -9,7 +9,7 @@ import OtherServices from "@/components/OtherServices";
 import ServiceWorks from "@/components/ServiceWorks";
 import ServicePrice from "@/components/ServicePrice";
 import TestimonialsStrip from "@/components/TestimonialsStrip";
-import { packages } from "@/data/pricing";
+import { packages, PRICES_CHECKED } from "@/data/pricing";
 
 // Fiyat tek kaynaktan: data/pricing.ts
 const AYLIK = packages.find((p) => p.id === "aylik")!;
@@ -17,14 +17,16 @@ const AYLIK = packages.find((p) => p.id === "aylik")!;
 const OZET =
   `İstanbul'da Instagram Reels, TikTok ve YouTube Shorts için dikey video çekimi. Ayda iki çekim günü, sekiz video; metin yazımından kurguya kadar tek elden. Aylık ${AYLIK.price}'den başlar.`;
 
+const TITLE = `Reels ve Sosyal Medya Video Çekimi İstanbul · Aylık ${AYLIK.price}'den`;
+
 export const metadata: Metadata = {
-  title: "Reels ve Sosyal Medya Video Çekimi · İstanbul",
+  title: TITLE,
   description: OZET,
   alternates: { canonical: "https://fennixmedya.com/hizmetler/sosyal-medya-video" },
   openGraph: {
     type: "website",
     url: "https://fennixmedya.com/hizmetler/sosyal-medya-video",
-    title: "Reels ve Sosyal Medya Video Çekimi · İstanbul",
+    title: TITLE,
     description: OZET,
     siteName: "Fennix Medya",
     locale: "tr_TR",
@@ -65,7 +67,15 @@ const FAQS: Faq[] = [
   },
   {
     q: "Hangi sektörlerle çalıştınız?",
-    a: "Diş hekimi, veteriner klinikleri, beslenme uzmanı, kuyumcu, ev tekstili ve içecek markaları, tiyatro oyunları. İşlerin bir kısmı bu sayfada, tamamı portfolyoda duruyor.",
+    a: "Tek bir sektöre bağlı değilim. Bugüne kadar kafe, veteriner kliniği, diş hekimi, beslenme uzmanı, şan eğitmeni, matematik koçu, storytelling eğitmeni, spor kulübü, kuyumcu, çanta ve ev tekstili markaları, içecek markası ve tiyatro oyunlarıyla çalıştım. İşlerin bir kısmı bu sayfada, tamamı portfolyoda duruyor.",
+  },
+  {
+    q: "Kimler için uygun?",
+    a: "Kendi işini Instagram'da anlatmak isteyen ama kamera karşısında rahat olmayan ya da bununla uğraşacak vakti olmayan işletme sahipleri ve kişisel markalar için. Metni önceden hazırlıyoruz, sette kendi tonunuzu bulana kadar birlikte çalışıyoruz.",
+  },
+  {
+    q: "Ödemeyi ne zaman yapıyorum, sözleşme var mı?",
+    a: "Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum. Yıllık sözleşme yok; aydan aya devam ediyoruz.",
   },
   {
     q: "Bir çekim gününde kaç video çıkıyor?",
@@ -111,6 +121,7 @@ export default function SosyalMedyaVideoPage() {
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
             description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            validFrom: PRICES_CHECKED,
           },
         }}
       />
@@ -122,8 +133,12 @@ export default function SosyalMedyaVideoPage() {
         intro={
           <>
             <p>
-              Reels, TikTok ve Shorts için dikey video çekiyorum. Sizden istediğim tek şey,
-              belirlediğimiz gün ve saatte sette olmak.
+              İstanbul'da işletmeler ve kişisel markalar için Reels, TikTok ve Shorts'a dikey
+              video çekiyorum. Aylık üretim {AYLIK.price}'den başlıyor: ayda iki çekim günü, sekiz
+              video; metin, çekim, kurgu ve kamera önü koçluğu dahil.
+            </p>
+            <p>
+              Sizden istediğim tek şey, belirlediğimiz gün ve saatte sette olmak.
             </p>
             <p>
               Metni önceden yazarız, çekimde kamera karşısında sizi yalnız bırakmam, ertesi gün kurguya başlarım. Aradaki her adım bende.
@@ -188,12 +203,8 @@ export default function SosyalMedyaVideoPage() {
         steps={STEPS}
         note={
           <>
-            Klinik ya da hekimseniz{" "}
-            <Link href="/hizmetler/sosyal-medya-video/klinikler" className="text-primary hover:underline">
-              klinikler için ayrı bir sayfa
-            </Link>{" "}
-            var. Bu hizmet aylık düzenli çalışma üzerine kurulu — sosyal medyada kalıcı sonuç, düzenli
-            üretimle birkaç ay içinde geliyor. Tek seferlik bir video ihtiyacınız varsa da
+            Bu hizmet aylık düzenli çalışma üzerine kurulu — sosyal medyada sonuç tek videoyla değil,
+            düzenli üretimle geliyor. Tek seferlik bir video ihtiyacınız varsa da
             konuşabiliriz, kapsamına göre fiyatlandırıyorum.
           </>
         }

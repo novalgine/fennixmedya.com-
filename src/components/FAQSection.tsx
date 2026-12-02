@@ -1,10 +1,5 @@
 "use client";
-import {
-    Accordion,
-    AccordionContent,
-    AccordionItem,
-    AccordionTrigger,
-} from "@/components/ui/accordion";
+import { ChevronDown } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import SectionHeading from "@/components/SectionHeading";
@@ -36,7 +31,7 @@ const faqs = [
     },
     {
         question: "Hangi sektördeki markaları kabul ediyorsunuz?",
-        answer: "Klinikler, doktorlar, koçlar, danışmanlar, tiyatrolar, butik ve kurumsal markalar ana çalışma alanım. Kimlerle çalışmadığımı da sayfada açıkça yazdım — okumanızı öneririm.",
+        answer: "Tek bir sektöre bağlı değilim: işini Instagram'da göstermek isteyen işletme sahipleri ve kişisel markalarla çalışıyorum — kafeler, klinikler, koçlar ve eğitmenler, danışmanlar, butik markalar, tiyatrolar. Kimlerle çalışmadığımı da sayfada açıkça yazdım — okumanızı öneririm.",
     }
 ];
 
@@ -70,22 +65,24 @@ const FAQSection = () => {
                 </Reveal>
 
                 <Reveal delay={120} className="card-surface p-6 md:p-10 shadow-2xl">
-                    <Accordion type="single" collapsible className="w-full space-y-4">
-                            {faqs.map((faq, index) => (
-                                <AccordionItem
-                                    key={index}
-                                    value={`item-${index}`}
-                                    className="border border-border/40 bg-card rounded-xl px-6 data-[state=open]:border-gold/40 data-[state=open]:shadow-lg data-[state=open]:shadow-gold/5 transition-all duration-300"
+                    {/* Yerel <details>: cevaplar kapalıyken de sayfanın HTML'inde durur — JavaScript
+                        çalıştırmayan yapay zekâ tarayıcıları da okuyabilsin (GEO, 2 Aralık 2026). */}
+                    <div className="w-full space-y-4">
+                            {faqs.map((faq) => (
+                                <details
+                                    key={faq.question}
+                                    className="group border border-border/40 bg-card rounded-xl px-6 open:border-gold/40 open:shadow-lg open:shadow-gold/5 transition-all duration-300"
                                 >
-                                    <AccordionTrigger className="font-heading font-bold text-lg md:text-xl text-left hover:text-primary transition-colors py-5 [&[data-state=open]]:text-primary">
+                                    <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading font-bold text-lg md:text-xl text-left hover:text-primary transition-colors group-open:text-primary [&::-webkit-details-marker]:hidden">
                                         {faq.question}
-                                    </AccordionTrigger>
-                                    <AccordionContent className="text-muted-foreground text-base md:text-lg leading-relaxed pb-6">
+                                        <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden />
+                                    </summary>
+                                    <p className="text-muted-foreground text-base md:text-lg leading-relaxed pb-6">
                                         {faq.answer}
-                                    </AccordionContent>
-                                </AccordionItem>
+                                    </p>
+                                </details>
                             ))}
-                    </Accordion>
+                    </div>
                 </Reveal>
             </div></div>
         </section>
