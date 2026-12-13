@@ -215,7 +215,11 @@ export default function FiyatlarPage() {
               <Link href="/hizmetler/sosyal-medya-video" className="text-primary hover:underline">
                 sosyal medya video sayfasında
               </Link>{" "}
-              anlattım; teslim ettiğim işler{" "}
+              anlattım; teklifleri karşılaştırırken sorulacak soruları{" "}
+              <Link href="/blog/aylik-reels-cekimi-fiyati-neye-bakilir" className="text-primary hover:underline">
+                bu yazıda
+              </Link>{" "}
+              topladım; teslim ettiğim işler{" "}
               <Link href="/portfolyo" className="text-primary hover:underline">
                 portfolyoda
               </Link>
