@@ -32,7 +32,7 @@ export default function BlogPost() {
         <TldrSummary
           points={[
             "Tek bir 45-60 dakikalık podcast veya röportaj çekiminden, 30+ ayrı içerik parçası üretilebilir: kısa videolar, blog yazıları, sosyal medya görselleri ve podcast bölümleri.",
-            "Bu stratejinin adı 'Content Repurposing' (içerik yeniden kullanımı) ve 2026'da en verimli içerik üretim modelidir — birim içerik maliyetini %80'e kadar düşürür.",
+            "Bu stratejinin adı 'Content Repurposing' (içerik yeniden kullanımı) ve 2026'da en verimli içerik üretim modelidir — tek çekimden çok sayıda içerik çıktığı için birim içerik maliyeti düşer.",
             "İş akışı: Uzun form çekim → Ana video (YouTube) → 5-8 kısa klip (Reels/TikTok/Shorts) → Ses dosyası (Podcast) → Blog yazısı (SEO) → Alıntı görselleri (LinkedIn/Twitter).",
             "Ben de benzer bir düzenle çalışıyorum: ayda iki çekim günü, aylık 8 video — kurguya ertesi gün başlarım, videoları bittikçe teslim ederim."
           ]}

@@ -75,7 +75,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">Aşama 3: Güven ve Yeniden Pazarlama (Bottom of Funnel - BOFU)</h2>
           <p>
-            MOFU aşamasında VSL videonuzu izleyenlerin bir kısmı formu dolduracaktır. Ancak büyük bir çoğunluk hala kararsızdır; fiyattan çekinirler, &quot;Acaba bu sistem bende de işe yarar mı?&quot; derler ve sayfayı kapatırlar. High-ticket satışların %80&apos;i işte tam da bu sayfayı kapatan insanlara yapılan &quot;Yeniden Pazarlama (Retargeting)&quot; kampanyaları ile gelir.
+            MOFU aşamasında VSL videonuzu izleyenlerin bir kısmı formu dolduracaktır. Ancak büyük bir çoğunluk hala kararsızdır; fiyattan çekinirler, &quot;Acaba bu sistem bende de işe yarar mı?&quot; derler ve sayfayı kapatırlar. High-ticket satışların önemli bir kısmı işte tam da bu sayfayı kapatan insanlara yapılan &quot;Yeniden Pazarlama (Retargeting)&quot; kampanyaları ile gelir.
           </p>
           <ul className="space-y-3">
             <li><strong>Video Formatı:</strong> Sadece sitenize daha önce girmiş (piksel ile izlenen) kişilere gösterilen özel reklam videoları.</li>

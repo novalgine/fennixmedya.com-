@@ -51,7 +51,7 @@ export default function BlogPost() {
             "Prompter, doğru kullanıldığında doğal ve profesyonel konuşmanın en büyük destekçisidir.",
             "Beden dili ve el hareketleri, söyledikleriniz kadar — hatta daha fazla — mesaj taşır.",
             "Nefes teknikleri ve ses kontrolü, kamera önünde otorite kurmanın temelidir.",
-            "Çekim günü öncesi hazırlık ritüelleri, gerginliği %80 oranında azaltır.",
+            "Çekim günü öncesi hazırlık ritüelleri, gerginliği belirgin biçimde azaltır.",
             "Mükemmeliyetçiliği bırakın — samimiyet, kusursuz sunumdan her zaman daha etkilidir.",
           ]}
         />
@@ -62,7 +62,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            Bu durumu yaşıyorsanız yalnız değilsiniz. Yapılan araştırmalara göre insanların %75&apos;i kamera karşısında ciddi bir gerginlik hissediyor. Bu, glossophobia (konuşma korkusu) ile benzer mekanizmalara sahip, evrimsel bir savunma tepkisidir.
+            Bu durumu yaşıyorsanız yalnız değilsiniz. İnsanların büyük bir kısmı kamera karşısında ciddi bir gerginlik hissediyor. Bu, glossophobia (konuşma korkusu) ile benzer mekanizmalara sahip, evrimsel bir savunma tepkisidir.
           </p>
 
           <p>
@@ -90,7 +90,7 @@ export default function BlogPost() {
           <h2>2. Beden Dili ve Eller</h2>
 
           <p>
-            İletişimin %55&apos;i beden dilinden, %38&apos;i ses tonundan, yalnızca %7&apos;si kelimelerden oluşur — bu, UCLA&apos;nın ünlü Mehrabian araştırmasının sonucudur. Kamera önünde <strong>ne söylediğiniz kadar, nasıl durduğunuz da önemlidir.</strong>
+            İzleyici sizi yalnızca kelimelerinizden değil, ses tonunuzdan ve beden dilinizden de okur. Kamera önünde <strong>ne söylediğiniz kadar, nasıl durduğunuz da önemlidir.</strong>
           </p>
 
           <p>

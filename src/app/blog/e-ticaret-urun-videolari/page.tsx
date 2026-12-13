@@ -31,7 +31,7 @@ export default function BlogPost() {
 
         <TldrSummary
           points={[
-            "Ürün sayfasında video bulunan e-ticaret siteleri, videosuz sitelere göre ortalama %84 daha yüksek dönüşüm oranına sahip (Wyzowl, 2026).",
+            "Ürün sayfasındaki video, müşterinin elle dokunamadığı ürünü görmesinin en yakın yolu; fotoğrafın anlatamadığı boyutu, dokuyu ve kullanımı gösterir.",
             "En etkili e-ticaret video formatları: 360° ürün dönüşü, 'unboxing' deneyimi, kullanım demonstrasyonu ve müşteri referans videoları.",
             "Videolu ürün sayfaları, kullanıcıların sayfada kalma süresini 2.6 kat artırıyor — bu hem SEO sıralamasını hem de satın alma kararını doğrudan etkiliyor.",
             "Shoppable video (alışveriş yapılabilir video) 2026'da e-ticaretin en hızlı büyüyen trendi — TikTok Shop ve Instagram Shopping entegrasyonlarıyla izleyiciler videonun içinden direkt satın alabiliyor."
@@ -40,7 +40,7 @@ export default function BlogPost() {
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">
-            Bir e-ticaret sitesinde müşteri, ürünü eline alıp inceleyemez, kumaşına dokunamaz, boyutunu karşılaştıramaz. Bu fiziksel eksikliği en iyi telafi eden şey fotoğraf değil, videodur. Araştırmalar gösteriyor ki <strong>ürün videosuna sahip sayfalar, fotoğraf-only sayfalara göre %84 daha fazla satış</strong> yapıyor. Peki bu videoları nasıl çekmelisiniz?
+            Bir e-ticaret sitesinde müşteri, ürünü eline alıp inceleyemez, kumaşına dokunamaz, boyutunu karşılaştıramaz. Bu fiziksel eksikliği en iyi telafi eden şey fotoğraf değil, videodur. Video, ürünün <strong>elde nasıl durduğunu, nasıl hareket ettiğini ve nasıl kullanıldığını</strong> gösterebiliyor. Peki bu videoları nasıl çekmelisiniz?
           </p>
           <p>
             Bu rehberde, <strong className="text-foreground">e-ticaret ürün videolarının türlerini, çekim tekniklerini ve hangi platformda nasıl kullanılacağını</strong> uygulamalı örneklerle anlatıyoruz.
@@ -48,7 +48,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">1. E-Ticarette Video Neden Bu Kadar Etkili?</h2>
           <p>
-            İnsan beyni, görsel bilgiyi metin bilgisine göre <strong className="text-foreground">60.000 kat daha hızlı</strong> işler. Bir e-ticaret müşterisi ürün sayfasında ortalama 8-15 saniye geçirir. Bu sürede onu ikna etmeniz gerekiyor. Fotoğraflar statik ve sınırlıyken, video birden fazla duyuya hitap eder:
+            Bir e-ticaret müşterisi ürün sayfasında <strong className="text-foreground">kısa bir süre</strong> geçirir ve bu sürede onu ikna etmeniz gerekiyor. Fotoğraflar statik ve sınırlıyken, video birden fazla duyuya hitap eder:
           </p>
           <ul className="space-y-3">
             <li><strong>Boyut ve ölçek algısı:</strong> Video, ürünün gerçek boyutunu kavratır. Bir saatin bilekte nasıl göründüğü, bir çantanın omuzda nasıl durduğu ancak videoyla anlaşılır.</li>
@@ -61,7 +61,7 @@ export default function BlogPost() {
 
           <h3 className="text-2xl mt-8 mb-4">A. 360° Ürün Dönüş Videosu</h3>
           <p>
-            Ürünün döner tabla üzerinde 360 derece görüntülendiği, genellikle beyaz veya nötr arka plan önünde çekilen video. E-ticaret siteleri için en temel ve en etkili format. <strong className="text-foreground">İade oranlarını %25-50 arasında azalttığı</strong> kanıtlanmıştır çünkü müşteri ürünü her açıdan görerek satın alır.
+            Ürünün döner tabla üzerinde 360 derece görüntülendiği, genellikle beyaz veya nötr arka plan önünde çekilen video. E-ticaret siteleri için en temel ve en etkili format. Müşteri ürünü <strong className="text-foreground">her açıdan görerek</strong> satın aldığı için beklentisi ile gelen ürün arasındaki fark azalır.
           </p>
 
           <h3 className="text-2xl mt-8 mb-4">B. Unboxing / Kutu Açılış Videosu</h3>
@@ -103,7 +103,7 @@ export default function BlogPost() {
             2026&apos;da en büyük e-ticaret trendi, <strong className="text-foreground">&quot;alışveriş yapılabilir video&quot; (shoppable video)</strong> formatıdır. TikTok Shop, Instagram Shopping ve YouTube Shopping entegrasyonları sayesinde izleyiciler, videoyu izlerken doğrudan ürün sayfasına gidebiliyor veya sepete ekleyebiliyor.
           </p>
           <p>
-            Shoppable video&apos;nun gücü rakamlarda gizli: TikTok Shop üzerinden yapılan satışlar 2025&apos;ten 2026&apos;ya %180 artış gösterdi. Bu, videonun artık sadece bir pazarlama aracı değil, doğrudan bir satış kanalı olduğu anlamına geliyor.
+            Shoppable video&apos;da izleyici videodan çıkmadan ürüne ulaşabiliyor. Bu, videonun artık sadece bir pazarlama aracı değil, doğrudan bir satış kanalı olduğu anlamına geliyor.
           </p>
 
           <h2 className="text-3xl mt-12 mb-6">5. Video SEO: E-Ticaret Sayfalarında Video Optimizasyonu</h2>

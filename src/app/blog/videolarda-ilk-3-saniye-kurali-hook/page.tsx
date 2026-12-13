@@ -56,7 +56,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">2. Görsel Hook Nedir ve Nasıl Kurgulanır?</h2>
           <p>
-            Kullanıcı videonun sesini açmamış olsa bile (ki %85&apos;i sessiz izlemeye başlar), ekrandaki görüntü onu durdurmalıdır. Görsel kanca, videonun ilk 3 saniyesindeki görsel aksiyondur.
+            Kullanıcı videonun sesini açmamış olsa bile (ki çoğu kişi sessiz izlemeye başlar), ekrandaki görüntü onu durdurmalıdır. Görsel kanca, videonun ilk 3 saniyesindeki görsel aksiyondur.
           </p>
           <ul className="space-y-3">
             <li><strong>Hareketle Başlayın:</strong> Ekranda sabit durarak konuşmaya başlamayın. Yürüyerek kadraja girin, kameraya doğru elinizi uzatın, bir nesneyi ekrana yaklaştırın. İnsan gözü, evrimsel olarak ani harekete odaklanmaya programlıdır.</li>

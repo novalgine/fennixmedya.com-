@@ -214,7 +214,7 @@ export default function BlogPost1() {
             <li><strong className="text-foreground">Renk grading:</strong> Markanızın görsel kimliğine uygun bir renk tonu uygulayın.</li>
             <li><strong className="text-foreground">Ses düzenleme:</strong> Arka plan gürültüsünü temizleyin, ses seviyelerini normalleştirin.</li>
             <li><strong className="text-foreground">Müzik ve ses efektleri:</strong> Telif hakkı sorunsuz müzik kütüphanelerinden (Artlist, Epidemic Sound) seçim yapın.</li>
-            <li><strong className="text-foreground">Altyazı ekleme:</strong> Videoların %85&apos;i sessiz izleniyor. Otomatik altyazı oluşturan araçlar (CapCut, Descript) kullanın.</li>
+            <li><strong className="text-foreground">Altyazı ekleme:</strong> Videoların çoğu sessiz izleniyor. Otomatik altyazı oluşturan araçlar (CapCut, Descript) kullanın.</li>
             <li><strong className="text-foreground">Metin animasyonları:</strong> Önemli noktaları vurgulayan metin overlay&apos;ler ekleyin.</li>
           </ul>
 

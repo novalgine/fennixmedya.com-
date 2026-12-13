@@ -33,8 +33,8 @@ export default function BlogPost() {
           points={[
             "2026 algoritmaları izlenme süresi, tamamlama oranı ve paylaşma metriklerini beğeniden çok daha fazla önemsiyor.",
             "İlk 3 saniyedeki 'hook' (kanca) videonuzun keşfete düşüp düşmeyeceğini belirleyen en kritik faktör.",
-            "Orijinal ses ve yüze konuşma formatları, trend müzikli içeriklere göre %40'a kadar daha fazla organik erişim alıyor.",
-            "Hashtag stratejisi 2026'da tamamen değişti: Mikro-niş etiketler, genel etiketlerden 3 kat daha etkili."
+            "Orijinal ses ve yüze konuşma formatları, trend müzikli içeriklere göre izleyiciyi daha uzun tutuyor.",
+            "Hashtag stratejisi 2026'da tamamen değişti: Mikro-niş etiketler, genel etiketlerden daha işe yarıyor."
           ]}
         />
 
@@ -79,7 +79,7 @@ export default function BlogPost() {
             Etkili hook türleri şunlardır:
           </p>
           <ul className="space-y-3">
-            <li><strong>Şok edici istatistik:</strong> &quot;Türkiye&apos;deki markaların %78&apos;i video pazarlamaya bütçe ayırmıyor — ve sonra neden satış yapamıyoruz diye soruyor.&quot;</li>
+            <li><strong>Şaşırtan bir gözlem:</strong> &quot;Video pazarlamaya bütçe ayırmayan markalar, sonra neden satış yapamıyoruz diye soruyor.&quot;</li>
             <li><strong>Merak uyandıran soru:</strong> &quot;TikTok&apos;ta 1 milyon izlenme alan videonun sırrı ne biliyor musunuz?&quot;</li>
             <li><strong>Karşıt görüş (contrarian take):</strong> &quot;Herkes hashtag&apos;in önemli olduğunu söylüyor. Yanlış.&quot;</li>
             <li><strong>Görsel hareket:</strong> İlk karede aniden yakınlaşma (zoom-in), ürünü havaya atma veya beklenmedik bir mekân geçişi.</li>
@@ -90,7 +90,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">4. Kaydetme ve Paylaşma: Yeni Altın Metrikler</h2>
           <p>
-            Beğeniler (Like) artık eski önemini yitirdi. 2026 algoritması, içeriğinizin ne kadar <strong className="text-foreground">değerli</strong> olduğuna &quot;Kaydetme (Save)&quot; ve &quot;Mesajla Paylaşma (Share)&quot; oranlarına bakarak karar veriyor. Bu iki metrik, beğeniden 5-8 kat daha ağırlıklı değerlendiriliyor.
+            Beğeniler (Like) artık eski önemini yitirdi. 2026 algoritması, içeriğinizin ne kadar <strong className="text-foreground">değerli</strong> olduğuna &quot;Kaydetme (Save)&quot; ve &quot;Mesajla Paylaşma (Share)&quot; oranlarına bakarak karar veriyor. Bu iki metrik, beğeniden daha ağır basıyor.
           </p>
           <p>
             Neden mi? Bir kullanıcı videonuzu kaydettiğinde, algoritma &quot;Bu içerik o kadar değerli ki tekrar dönüp bakmak isteyecek&quot; diye yorumlar. Paylaştığında ise &quot;Bu içerik o kadar iyi ki başkalarının da görmesini istiyor&quot; sonucuna varır.
@@ -110,7 +110,7 @@ export default function BlogPost() {
             Kendi sesinizle bilgi vermek ve hikaye anlatmak (storytelling), hem samimi hem de otoriter bir iletişim kurmanızı sağlar. İzleyiciler, arka planda çalan bir müzikle ekrandaki yazıları okumak yerine, <strong>gerçek bir insanın yüzünü görmek ve sesini duymak</strong> istiyor.
           </p>
           <p>
-            Meta&apos;nın 2026 içerik üretici raporuna göre, yüze konuşma (talking head) formatındaki Reels videoları, trend müzikli montaj videolarına kıyasla <strong>ortalama %40 daha yüksek tamamlama oranı</strong> ve %65 daha yüksek paylaşma oranı alıyor. Bu rakamlar, formatın gücünü açıkça ortaya koyuyor.
+            Yüze konuşma (talking head) formatındaki Reels videoları, trend müzikli montaj videolarına göre izleyiciyle daha doğrudan bağ kuruyor: izleyici bir kişiyi dinliyor, sadece bir görüntü akışı izlemiyor. Bu, formatın gücünün kaynağı.
           </p>
           <p>
             <strong>Pro ipucu:</strong> Kendi orijinal sesinizi oluşturduktan sonra, başka kullanıcıların da bu sesi kullanmasını teşvik edin. Eğer sesiniz trend olursa, TikTok algoritması sizi &quot;ses yaratıcısı&quot; olarak etiketler ve profilinize organik trafik yönlendirir.
@@ -129,7 +129,7 @@ export default function BlogPost() {
             <li><strong>Branded hashtag oluşturun:</strong> Markanıza özel bir hashtag yaratarak tüm içeriklerinizi tek bir çatı altında toplayın. Bu, marka bilinirliği ve aranabilirlik açısından uzun vadeli değer yaratır.</li>
           </ul>
           <p>
-            Dikkat edilmesi gereken bir nokta: TikTok, 2026 itibariyle <strong>hashtag spam&apos;i tespit eden</strong> bir filtre geliştirdi. 10&apos;dan fazla hashtag kullanan içerikler otomatik olarak düşük öncelikli olarak işaretleniyor. Az ama hedefli hashtag kullanımı, çok ama dağınık kullanımdan kat kat daha etkili.
+            Dikkat edilmesi gereken bir nokta: <strong>etiketi doldurmak işe yaramıyor.</strong> Az ama hedefli hashtag kullanımı, çok ama dağınık kullanımdan daha etkili.
           </p>
 
           <h2 className="text-3xl mt-12 mb-6">7. En İyi Paylaşım Zamanları: Türkiye için 2026 Verileri</h2>

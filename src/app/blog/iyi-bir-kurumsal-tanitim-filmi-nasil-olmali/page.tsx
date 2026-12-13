@@ -86,7 +86,7 @@ export default function BlogPost() {
           <h2>2. İnsan Odaklı (Human-Centric) Yaklaşım</h2>
 
           <p>
-            Şirketi var eden şey makineler, binalar veya logolar değil — <strong>içindeki insanlardır.</strong> Araştırmalar, B2B alıcılarının %95&apos;inin satın alma kararında duyguların belirleyici olduğunu ortaya koyuyor. Bu nedenle, kurumsal filminizde gerçek insanları göstermek bir tercih değil, zorunluluktur.
+            Şirketi var eden şey makineler, binalar veya logolar değil — <strong>içindeki insanlardır.</strong> Şirketler arası satışta da kararı sonunda insanlar veriyor ve insanlar insana güveniyor. Bu nedenle, kurumsal filminizde gerçek insanları göstermek bir tercih değil, zorunluluktur.
           </p>
 
           <p>

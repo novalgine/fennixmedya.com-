@@ -34,7 +34,7 @@ export default function BlogPost() {
             "2026'da profesyonel bir sosyal medya video paketinin ortalama maliyeti aylık 15.000–50.000 TL arasında değişiyor; kurumsal tanıtım filmleri ise 75.000 TL'den başlıyor.",
             "Maliyet, çekim günü sayısı, ekip büyüklüğü, lokasyon, post-prodüksiyon karmaşıklığı ve telif haklı müzik/görseller gibi faktörlere göre şekilleniyor.",
             "En yaygın hata, sadece çekim maliyetine odaklanıp kurgu, renk düzeltme, ses tasarımı ve strateji gibi post-prodüksiyon giderlerini hesaba katmamaktır.",
-            "ROI odaklı düşünüldüğünde, profesyonel video yatırımı genellikle 3-6 ay içinde kendini amorti eder — özellikle B2B sektörlerde müşteri başına kazanım maliyetini (CPA) %40'a kadar düşürebilir."
+            "Videonun maliyetini, kaç ay ve kaç yerde kullanılacağına bölerek düşünün — iyi çekilmiş bir video uzun süre iş görür."
           ]}
         />
 
@@ -75,12 +75,12 @@ export default function BlogPost() {
             İki aynı türdeki video projesinin fiyatı neden farklı olabilir? İşte maliyeti doğrudan etkileyen ana değişkenler:
           </p>
           <ul className="space-y-3">
-            <li><strong>Pre-prodüksiyon (Planlama):</strong> Senaryo yazımı, storyboard hazırlığı, lokasyon keşfi ve casting süreci. Bir kurumsal filmin ön prodüksiyon aşaması tek başına 1-3 hafta sürebilir ve toplam bütçenin %15-20&apos;sini oluşturur.</li>
+            <li><strong>Pre-prodüksiyon (Planlama):</strong> Senaryo yazımı, storyboard hazırlığı, lokasyon keşfi ve casting süreci. Bir kurumsal filmin ön prodüksiyon aşaması tek başına haftalar sürebilir ve bütçede kendi payı vardır.</li>
             <li><strong>Ekip büyüklüğü:</strong> Tek kameramanlı bir çekim ile yönetmen, görüntü yönetmeni, ses teknisyeni, ışıkçı ve asistandan oluşan 5-6 kişilik bir ekip arasında ciddi maliyet farkı vardır.</li>
             <li><strong>Çekim günü sayısı:</strong> Her ek çekim günü, ekip maliyeti, ekipman kirası ve lojistik giderleri yeniden hesaba katar. Tek günde tamamlanan bir proje ile 3 günlük bir çekim arasında 2-3 kat fiyat farkı olabilir.</li>
             <li><strong>Lokasyon:</strong> <Link href="/hizmetler/anahtar-teslim-studyo">Stüdyo</Link> çekimi, ofis içi çekim ve dış mekan çekimi farklı maliyetler getirir. Özel lokasyonlar (otel, restoran, fabrika) ek izin ve kiralama bedeli gerektirir.</li>
             <li><strong>Ekipman kalitesi:</strong> 4K sinema kamerası (RED, ARRI) ile prosumer kamera arasında hem kalite hem de kiralama maliyeti farkı belirgindir. Drone, gimbal, slider gibi ek ekipmanlar da bütçeyi etkiler.</li>
-            <li><strong>Post-prodüksiyon:</strong> Kurgu, renk düzeltme (color grading), ses tasarımı, motion graphics ve alt yazı ekleme gibi işlemler toplam maliyetin %30-40&apos;ını oluşturabilir. Bu, müşterilerin en çok hafife aldığı kalemdir.</li>
+            <li><strong>Post-prodüksiyon:</strong> Kurgu, renk düzeltme (color grading), ses tasarımı, motion graphics ve alt yazı ekleme gibi işlemler toplam maliyetin önemli bir kısmını oluşturur. Bu, müşterilerin en çok hafife aldığı kalemdir.</li>
             <li><strong>Müzik ve lisanslama:</strong> Stok müzik 500-5.000 TL arasında değişirken, orijinal müzik besteleme 15.000-50.000 TL&apos;ye çıkabilir. Tanınmış bir şarkının lisansı ise çok daha yüksek bedeller gerektirir.</li>
           </ul>
 
@@ -89,7 +89,7 @@ export default function BlogPost() {
             Birçok işletme, video prodüksiyon bütçesini <strong className="text-foreground">&quot;minimum maliyetle maksimum çıktı&quot;</strong> mantığıyla planlar. Ancak bu yaklaşım genellikle geri teper. Düşük bütçeli bir video, markanızın profesyonel algısını ciddi şekilde zedeleyebilir.
           </p>
           <p>
-            İzleyiciler bilinçaltında video kalitesini marka kalitesiyle eşleştirir. Harvard Business Review&apos;un 2025 araştırmasına göre, <strong className="text-foreground">tüketicilerin %62&apos;si düşük kaliteli video içeriği gördüğünde o markaya olan güveninin azaldığını</strong> belirtmiştir. Yani &quot;ucuz video&quot; ile tasarruf ettiğinizi düşünürken, aslında kaybedilen müşteri güveninin maliyeti çok daha yüksek olabilir.
+            İzleyiciler bilinçaltında video kalitesini marka kalitesiyle eşleştirir. <strong className="text-foreground">Özensiz bir video, markaya olan güveni de zedeleyebilir.</strong> Yani &quot;ucuz video&quot; ile tasarruf ettiğinizi düşünürken, aslında kaybedilen müşteri güveninin maliyeti çok daha yüksek olabilir.
           </p>
           <p>
             <strong>Peki ne yapmalısınız?</strong> Bütçeniz sınırlıysa, az sayıda ama yüksek kaliteli video üretmeyi tercih edin. Bir ay boyunca 30 düşük kaliteli Reels üretmek yerine, 8-10 profesyonel çekilmiş, stratejik planlanmış video çok daha iyi sonuç verir.
@@ -100,9 +100,9 @@ export default function BlogPost() {
             Video prodüksiyon bir gider değil, bir yatırımdır. Ancak bu yatırımın geri dönüşünü ölçmek için doğru metriklere bakmanız gerekir:
           </p>
           <ul className="space-y-3">
-            <li><strong>Doğrudan satış etkisi:</strong> Video içerikli ürün sayfalarının dönüşüm oranı, videosuz sayfalara göre ortalama %80 daha yüksektir (Wyzowl, 2026).</li>
-            <li><strong>Müşteri kazanım maliyeti (CPA):</strong> Profesyonel video kampanyalarıyla edinilen müşterilerin CPA&apos;sı, geleneksel dijital reklamlara göre %30-40 daha düşüktür.</li>
-            <li><strong>Marka bilinirliği:</strong> Tutarlı video içerik stratejisi uygulayan markalar, 6 ay içinde organik arama trafiğinde ortalama %150 artış görür.</li>
+            <li><strong>Doğrudan satış etkisi:</strong> Video eklediğiniz sayfanın, öncesine göre daha çok talep getirip getirmediğine bakın.</li>
+            <li><strong>Müşteri kazanım maliyeti (CPA):</strong> Video kampanyalarıyla edindiğiniz müşterinin size maliyetini, diğer reklamlarınızla karşılaştırın.</li>
+            <li><strong>Marka bilinirliği:</strong> Düzenli video yayınladığınız dönemde profil ziyaretlerinizin ve aranma sayınızın nasıl değiştiğini izleyin.</li>
             <li><strong>İçerik ömrü:</strong> Bir <Link href="/hizmetler/kurumsal-tanitim-filmi">kurumsal tanıtım filmi</Link> ortalama 2-3 yıl boyunca kullanılabilir. Aylık maliyete böldüğünüzde, yatırımın ne kadar verimli olduğu ortaya çıkar.</li>
           </ul>
 
@@ -110,7 +110,7 @@ export default function BlogPost() {
           <ul className="space-y-3">
             <li><strong>Toplu çekim günleri planlayın:</strong> Tek bir çekim gününde birden fazla video çekerek maliyeti düşürün. Ben de böyle çalışıyorum: bir çekim gününde 3-5 video çekerim, aylık 8 videoyu iki sete sığdırırım.</li>
             <li><strong>İçerik yeniden kullanımı (Repurposing):</strong> Bir uzun form videodan 5-8 kısa form içerik çıkarabilirsiniz. Böylece tek bir prodüksiyon maliyetiyle çoklu platform varlığı yaratırsınız.</li>
-            <li><strong>Aylık retainer anlaşması yapın:</strong> Tek seferlik projeler yerine aylık paket anlaşmaları, birim maliyeti %20-30 oranında düşürür ve tutarlı içerik akışı sağlar.</li>
+            <li><strong>Aylık retainer anlaşması yapın:</strong> Tek seferlik projeler yerine aylık paket anlaşmaları, birim maliyeti düşürür ve tutarlı içerik akışı sağlar.</li>
             <li><strong>Önceliklendirme yapın:</strong> Her video türünü aynı anda üretmeye çalışmayın. Önce en yüksek ROI potansiyeli olan video türüyle başlayın (genellikle sosyal medya içerikleri veya müşteri referans videoları).</li>
             <li><strong>Stüdyo kullanın:</strong> Dış mekan çekimleri, hava durumu riski ve izin süreçleri nedeniyle maliyetlidir. Kontrollü stüdyo ortamı, hem kaliteyi artırır hem de sürpriz giderleri önler.</li>
           </ul>

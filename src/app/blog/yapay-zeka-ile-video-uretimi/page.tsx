@@ -32,8 +32,8 @@ export default function BlogPost() {
         <TldrSummary
           points={[
             "Yapay zeka video araçları (Sora, Runway, Kling) 2026'da inanılmaz hıza ulaştı ancak marka güvenilirliği, duygusal hikaye anlatımı ve otantik insan bağlantısı gerektiren içeriklerde profesyonel prodüksiyon hâlâ vazgeçilmez.",
-            "AI araçları, konsept görselleştirme, storyboard oluşturma ve B-roll üretiminde yardımcı araç olarak kullanıldığında prodüksiyon sürecini %40'a kadar hızlandırabiliyor.",
-            "Tüketicilerin %73'ü AI tarafından üretildiği belli olan içeriklere daha az güveniyor — özellikle B2B ve sağlık sektörlerinde bu oran %85'e çıkıyor.",
+            "AI araçları, konsept görselleştirme, storyboard oluşturma ve B-roll üretiminde yardımcı araç olarak kullanıldığında prodüksiyon sürecini hızlandırabiliyor.",
+            "AI tarafından üretildiği belli olan içerik güven sorunu yaratabiliyor — özellikle B2B ve sağlık gibi güvenin her şey olduğu sektörlerde.",
             "En akıllı strateji 'ya/ya da' değil, 'hem/hem de' yaklaşımıdır: AI araçlarını prodüksiyon iş akışınıza entegre ederek verimliliği artırırken, final çıktıda insan dokunuşunu koruyun."
           ]}
         />
@@ -54,7 +54,7 @@ export default function BlogPost() {
             <li><strong>B-roll ve atmosfer görüntüleri:</strong> Şehir manzaraları, doğa görüntüleri, soyut arka planlar gibi &quot;destekleyici&quot; görüntüler artık AI ile saniyeler içinde üretilebiliyor. Stok video satın alma ihtiyacını büyük ölçüde ortadan kaldırıyor.</li>
             <li><strong>Konsept ve storyboard:</strong> Müşteriye &quot;videonuz yaklaşık böyle görünecek&quot; demek için AI ile hızlı prototip oluşturmak, onay süreçlerini dramatik şekilde hızlandırıyor.</li>
             <li><strong>Motion graphics ve animasyon:</strong> Basit animasyonlar, logo açılışları ve bilgi grafikleri AI araçlarıyla hızla üretilebiliyor.</li>
-            <li><strong>Alt yazı ve çeviri:</strong> AI destekli otomatik transkripsiyon ve çeviri, post-prodüksiyon süresini %60 kısaltıyor.</li>
+            <li><strong>Alt yazı ve çeviri:</strong> AI destekli otomatik transkripsiyon ve çeviri, post-prodüksiyonda ciddi zaman kazandırıyor.</li>
           </ul>
 
           <h2 className="text-3xl mt-12 mb-6">2. AI&apos;ın (Henüz) Yapamadığı Şeyler</h2>
@@ -66,7 +66,7 @@ export default function BlogPost() {
             <li><strong>Marka tutarlılığı:</strong> AI araçları her seferinde farklı bir &quot;yorum&quot; üretir. Markanızın renk paleti, tipografi, çekim tarzı ve ton tutarlılığını sağlamak, insan gözetimi olmadan imkânsızdır.</li>
             <li><strong>Duygusal hikaye anlatımı:</strong> İyi bir kurumsal film veya belgesel, izleyicide derin bir duygusal bağ kurar. Bu bağ, yönetmenin vizyonu, oyuncunun performansı ve ses tasarımcısının inceliğiyle oluşur — algoritmalarla değil.</li>
             <li><strong>Gerçek mekân ve ürün çekimleri:</strong> Fabrikanızın gerçek görüntüleri, ürününüzün elle tutulur detayları, ofisinizin atmosferi... Bunlar AI ile üretilemez çünkü izleyici gerçek ile sahtesi arasındaki farkı hisseder.</li>
-            <li><strong>Etik ve güven sorunu:</strong> Edelman&apos;ın 2026 raporuna göre, tüketicilerin %73&apos;ü yapay zeka ile üretildiği anlaşılan reklamlara daha az güveniyor. Sağlık, finans ve hukuk gibi güven odaklı sektörlerde bu oran %85&apos;e çıkıyor.</li>
+            <li><strong>Etik ve güven sorunu:</strong> Yapay zeka ile üretildiği anlaşılan reklamlar izleyicide güven sorusu doğurabiliyor. Sağlık, finans ve hukuk gibi güven odaklı sektörlerde bu risk daha büyük.</li>
           </ul>
 
           <h2 className="text-3xl mt-12 mb-6">3. Hibrit Model: AI + Profesyonel Prodüksiyon</h2>
@@ -107,7 +107,7 @@ export default function BlogPost() {
           </p>
           <ul className="space-y-3">
             <li>AI ile oluşturulan videoların kalitesi, stok video&apos;yu tamamen ortadan kaldıracak.</li>
-            <li>Gerçek zamanlı AI video düzenleme, post-prodüksiyon süresini %70&apos;e kadar kısaltacak.</li>
+            <li>Gerçek zamanlı AI video düzenleme, post-prodüksiyon süresini kısaltacak.</li>
             <li>Ancak &quot;yapay zeka etiketi&quot; zorunluluğu (AB AI Act ve benzeri düzenlemeler) nedeniyle AI içeriklerin şeffaf beyanı gerekecek — bu da güven sorununu daha da öne çıkaracak.</li>
             <li>Sonuç olarak, profesyonel prodüksiyon ekipleri ortadan kalkmayacak, ancak rolleri değişecek: &quot;İçerik üretici&quot;den &quot;içerik yöneticisi ve kalite kontrol uzmanı&quot;na dönüşecek.</li>
           </ul>

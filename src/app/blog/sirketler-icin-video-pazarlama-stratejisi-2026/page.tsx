@@ -30,7 +30,7 @@ export default function BlogPost() {
 
         <TldrSummary
           points={[
-            "2026'da video pazarlama artık lüks değil, zorunluluk — video içerik tüketimi toplam internet trafiğinin %85'ini oluşturuyor.",
+            "2026'da video pazarlama artık lüks değil, zorunluluk — insanlar internette vakitlerinin giderek daha büyük kısmını video izleyerek geçiriyor.",
             "Kısa form içerikler (Reels, Shorts, TikTok) farkındalık aşamasında, uzun form içerikler (YouTube, webinar) dönüşüm aşamasında kullanılmalı.",
             "ROI ölçümlemesi sadece izlenme sayısıyla değil; CPL, CPA ve müşteri yaşam boyu değeri (LTV) ile yapılmalı.",
             "Her platformun kendine özgü format kuralları var — aynı videoyu her yere yüklemek en büyük hatalardan biri."
@@ -39,7 +39,7 @@ export default function BlogPost() {
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">
-            Dijital pazarlama dünyası her geçen gün daha fazla görselleşirken, 2026 yılında video pazarlamanın gücü tartışılmaz bir noktaya ulaştı. Cisco&apos;nun güncellenmiş tahminlerine göre video içerik, 2026 yılında toplam internet trafiğinin %85&apos;ini oluşturuyor. Bu, markaların artık sadece statik görsellerle ve metin tabanlı reklamlarla rekabet edemeyeceği anlamına geliyor.
+            Dijital pazarlama dünyası her geçen gün daha fazla görselleşirken, 2026 yılında video pazarlamanın gücü tartışılmaz bir noktaya ulaştı. İnternet trafiğinin en büyük payını artık video oluşturuyor. Bu, markaların artık sadece statik görsellerle ve metin tabanlı reklamlarla rekabet edemeyeceği anlamına geliyor.
           </p>
           <p>
             Ancak video üretmek tek başına yeterli değil. Strateji olmadan çekilen videolar, büyük bütçelerin boşa harcanmasından başka bir şey getirmez. Bu kapsamlı rehberde, <strong className="text-foreground">2026 yılında şirketlerin uygulaması gereken video pazarlama stratejilerini</strong>, platform bazlı format önerilerini ve ROI ölçümleme yöntemlerini detaylı olarak ele alıyoruz.
@@ -58,7 +58,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">2. Şeffaflık ve Kamera Arkası (Behind The Scenes)</h2>
           <p>
-            Tüketiciler artık mükemmel kurgulanmış reklamlardan çok, <strong className="text-foreground">şeffaf ve samimi markalara</strong> güveniyor. Edelman&apos;ın 2026 Güven Barometresi&apos;ne göre tüketicilerin %71&apos;i, kamera arkası içerik paylaşan markalara daha fazla güven duyduğunu belirtiyor.
+            Tüketiciler artık mükemmel kurgulanmış reklamlardan çok, <strong className="text-foreground">şeffaf ve samimi markalara</strong> güveniyor. Kamera arkasını gösteren, işini saklamayan markalar bu güveni daha kolay kazanıyor.
           </p>
           <p>
             Şirketlerin ofis içi yaşamını, üretim süreçlerini veya ekip dinamiklerini gösteren videolar, marka sadakatini artırmanın en etkili yollarından biridir. Bir ürünün fabrikada nasıl üretildiğini gösteren 60 saniyelik bir video, 10 adet reklam bannerından daha fazla güven inşa eder.
@@ -92,7 +92,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">4. Eğitici ve Bilgilendirici İçerikler (Edutainment)</h2>
           <p>
-            Sadece satış odaklı değil, aynı zamanda <strong className="text-foreground">eğiten ve eğlendiren içerikler (edutainment)</strong> 2026&apos;ın parlayan yıldızı. HubSpot&apos;un araştırmasına göre, tüketicilerin %68&apos;i bir markayı &quot;sektöründe otorite&quot; olarak gördüğünde o markadan satın alma olasılığı 3 kat artıyor.
+            Sadece satış odaklı değil, aynı zamanda <strong className="text-foreground">eğiten ve eğlendiren içerikler (edutainment)</strong> 2026&apos;ın parlayan yıldızı. İnsanlar bir şey öğrendikleri markayı hatırlıyor ve ihtiyaç anında ona dönüyor.
           </p>
           <p>
             Şirketiniz, bulunduğu sektörde bir otorite olarak konumlanmalı ve kullanıcıların sorunlarına <strong>video ile ücretsiz çözümler</strong> sunmalıdır. Bu, karşı sezgisel görünebilir: &quot;Bilgimizi ücretsiz veriyorsak neden bize para ödesinler?&quot; Cevap basit: İnsanlar bilgiyi ücretsiz alır, uygulamayı profesyonellere bırakır.
@@ -142,7 +142,7 @@ export default function BlogPost() {
             <strong>YouTube (Uzun Form):</strong> Yatay (16:9), 5-20 dakika, SEO optimizasyonu kritik, başlık ve açıklama anahtar kelime içermeli. Bölüm işaretleri (chapters) kullanın. Eğitim, demo, podcast ve müşteri hikayesi formatları en iyi performansı gösterir.
           </p>
           <p>
-            <strong>LinkedIn:</strong> Kare (1:1) veya yatay (16:9), 30 saniye-3 dakika, profesyonel ton, alt yazı mutlaka ekleyin (ofiste sessiz izleme oranı %85). B2B şirketler için en güçlü platform. Düşünce liderliği, sektör analizi ve ekip hikayeleri en etkili formatlar.
+            <strong>LinkedIn:</strong> Kare (1:1) veya yatay (16:9), 30 saniye-3 dakika, profesyonel ton, alt yazı mutlaka ekleyin (ofiste video çoğunlukla sessiz izleniyor). B2B şirketler için en güçlü platform. Düşünce liderliği, sektör analizi ve ekip hikayeleri en etkili formatlar.
           </p>
 
           <h2 className="text-3xl mt-12 mb-6">7. 2026&apos;da Dikkat Etmeniz Gereken 5 Kritik Trend</h2>
@@ -153,8 +153,8 @@ export default function BlogPost() {
             <li><strong>AI-Destekli Video Kişiselleştirme:</strong> Yapay zekâ ile farklı hedef kitle segmentlerine özelleştirilmiş video varyasyonları oluşturmak, 2026&apos;da hızla yaygınlaşıyor. Aynı ürün videosu, farklı demografik gruplara farklı mesajlarla sunulabiliyor.</li>
             <li><strong>Shoppable Video (Alışveriş Yapılabilir Video):</strong> TikTok Shop ve Instagram Shopping entegrasyonları sayesinde, izleyiciler videoyu izlerken doğrudan satın alma yapabiliyor. E-ticaret şirketleri için devrim niteliğinde.</li>
             <li><strong>Podcast Klipleri:</strong> Uzun form podcast içeriklerinin en çarpıcı anlarını kısa video kliplere dönüştürmek, 2026&apos;da LinkedIn ve Twitter&apos;da ciddi organik erişim sağlıyor.</li>
-            <li><strong>Çalışan Savunuculuğu (Employee Advocacy):</strong> Şirket hesabı yerine çalışanların kendi hesaplarından paylaştığı içerikler, organik erişimde %500&apos;e kadar daha iyi performans gösteriyor.</li>
-            <li><strong>Mikro-Influencer İş Birlikleri:</strong> 10K-50K takipçili mikro-influencer&apos;larla yapılan video iş birlikleri, mega-influencer&apos;lara kıyasla 3 kat daha yüksek dönüşüm oranı sağlıyor.</li>
+            <li><strong>Çalışan Savunuculuğu (Employee Advocacy):</strong> Şirket hesabı yerine çalışanların kendi hesaplarından paylaştığı içerikler, organik erişimde şirket sayfasından daha iyi performans gösteriyor.</li>
+            <li><strong>Mikro-Influencer İş Birlikleri:</strong> 10K-50K takipçili mikro-influencer&apos;larla yapılan video iş birlikleri, takipçisiyle daha yakın bağ kurduğu için mega-influencer&apos;lara göre daha inandırıcı olabiliyor.</li>
           </ul>
 
           <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 mt-12">

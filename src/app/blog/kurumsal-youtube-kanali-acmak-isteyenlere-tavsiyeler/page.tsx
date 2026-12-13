@@ -139,7 +139,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            İlk 5 saniye kuralını unutmayın: İzleyiciyi ilk 5 saniyede yakalamalısınız. Logonuzla başlamayın. Bunun yerine güçlü bir <Link href="/blog/videolarda-ilk-3-saniye-kurali-hook">hook</Link> kullanın: Bir soru, şaşırtıcı bir istatistik veya merak uyandırıcı bir görüntü. <strong>&quot;Merhaba ben Ahmet, bugün size…&quot; diye başlayan videoların %60&apos;ı ilk 10 saniyede terk ediliyor.</strong>
+            İlk 5 saniye kuralını unutmayın: İzleyiciyi ilk 5 saniyede yakalamalısınız. Logonuzla başlamayın. Bunun yerine güçlü bir <Link href="/blog/videolarda-ilk-3-saniye-kurali-hook">hook</Link> kullanın: Bir soru, şaşırtıcı bir istatistik veya merak uyandırıcı bir görüntü. <strong>&quot;Merhaba ben Ahmet, bugün size…&quot; diye başlayan videolar ilk saniyelerde terk ediliyor.</strong>
           </p>
 
           <h2>5. Playlists ve İçerik Serisi Oluşturma</h2>

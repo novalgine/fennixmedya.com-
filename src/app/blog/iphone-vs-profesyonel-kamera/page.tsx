@@ -49,7 +49,7 @@ export default function BlogPost2() {
           </ul>
 
           <p className="text-muted-foreground leading-relaxed">
-            Instagram&apos;ın kendi verilerine göre, <strong>Stories içeriklerinde &quot;lo-fi&quot; (düşük prodüksiyon) videolar, yüksek prodüksiyon videolara göre %24 daha yüksek tıklama oranı</strong> elde ediyor. Bu, iPhone&apos;un belirli kullanım senaryolarında açık bir kazanan olduğunu gösteriyor.
+            <strong>Stories içeriklerinde &quot;lo-fi&quot; (düşük prodüksiyon) videolar</strong> çoğu zaman daha doğal ve samimi duruyor; izleyici reklam değil, gündelik bir an izlediğini hissediyor. Bu, iPhone&apos;un belirli kullanım senaryolarında açık bir kazanan olduğunu gösteriyor.
           </p>
 
           <h2 className="font-heading text-2xl font-bold mt-10 mb-4">2. Profesyonel Kamera Ne Zaman Gerekli?</h2>
@@ -71,7 +71,7 @@ export default function BlogPost2() {
           <h2 className="font-heading text-2xl font-bold mt-10 mb-4">3. Sensör Boyutu Neden Önemli?</h2>
 
           <p className="text-muted-foreground leading-relaxed">
-            iPhone&apos;un kamera sensörü yaklaşık <strong>1/1.28 inç</strong> boyutundadır. Buna karşın profesyonel bir full-frame kameranın sensörü <strong>36x24mm</strong> — yani iPhone sensöründen yaklaşık 6-7 kat daha büyüktür.
+            iPhone&apos;un kamera sensörü yaklaşık <strong>1/1.28 inç</strong> boyutundadır. Buna karşın profesyonel bir full-frame kameranın sensörü <strong>36x24mm</strong> — yani alanı iPhone sensörünün on katından fazladır.
           </p>
 
           <p className="text-muted-foreground leading-relaxed">
@@ -126,7 +126,7 @@ export default function BlogPost2() {
           </ul>
 
           <p className="text-muted-foreground leading-relaxed">
-            <strong>Bir araştırmaya göre</strong>, kötü ses kalitesine sahip videoların izlenme oranı %80 daha düşük. Ses, izleyicinin bilinçaltında &quot;bu profesyonel mi, amatör mü?&quot; sorusunu yanıtlayan en güçlü sinyaldir.
+            <strong>İzleyici kötü görüntüyü affeder, kötü sesi affetmez.</strong> Ses, izleyicinin bilinçaltında &quot;bu profesyonel mi, amatör mü?&quot; sorusunu yanıtlayan en güçlü sinyaldir.
           </p>
 
           <h2 className="font-heading text-2xl font-bold mt-10 mb-4">6. Renk Bilimi: Post-Prodüksiyonun Gücü</h2>

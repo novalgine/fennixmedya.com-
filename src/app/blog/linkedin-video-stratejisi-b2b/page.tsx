@@ -31,10 +31,10 @@ export default function BlogPost() {
 
         <TldrSummary
           points={[
-            "LinkedIn, 2026'da B2B video içerik için en yüksek dönüşüm oranına sahip platform — video paylaşımları metin paylaşımlarından 5 kat daha fazla etkileşim alıyor.",
+            "LinkedIn, 2026'da B2B video içerik için en yüksek dönüşüm oranına sahip platform — video paylaşımları metin paylaşımlarından daha fazla etkileşim alıyor.",
             "LinkedIn algoritması 'dwell time' (izlenme süresi) ve 'meaningful comments' (nitelikli yorumlar) metriklerini önceliklendiriyor; bu nedenle düşünce liderliği videoları en etkili format.",
-            "En iyi performans gösteren LinkedIn videoları 60-120 saniye aralığında, alt yazılı ve kare (1:1) formatta — çünkü kullanıcıların %80'i ofiste sessiz izliyor.",
-            "CEO ve üst düzey yöneticilerin kişisel hesaplarından paylaşılan videolar, şirket sayfasından paylaşılanlara göre %561 daha fazla erişim elde ediyor."
+            "En iyi performans gösteren LinkedIn videoları 60-120 saniye aralığında, alt yazılı ve kare (1:1) formatta — çünkü kullanıcılar ofiste çoğunlukla sessiz izliyor.",
+            "CEO ve üst düzey yöneticilerin kişisel hesaplarından paylaşılan videolar, şirket sayfasından paylaşılanlara göre çok daha fazla erişim elde ediyor."
           ]}
         />
 
@@ -53,7 +53,7 @@ export default function BlogPost() {
           <ul className="space-y-3">
             <li><strong>Dwell Time (Bekleme Süresi):</strong> Kullanıcının videonuzda ne kadar süre durduğu. LinkedIn, hızlı kaydırmayı (&quot;scroll past&quot;) negatif sinyal, durup izlemeyi pozitif sinyal olarak algılıyor. Bu nedenle <Link href="/blog/videolarda-ilk-3-saniye-kurali-hook">ilk 3 saniye</Link> kritiktir.</li>
             <li><strong>Meaningful Comments (Nitelikli Yorumlar):</strong> &quot;Harika&quot; veya emoji yorumları değil, en az 10+ kelimelik düşünceli yorumlar. Algoritma, tartışma başlatan içerikleri ödüllendiriyor.</li>
-            <li><strong>Native Video Terciheti:</strong> LinkedIn, kendi platformuna doğrudan yüklenen videoları (native), YouTube veya Vimeo linklerine göre 3-5 kat daha fazla gösteriyor. Dış link paylaşmak yerine videoyu mutlaka doğrudan yükleyin.</li>
+            <li><strong>Native Video Terciheti:</strong> LinkedIn, kendi platformuna doğrudan yüklenen videoları (native), YouTube veya Vimeo linklerine göre daha fazla gösteriyor. Dış link paylaşmak yerine videoyu mutlaka doğrudan yükleyin.</li>
             <li><strong>İlk 60 Dakika Etkileşimi:</strong> Videonuzun ilk 1 saatteki performansı, sonraki erişimini belirliyor. Yayınlama zamanlaması kritik: Türkiye için en iyi saatler hafta içi 08:00-09:00 ve 12:00-13:00 arasıdır.</li>
           </ul>
 
@@ -89,7 +89,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">3. Kişisel Hesap vs Şirket Sayfası: Hangisinden Paylaşmalı?</h2>
           <p>
-            LinkedIn&apos;in kendi verilerine göre, <strong className="text-foreground">kişisel hesaplardan paylaşılan içerikler, şirket sayfalarından paylaşılanlara göre ortalama %561 daha fazla erişim</strong> elde ediyor. Bu, B2B video stratejisinde kritik bir ayrım noktasıdır.
+            <strong className="text-foreground">Kişisel hesaplardan paylaşılan içerikler, şirket sayfalarından paylaşılanlara göre çok daha fazla erişim</strong> elde ediyor. Bu, B2B video stratejisinde kritik bir ayrım noktasıdır.
           </p>
           <p>
             <strong>Önerimiz:</strong> İlk olarak videoları CEO veya kurucunun kişisel hesabından paylaşın. 24-48 saat sonra aynı videoyu şirket sayfasında yeniden paylaşın. Böylece hem kişisel markanın organik erişiminden yararlanırsınız hem de şirket sayfasını beslersiniz.
@@ -99,7 +99,7 @@ export default function BlogPost() {
           <ul className="space-y-3">
             <li><strong>Format:</strong> Kare (1:1) veya dikey (4:5) — mobil ekranda daha fazla alan kaplar ve dikkat çeker.</li>
             <li><strong>Süre:</strong> Optimal 60-120 saniye. 3 dakikayı aşmayın, dwell time düşmeye başlar.</li>
-            <li><strong>Alt yazı:</strong> ZORUNLU. LinkedIn kullanıcılarının %80&apos;i ofiste sessiz izliyor. Alt yazısız video, izlenmeden geçilir.</li>
+            <li><strong>Alt yazı:</strong> ZORUNLU. LinkedIn kullanıcıları ofiste çoğunlukla sessiz izliyor. Alt yazısız video, izlenmeden geçilir.</li>
             <li><strong>Kapak karesi (Thumbnail):</strong> Dikkat çekici, metin içeren özel bir kapak karesi kullanın. LinkedIn otomatik thumbnail genellikle kötüdür.</li>
             <li><strong>Açıklama metni:</strong> İlk 2 satır hook (kanca) olmalı. &quot;Daha fazla gör&quot; tıklanmasını sağlayacak bir merak boşluğu bırakın. 1.300 karakteri geçmeyin.</li>
             <li><strong>Hashtag:</strong> 3-5 ilgili hashtag kullanın. #B2BMarketing #KurumsalVideo gibi niş hashtagler, geniş hashtaglerden daha etkilidir.</li>

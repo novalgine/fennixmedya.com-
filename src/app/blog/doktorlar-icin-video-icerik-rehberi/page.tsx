@@ -34,10 +34,10 @@ export default function BlogPost3() {
 
           <h2 className="font-heading text-3xl font-bold mt-12 mb-6 text-foreground">1. Neden Doktorlar Kamera Karşısına Geçmeli?</h2>
           <p className="text-muted-foreground leading-relaxed">
-            Araştırmalara göre, sağlık hizmeti alacak kişilerin <strong>%77&apos;si</strong> doktor seçimi yapmadan önce kapsamlı bir online araştırma yürütüyor. Yalnızca CV&apos;nizi ve diplomalarınızı okumak hastalar için artık ikna edici değil. İnsanlar, doktorlarının <em>yüzünü görmek, ses tonunu duymak ve beden dilindeki o şefkatli uzmanlığı</em> hissetmek istiyor. 
+            Sağlık hizmeti alacak kişilerin <strong>çoğu</strong>, doktor seçimi yapmadan önce internette araştırma yapıyor. Yalnızca CV&apos;nizi ve diplomalarınızı okumak hastalar için artık ikna edici değil. İnsanlar, doktorlarının <em>yüzünü görmek, ses tonunu duymak ve beden dilindeki o şefkatli uzmanlığı</em> hissetmek istiyor. 
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            Video içerik, yazılı metinlere kıyasla tam 12 kat daha fazla paylaşılıyor. Daha da önemlisi, düzenli video yayınlayan doktorların randevu takvimlerindeki doluluk oranının, yalnızca fotoğraf paylaşanlara kıyasla %80 daha yüksek olduğu gözlemleniyor. Bir hasta randevu oluşturmadan önce sizin birkaç videonuzu izlediyse, o odaya zaten size güvenerek, &quot;tanıdık&quot; birine gelmiş gibi girer. Bu durum, tedaviye uyum (kompliyans) sürecini de inanılmaz derecede hızlandırır.
+            Bir hasta randevu oluşturmadan önce sizin birkaç videonuzu izlediyse, o odaya zaten size güvenerek, &quot;tanıdık&quot; birine gelmiş gibi girer.
           </p>
 
           <h2 className="font-heading text-3xl font-bold mt-12 mb-6 text-foreground">2. Sağlık İletişiminde Etik Kurallar (Kırmızı Çizgiler)</h2>
