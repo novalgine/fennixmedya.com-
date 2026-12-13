@@ -15,6 +15,9 @@ import { packages, pricingNotes, PRICES_CHECKED } from "@/data/pricing";
  * (data/pricing.ts) gelir; bu sayfada yeni rakam uydurulmaz.
  */
 const AYLIK = packages.find((p) => p.id === "aylik")!;
+// Video başına düşen tutar başlangıç fiyatından hesaplanır (30.000 ₺ / 8 = 3.750 ₺) — elle yazılmaz.
+const AYLIK_VIDEO = 8;
+const VIDEO_BASI = `${(Number(AYLIK.price.replace(/[^0-9]/g, "")) / AYLIK_VIDEO).toLocaleString("tr-TR")} ₺`;
 const TAM = packages.find((p) => p.id === "tam")!;
 const URL = "https://fennixmedya.com/fiyatlar";
 
@@ -55,6 +58,10 @@ const FAQS: Faq[] = [
   {
     q: "Aylık sosyal medya video paketi ne kadar?",
     a: `Aylık üretim ${AYLIK.price}'den başlıyor: ayda iki çekim günü, sekiz dikey video; metin, çekim, kurgu ve kamera önü koçluğu dahil. Sosyal medya yönetimi ve Meta reklam yönetimini de istiyorsanız tam kapsam ${TAM.price} bandında.`,
+  },
+  {
+    q: "Video başına ne kadar düşüyor, bu fiyata neler dahil?",
+    a: `Başlangıç fiyatıyla video başına ${VIDEO_BASI}. Bu tutara metnin yazılması, iki çekim günü, çekim, sette kamera önü koçluğu, kurgu, renk ve altyazı, her video için iki revizyon ve videoların kullanım hakkı dahil. Başka tekliflerle karşılaştırırken metni kimin yazdığını, kaç çekim günü olduğunu ve kaç revizyon hakkı verildiğini sorun.`,
   },
   {
     q: "Ödemeyi ne zaman yapıyorum?",
@@ -128,6 +135,11 @@ export default function FiyatlarPage() {
               çekiyorum. Aylık üretim {AYLIK.price}&apos;den başlıyor: ayda iki çekim günü, sekiz
               video. Sosyal medya ve reklam yönetimini de istiyorsanız tam kapsam {TAM.price}{" "}
               bandında.
+            </p>
+            <p>
+              Başlangıç fiyatıyla video başına {VIDEO_BASI} düşüyor. Bu rakamın içinde metin, iki
+              çekim günü, sette kamera önü koçluğu, kurgu, renk, altyazı ve her video için iki
+              revizyon var. Video başı fiyatları karşılaştırırken neyin dahil olduğuna bakın.
             </p>
             <p>
               Fiyatı saklamıyorum. Görüşmeye gelmeden bilmeniz ikimizin de zamanını korur.

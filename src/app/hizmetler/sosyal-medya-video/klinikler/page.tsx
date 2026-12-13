@@ -16,14 +16,16 @@ const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/klinikler";
 
 const OZET = `Diş hekimi ve veteriner klinikleri için dikey sosyal medya videosu. Klinikte, planlı bir çekim gününde; tedavi sonucu vaat etmeyen, bilgilendiren metinle. Ayda iki gün, sekiz video, ${AYLIK.price}'den.`;
 
+const TITLE = "Diş Kliniği ve Veteriner Kliniği için Instagram Videosu · İstanbul";
+
 export const metadata: Metadata = {
-  title: "Klinikler ve Hekimler için Sosyal Medya Videosu · İstanbul",
+  title: TITLE,
   description: OZET,
   alternates: { canonical: URL },
   openGraph: {
     type: "website",
     url: URL,
-    title: "Klinikler ve Hekimler için Sosyal Medya Videosu · İstanbul",
+    title: TITLE,
     description: OZET,
     siteName: "Fennix Medya",
     locale: "tr_TR",
@@ -50,6 +52,10 @@ const STEPS = [
 ];
 
 const FAQS: Faq[] = [
+  {
+    q: "Diş kliniği için Instagram videosu çekiyor musunuz?",
+    a: "Evet. Diş hekimi Ayzıt Umay için üç ay boyunca Ankara'ya gidip Instagram videoları çektim; videosu bu sayfanın başında. Konular muayenede en çok duyduğunuz sorulardan çıkar, metin tedavi sonucu vaat etmez, çekim kliniğinizde olur.",
+  },
   {
     q: "Hangi kliniklerle çalıştınız?",
     a: "Vet House veteriner kliniğiyle altı aydır çalışıyorum, iş sürüyor. Diş hekimi Ayzıt Umay ile Ankara'da üç ay çalıştım. Petadress veteriner kliniği için tanıtım filmi çektim. Üçünün de videoları bu sayfada.",
@@ -132,8 +138,8 @@ export default function KliniklerPage() {
       <ServiceWorks
         eyebrow="Teslim edilen işler"
         heading="Klinik İşleri"
-        sub="Bir diş hekimi, iki veteriner kliniği — Vet House ile altı aydır düzenli çalışıyorum, en yeni videoları başta. Hepsini ben çektim, ben kurguladım."
-        ids={["vethouse-eylul", "vethouse-koray", "umay", "vethouse", "petadress"]}
+        sub="Diş hekimi Ayzıt Umay için Ankara'da çektiğim video başta; ardından Vet House ve Petadress veteriner klinikleri. Hepsini ben çektim, ben kurguladım."
+        ids={["umay", "vethouse-eylul", "vethouse-koray", "vethouse", "petadress"]}
       />
       <ServiceSteps
         eyebrow="Bir çekim günü"

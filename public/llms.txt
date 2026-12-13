@@ -33,6 +33,7 @@
 - [Anahtar teslim stüdyo](https://fennixmedya.com/hizmetler/anahtar-teslim-studyo): kendi çekimini yapmak isteyenler için mekân analizi, ekipman listesi, kurulum ve kamera önü provası
 - [Fiyatlar](https://fennixmedya.com/fiyatlar): tüm paketler, ne dahil / ne dahil değil, ödeme, fatura, revizyon, kullanım hakkı
 - [Koçlar ve eğitmenler için sosyal medya videosu](https://fennixmedya.com/hizmetler/sosyal-medya-video/koclar-ve-egitmenler): koç, eğitmen ve danışmanlar için uyarlanmış hali
+- [Tiyatrolar için sosyal medya videosu](https://fennixmedya.com/hizmetler/sosyal-medya-video/tiyatrolar): tiyatro oyunları için sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları — Afife (Ocak 2026'dan beri) ve Zuhal işleriyle
 - [Portfolyo](https://fennixmedya.com/portfolyo): teslim edilen işler, müşteri adlarıyla
 - [Hakkımda](https://fennixmedya.com/hakkimizda): Semih Hasanoğlu'nun geçmişi ve çalışma biçimi
 - [Blog](https://fennixmedya.com/blog): video üretimi üzerine rehberler

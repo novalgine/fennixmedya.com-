@@ -15,7 +15,7 @@ import { packages, PRICES_CHECKED } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 
 const OZET =
-  `İstanbul'da Instagram Reels, TikTok ve YouTube Shorts için dikey video çekimi. Ayda iki çekim günü, sekiz video; metin yazımından kurguya kadar tek elden. Aylık ${AYLIK.price}'den başlar.`;
+  `İstanbul'da Reels ve dikey video prodüksiyonu: Instagram Reels, TikTok ve YouTube Shorts için metin, çekim ve kurgu tek elden. Bir çekim gününde dört video, ayda iki çekim günü, sekiz video. Aylık ${AYLIK.price}'den başlar.`;
 
 const TITLE = `Reels ve Sosyal Medya Video Çekimi İstanbul · Aylık ${AYLIK.price}'den`;
 
@@ -68,6 +68,10 @@ const FAQS: Faq[] = [
   {
     q: "Hangi sektörlerle çalıştınız?",
     a: "Tek bir sektöre bağlı değilim. Bugüne kadar kafe, veteriner kliniği, diş hekimi, beslenme uzmanı, şan eğitmeni, matematik koçu, storytelling eğitmeni, spor kulübü, kuyumcu, çanta ve ev tekstili markaları, içecek markası ve tiyatro oyunlarıyla çalıştım. İşlerin bir kısmı bu sayfada, tamamı portfolyoda duruyor.",
+  },
+  {
+    q: "Ajans mısınız? Sete kim geliyor?",
+    a: "Ajans değilim. Reels prodüksiyonunun her adımını ben yapıyorum: metni yazan, sete gelip çeken ve kurgulayan aynı kişi. Arada temsilci ya da hesap yöneticisi yok; görüşmede konuştuğunuz kişiyle çekim günü de karşılaşırsınız.",
   },
   {
     q: "Kimler için uygun?",
@@ -149,9 +153,13 @@ export default function SosyalMedyaVideoPage() {
         intro={
           <>
             <p>
-              İstanbul'da işletmeler ve kişisel markalar için Reels, TikTok ve Shorts'a dikey
-              video çekiyorum. Aylık üretim {AYLIK.price}'den başlıyor: ayda iki çekim günü, sekiz
-              video; metin, çekim, kurgu ve kamera önü koçluğu dahil.
+              İstanbul&apos;da işletmeler ve kişisel markalar için Reels, TikTok ve Shorts&apos;a dikey
+              video çekiyorum. Reels prodüksiyonunun her adımı bende: metni yazıyorum, çekiyorum,
+              kurguluyorum. Bir çekim gününde hedefim dört video.
+            </p>
+            <p>
+              Aylık üretim {AYLIK.price}&apos;den başlıyor: ayda iki çekim günü, sekiz video; metin,
+              çekim, kurgu ve kamera önü koçluğu dahil.
             </p>
             <p>
               Sizden istediğim tek şey, belirlediğimiz gün ve saatte sette olmak.
@@ -182,7 +190,7 @@ export default function SosyalMedyaVideoPage() {
             Sektöre göre
           </p>
           <h2 className="text-display-2 text-foreground mb-8">Sizin İşiniz İçin</h2>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-3">
             <Link
               href="/hizmetler/sosyal-medya-video/klinikler"
               className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
@@ -210,7 +218,22 @@ export default function SosyalMedyaVideoPage() {
               </h3>
               <p className="text-muted-foreground">
                 Konular size en çok sorulan sorulardan çıkar, sette karşınızda bir dinleyici olur.
-                Butik marka, kafe ya da tiyatroysanız işler yukarıda ve portfolyoda.
+                Butik marka ya da kafeyseniz işler yukarıda ve portfolyoda.
+              </p>
+            </Link>
+            <Link
+              href="/hizmetler/sosyal-medya-video/tiyatrolar"
+              className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
+            >
+              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary mb-3">
+                Tiyatrolar
+              </p>
+              <h3 className="font-heading text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                Tiyatro oyunları için →
+              </h3>
+              <p className="text-muted-foreground">
+                Sezon teaser&apos;ı, turne ve sahne duyurusu. Afife ve Zuhal oyunları için
+                çektiğim işler orada.
               </p>
             </Link>
           </div>
