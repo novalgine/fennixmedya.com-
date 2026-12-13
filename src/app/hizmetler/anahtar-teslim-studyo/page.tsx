@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/hizmetler/anahtar-teslim-studyo",
     title: "Anahtar Teslim Stüdyo Kurulumu",
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

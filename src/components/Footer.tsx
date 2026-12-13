@@ -17,7 +17,7 @@ const Footer = () => {
               Fennix Medya
             </h3>
             <p className="font-heading text-[11px] font-semibold uppercase tracking-[0.3em] text-muted-foreground/60 mb-3">
-              Yapım — Fennix Medya · İstanbul · {new Date().getFullYear()}
+              Semih Hasanoğlu · İstanbul · {new Date().getFullYear()}
             </p>
             <p className="text-base text-muted-foreground font-medium">
               İstanbul · Video çekimi ve kurgu
@@ -119,7 +119,7 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="mt-10 pt-6 border-t border-border/30 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground/70">
-            © {new Date().getFullYear()} Fennix Medya. Tüm hakları saklıdır.
+            © {new Date().getFullYear()} Fennix Medya — Semih Hasanoğlu. Tüm hakları saklıdır.
             <span className="block mt-1">Semih Hasanoğlu · Şahıs şirketi</span>
           </p>
           <div className="flex items-center gap-4 flex-wrap justify-center">

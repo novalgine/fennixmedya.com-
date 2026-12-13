@@ -103,7 +103,7 @@ otomatik deploy. `vercel.json` silinemez (proje eski "Vite" preset'iyle kurulu, 
 
 ## Brand Commitments
 
-- **İsim:** Fennix Medya. Tek kişi: Semih Hasanoğlu. İstanbul.
+- **İsim:** Fennix Medya → **Semih Hasanoğlu** (karar: Semih, 14 Aralık 2026; ek yok — Stüdyo/Films/Medya değil). Geçiş kademeli: 1. adım (14 Aralık) sitede ad öne alındı, Google profili "Fennix Medya: Semih Hasanoğlu"; 2. adım semihhasanoglu.com'a taşınma + fennixmedya.com yönlendirmesi; yorum kampanyası isim oturduktan sonra. Sebep: "Fenix Medya" adıyla İstanbul ve Konya'da aynı işi yapan başka işletmeler var. Tek kişi: Semih Hasanoğlu. İstanbul.
 - **Ses:** `TONE.md` **bağlayıcıdır** ve bu dosyadan önce gelir. Kullanıcıya görünen her Türkçe
   metin — başlık, buton, form etiketi, hata mesajı, meta açıklaması, `alt` metni — ona uyar.
   Marka **ben** der, okuyucuya **siz** der, "biz" hiç kullanılmaz. Yasaklı terim tablosu

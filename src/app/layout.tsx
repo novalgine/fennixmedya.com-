@@ -20,8 +20,8 @@ const bigShoulders = Big_Shoulders({
 export const metadata: Metadata = {
   metadataBase: new URL("https://fennixmedya.com"),
   title: {
-    default: "Fennix Medya | İstanbul Video Prodüksiyon",
-    template: "%s | Fennix Medya",
+    default: "Semih Hasanoğlu | İstanbul'da Reels ve Sosyal Medya Videosu · Fennix Medya",
+    template: "%s | Semih Hasanoğlu · Fennix Medya",
   },
   description:
     "İstanbul'da markalar için dikey sosyal medya videosu çekiyorum: Reels, TikTok, Shorts. Metinden kurguya tek elden, kamera önü koçluğu dahil. Ayda iki çekim günü, sekiz video, 30.000 ₺'den.",
@@ -32,22 +32,24 @@ export const metadata: Metadata = {
     "Reels çekimi",
     "profesyonel video çekimi",
     "Fennix Medya",
+    "Semih Hasanoğlu",
+    "Semih Hasanoğlu videograf",
   ],
   authors: [{ name: "Semih Hasanoğlu" }],
-  creator: "Fennix Medya",
+  creator: "Semih Hasanoğlu",
   openGraph: {
     type: "website",
     locale: "tr_TR",
     url: "https://fennixmedya.com",
-    siteName: "Fennix Medya",
-    title: "Fennix Medya | İstanbul Video Prodüksiyon",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
+    title: "Semih Hasanoğlu · Fennix Medya | İstanbul Video Prodüksiyon",
     description:
       "Metni birlikte kurarız, çekimi ve kurguyu ben yaparım. Ayda iki çekim günü, sekiz video. İstanbul.",
     // og:image, app/opengraph-image.tsx dosya konvansiyonundan otomatik gelir
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fennix Medya | İstanbul Video Prodüksiyon",
+    title: "Semih Hasanoğlu · Fennix Medya | İstanbul Video Prodüksiyon",
     description: "İstanbul'da markalar için video çekiyorum.",
   },
   robots: {
@@ -89,6 +91,9 @@ export default function RootLayout({
               "@type": "ProfessionalService",
               "@id": "https://fennixmedya.com/#organization",
               name: "Fennix Medya",
+              // Marka adı kademeli olarak "Semih Hasanoğlu"ya geçiyor (karar: Semih, 14 Aralık 2026).
+              // Google İşletme Profili biçimi: "Fennix Medya: Semih Hasanoğlu".
+              alternateName: ["Fennix Medya: Semih Hasanoğlu", "Semih Hasanoğlu"],
               image: "https://fennixmedya.com/opengraph-image",
               logo: "https://fennixmedya.com/apple-icon",
               description: "İstanbul'da işletmeler ve kişisel markalar için Instagram Reels, TikTok ve YouTube Shorts'a dikey video çekiyorum; metin, çekim ve kurgu tek elden. Aylık üretim 30.000 ₺'den başlıyor. Kurumsal tanıtım filmi ve anahtar teslim stüdyo kurulumu da yapıyorum.",
@@ -98,7 +103,7 @@ export default function RootLayout({
               areaServed: { "@type": "City", name: "İstanbul" },
               address: { "@type": "PostalAddress", addressLocality: "İstanbul", addressCountry: "TR" },
               serviceType: ["Video Prodüksiyon", "Sosyal Medya Video Çekimi", "Kurumsal Tanıtım Filmi", "Anahtar Teslim Stüdyo Kurulumu"],
-              founder: { "@type": "Person", "@id": "https://fennixmedya.com/#person", name: "Semih Hasanoğlu", url: "https://fennixmedya.com/hakkimizda", sameAs: ["https://www.youtube.com/@fennixmedya"] },
+              founder: { "@type": "Person", "@id": "https://fennixmedya.com/#person", name: "Semih Hasanoğlu", jobTitle: "Videograf", url: "https://fennixmedya.com/hakkimizda", sameAs: ["https://www.youtube.com/@fennixmedya"] },
               priceRange: "Aylık 30.000 ₺ – 50.000 ₺",
               sameAs: [
                 "https://www.instagram.com/fennixmedya",
@@ -109,7 +114,7 @@ export default function RootLayout({
               ],
               identifier: { "@type": "PropertyValue", propertyID: "Google Knowledge Graph", value: "/g/11zyxpr6h9" }
             },
-            { "@type": "WebSite", "@id": "https://fennixmedya.com/#website", name: "Fennix Medya", url: "https://fennixmedya.com", publisher: { "@id": "https://fennixmedya.com/#organization" } },
+            { "@type": "WebSite", "@id": "https://fennixmedya.com/#website", name: "Semih Hasanoğlu · Fennix Medya", alternateName: ["Fennix Medya", "Semih Hasanoğlu"], url: "https://fennixmedya.com", publisher: { "@id": "https://fennixmedya.com/#organization" } },
           ],
         }} />
       </head>

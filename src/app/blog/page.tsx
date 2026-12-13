@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: "Blog: Video Prodüksiyon Rehberleri",
     description:
       "Sosyal medya videosu, kamera önü, çekim ve kurgu üzerine rehberler — sette öğrendiklerim.",
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

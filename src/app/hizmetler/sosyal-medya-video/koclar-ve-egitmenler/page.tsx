@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: URL,
     title: "Koçlar ve Eğitmenler için Sosyal Medya Videosu · İstanbul",
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

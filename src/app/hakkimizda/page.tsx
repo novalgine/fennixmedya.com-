@@ -10,7 +10,7 @@ const OZET =
   "Semih Hasanoğlu — üniversitede sinema okudu, işi tiyatroda öğrendi. Dört yıl sahnede oyunculuk ve yönetmenlik yaptıktan sonra İstanbul'da markalar için video çekmeye başladı. Fikirden metne, çekimden kurguya kadar sürecin tamamında.";
 
 export const metadata: Metadata = {
-  title: "Hakkımda",
+  title: { absolute: "Semih Hasanoğlu Kimdir? İstanbul'da Videograf · Fennix Medya" },
   description: OZET,
   alternates: { canonical: "https://fennixmedya.com/hakkimizda" },
   openGraph: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/hakkimizda",
     title: "Hakkımda — Semih Hasanoğlu",
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

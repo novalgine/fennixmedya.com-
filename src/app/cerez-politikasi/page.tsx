@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/cerez-politikasi",
     title: "Çerez Politikası",
     description: "Fennix Medya web sitesi çerez kullanım politikası.",
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

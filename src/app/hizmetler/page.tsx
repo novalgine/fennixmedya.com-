@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/hizmetler",
     title: "Hizmetler",
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

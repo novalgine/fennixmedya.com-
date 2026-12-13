@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: URL,
     title: `Fiyatlar · Aylık Sosyal Medya Video Paketi ${AYLIK.price}'den`,
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

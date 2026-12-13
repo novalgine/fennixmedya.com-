@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/kvkk-aydinlatma-metni",
     title: "KVKK Aydınlatma Metni",
     description: "Fennix Medya Kişisel Verilerin Korunması Kanunu (KVKK) Aydınlatma Metni.",
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

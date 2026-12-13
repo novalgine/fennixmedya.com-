@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/hizmetler/kurumsal-tanitim-filmi",
     title: "Kurumsal Tanıtım Filmi Çekimi",
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

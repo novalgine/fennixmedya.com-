@@ -46,7 +46,7 @@ export function createBlogMetadata(slug: string): Metadata {
       url,
       title: post.title,
       description: post.description,
-      siteName: "Fennix Medya",
+      siteName: "Semih Hasanoğlu · Fennix Medya",
       locale: "tr_TR",
       publishedTime: `${post.date}T00:00:00+03:00`,
       ...(post.dateModified && {

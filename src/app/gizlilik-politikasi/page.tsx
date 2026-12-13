@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/gizlilik-politikasi",
     title: "Gizlilik Politikası",
     description: "Fennix Medya Gizlilik Politikası ve veri güvenliği şartları.",
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

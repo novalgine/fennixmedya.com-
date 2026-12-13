@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/portfolyo",
     title: "Portfolyo: Video Prodüksiyon İşlerimiz",
     description: "Dokuz sektörden markalar için çektiğim video işlerinden bir seçki: dikey sosyal medya videoları ve kurumsal tanıtım filmleri.",
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };

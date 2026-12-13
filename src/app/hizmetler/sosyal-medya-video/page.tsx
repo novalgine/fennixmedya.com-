@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     url: "https://fennixmedya.com/hizmetler/sosyal-medya-video",
     title: TITLE,
     description: OZET,
-    siteName: "Fennix Medya",
+    siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
   },
 };
