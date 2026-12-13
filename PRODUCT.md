@@ -68,7 +68,7 @@ Marmara ve yakın iller öncelikli; uzak şehirler görüşmeye bağlı. Kanıt:
 üç ay Ankara'ya gidildi (iş bitti, sürmüyor; video sayısı kesin bilinmiyor — sayı yazılmaz).
 
 **Müşteri kimlikleri (sayfa yazarken):** Derya Kayaalp — şan eğitmeni; Bilal Şendir —
-matematik koçu; Vet House — veteriner kliniği, 6 aydır aylık düzenli müşteri, iş sürüyor (2026-09-22); Petadress — veteriner kliniği, tanıtım filmi; Ayzıt Umay — diş hekimi.
+matematik koçu; Vet House — veteriner kliniği, aylık düzenli müşteri, iş sürüyor (Semih, 2026-12-14; başlangıç ayı bilinmiyor — süre yazılmaz); Petadress — veteriner kliniği, tanıtım filmi; Ayzıt Umay — diş hekimi.
 Hekimlerle çalışmaya dair Semih'e özgü bir yöntem/bilgi yok — uydurulmaz, süreç ve
 mevzuat bilgisiyle yazılır.
 

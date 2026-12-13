@@ -58,7 +58,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Hangi kliniklerle çalıştınız?",
-    a: "Vet House veteriner kliniğiyle altı aydır çalışıyorum, iş sürüyor. Diş hekimi Ayzıt Umay ile Ankara'da üç ay çalıştım. Petadress veteriner kliniği için tanıtım filmi çektim. Üçünün de videoları bu sayfada.",
+    a: "Vet House veteriner kliniğiyle her ay düzenli çalışıyorum, iş sürüyor. Diş hekimi Ayzıt Umay ile Ankara'da üç ay çalıştım. Petadress veteriner kliniği için tanıtım filmi çektim. Üçünün de videoları bu sayfada.",
   },
   {
     q: "Hasta görüntüsü olmadan video çekilir mi?",

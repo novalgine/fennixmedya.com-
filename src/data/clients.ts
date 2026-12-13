@@ -27,7 +27,7 @@ export const clientGroups: ClientGroup[] = [
   {
     sector: "Sağlık & Medikal",
     clients: [
-      { name: "Vethouse Pet Sağlık Merkezi", marquee: "Vethouse", note: "6 aydır sürüyor" },
+      { name: "Vethouse Pet Sağlık Merkezi", marquee: "Vethouse", note: "Aylık düzenli, sürüyor" },
       { name: "Petadress Veteriner Kliniği", marquee: "Petadress", note: "Tanıtım filmi" },
       { name: "Dt. Ayzıt Umay", note: "Klinik ve ressamlık sayfası" },
     ],
