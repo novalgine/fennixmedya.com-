@@ -30,11 +30,12 @@ export interface PortfolioItem {
  * Ana sayfadaki film şeridinin sırası (Semih, 2026-09-22): Afife → Zuhal → Vavelya →
  * ZaKofi → Ayzıt Umay → Boogold → Melis → Vet House → Petadress → Buzdağı →
  * Herwish, Uyaran → Berke en sonda. Listede olmayan iş şeride girmez.
- * 2026-12-25: Bovary (Atopos Tiyatro) Afife'nin, MK Fashion Zuhal'in arkasına eklendi.
+ * 2026-12-25: Bovary (Atopos Tiyatro) ve Pürtelaş Afife'nin, MK Fashion Zuhal'in arkasına eklendi.
  */
 export const filmStripOrder: string[] = [
   "afife-3sezon", "afife-turne", "afife-harbiye", "afife",
   "bovary-1", "bovary-2",
+  "purtelas-psm",
   "zuhal",
   "mkfashion-palto", "mkfashion-ceket",
   "vavelya-2", "vavelya-karpuz", "vavelya-cilek", "vavelya-limon", "vaveyla",
@@ -51,7 +52,7 @@ export const filmStripOrder: string[] = [
 ];
 
 export const portfolioData: PortfolioItem[] = [
-  // Aralık 2026 — Atopos Tiyatro ve MK Fashion
+  // Aralık 2026 — Atopos Tiyatro, MK Fashion ve Pürtelaş Tiyatrosu
   {
     id: "bovary-1",
     sector: "tiyatro",
@@ -75,6 +76,18 @@ export const portfolioData: PortfolioItem[] = [
     format: "Dikey",
     videoSrc: "/videos/portfolyo/mkfashion-palto.mp4",
     thumbnailSrc: "/videos/portfolyo/mkfashion-palto.jpg",
+  },
+  {
+    id: "purtelas-psm",
+    sector: "tiyatro",
+    uploadDate: "2026-12-25",
+    description: "Pürtelaş Tiyatrosu için Zorlu PSM'de çekilen dikey video: PSM Atölye'nin 6. dönem açılışı. Küratör Serdar Biliş.",
+    title: "Pürtelaş Tiyatrosu",
+    subtitle: "Tiyatro · PSM Atölye, 6. dönem",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/purtelas-psm.mp4",
+    thumbnailSrc: "/videos/portfolyo/purtelas-psm.jpg",
   },
   {
     id: "bovary-2",

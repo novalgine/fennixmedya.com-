@@ -14,14 +14,15 @@ import { packages } from "@/data/pricing";
  * Tiyatrolar sayfası — Semih'in isteğiyle açıldı (14 Aralık 2026: "Afife'nin işini yapıyorum,
  * tiyatrolara içerik tarafında da bunu promote edebiliriz").
  * Yalnızca gerçek işler kullanılır: Afife (Ocak 2026'dan beri sürüyor; 3. sezon teaser'ı,
- * turne, Harbiye), Bovary (Atopos Tiyatro, Aralık 2026, iki video) ve Zuhal (Edinburgh'a
+ * turne, Harbiye), Bovary (Atopos Tiyatro, Aralık 2026, iki video), Pürtelaş
+ * Tiyatrosu (PSM Atölye, Aralık 2026; Zorlu PSM müşteri değil, mekân) ve Zuhal (Edinburgh'a
  * katılmaya hak kazanan oyun, teaser). Bilet satışı,
  * doluluk ya da izlenme sonucu yazılmaz — elde ölçülmüş sonuç yok.
  */
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/tiyatrolar";
 
-const OZET = `Tiyatro oyunları ve topluluklar için dikey sosyal medya videosu: sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları. Afife, Bovary ve Zuhal oyunları için çektim. Sezon boyunca aylık ${AYLIK.price}'den ya da tek seferlik.`;
+const OZET = `Tiyatro oyunları ve topluluklar için dikey sosyal medya videosu: sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları. Afife, Bovary ve Zuhal oyunları ile Pürtelaş Tiyatrosu için çektim. Sezon boyunca aylık ${AYLIK.price}'den ya da tek seferlik.`;
 
 const TITLE = "Tiyatro Oyunları için Teaser ve Sosyal Medya Videosu · İstanbul";
 
@@ -61,7 +62,7 @@ const STEPS = [
 const FAQS: Faq[] = [
   {
     q: "Hangi tiyatro işlerini yaptınız?",
-    a: "Afife oyunu için Ocak 2026'dan beri çekiyorum: üçüncü sezon teaser'ı, turne tanıtımı, Harbiye sahnesi duyurusu ve turne videoları. Atopos Tiyatro'nun Bovary oyunu için iki tanıtım videosu çektim; her ikisi de farklı temsil tarihleri için ayrı versiyonlarla teslim edildi. Edinburgh Festivali'ne katılmaya hak kazanan Zuhal oyunu için de teaser çektim. Hepsi bu sayfada ve portfolyoda.",
+    a: "Afife oyunu için Ocak 2026'dan beri çekiyorum: üçüncü sezon teaser'ı, turne tanıtımı, Harbiye sahnesi duyurusu ve turne videoları. Atopos Tiyatro'nun Bovary oyunu için iki tanıtım videosu çektim; her ikisi de farklı temsil tarihleri için ayrı versiyonlarla teslim edildi. Pürtelaş Tiyatrosu için Zorlu PSM'de, PSM Atölye'nin 6. dönem açılışını çektim. Edinburgh Festivali'ne katılmaya hak kazanan Zuhal oyunu için de teaser çektim. Hepsi bu sayfada ve portfolyoda.",
   },
   {
     q: "Tiyatroyla ne ilginiz var?",
@@ -134,8 +135,8 @@ export default function TiyatrolarPage() {
       <ServiceWorks
         eyebrow="Teslim edilen işler"
         heading="Tiyatro İşleri"
-        sub="Afife oyununun sezon, turne ve Harbiye videoları; Atopos Tiyatro'nun Bovary oyununun iki tanıtım videosu; Edinburgh Festivali'ne katılmaya hak kazanan Zuhal oyununun teaser'ı. Hepsini ben çektim, ben kurguladım."
-        ids={["afife-3sezon", "afife-turne", "bovary-1", "bovary-2", "afife-harbiye", "afife", "zuhal"]}
+        sub="Afife oyununun sezon, turne ve Harbiye videoları; Atopos Tiyatro'nun Bovary oyununun iki tanıtım videosu; Pürtelaş Tiyatrosu için PSM Atölye videosu; Edinburgh Festivali'ne katılmaya hak kazanan Zuhal oyununun teaser'ı. Hepsini ben çektim, ben kurguladım."
+        ids={["afife-3sezon", "afife-turne", "bovary-1", "bovary-2", "purtelas-psm", "afife-harbiye", "afife", "zuhal"]}
       />
       <ServiceSteps
         eyebrow="Bir sezon boyunca"

@@ -23,6 +23,7 @@ export const clientGroups: ClientGroup[] = [
       { name: "Afife Tiyatro Oyunu", marquee: "Afife Tiyatro", note: "Ocak 2026'dan beri sürüyor" },
       { name: "Zuhal", note: "Edinburgh Festivali'ne katılmaya hak kazandı — Öykü Su Okur" },
       { name: "Atopos Tiyatro", note: "Bovary oyunu" },
+      { name: "Pürtelaş Tiyatrosu", note: "PSM Atölye videosu" },
     ],
   },
   {

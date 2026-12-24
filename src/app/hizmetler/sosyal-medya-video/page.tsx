@@ -232,8 +232,8 @@ export default function SosyalMedyaVideoPage() {
                 Tiyatro oyunları için →
               </h3>
               <p className="text-muted-foreground">
-                Sezon teaser&apos;ı, turne ve sahne duyurusu. Afife, Bovary ve Zuhal oyunları için
-                çektiğim işler orada.
+                Sezon teaser&apos;ı, turne ve sahne duyurusu. Afife, Bovary ve Zuhal oyunları ile
+                Pürtelaş Tiyatrosu için çektiğim işler orada.
               </p>
             </Link>
           </div>
