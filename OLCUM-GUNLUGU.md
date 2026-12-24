@@ -170,6 +170,14 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 
 - **21 Aralık 2026, 15:03:** sihirbazdan form geldi; 3 dakika sonra Cal.com'dan 22 Aralık 09:00 görüşmesi alındı. Talep: dikey video, tek seferlik, sadece çekim ve kurgu; bir tiyatro.
 - **Kaynak:** form e-postasında `utm: chatgpt.com`, ilk açılan sayfa **`/hizmetler/sosyal-medya-video/tiyatrolar`**. Bu sayfa 14 Aralık'ta yayına girdi (3b7bb72); talep 7 gün sonra geldi. "Beni nereden buldu" alanı boş bırakılmış; kaynağı otomatik kayıt yakaladı.
-- Semih 25 Aralık'ta siteden bir müşteri geldiğini söyledi. 15 Kasım'dan beri gelen kutusundaki tek form ve tek Cal.com kaydı bu olduğu için aynı kişi olduğu varsayılıyor; Semih'in teyidi bekleniyor.
+- **İş alındı** (Semih, 25 Aralık). Tutar kayıtlı değil. 2 Aralık'taki müşteriden sonra yapay zekâdan gelen ikinci iş; kaynağı kayıtla doğrulanan ilk iş.
 - Site dışı işler (yorum, İşletme Profili, LinkedIn metinleri, ilk yapay zekâ müşterisine soru) bu tarihte yapılmamıştı.
-- Vercel, Search Console ve GA4 rakamları: oturumlar kapalıydı, okunamadı.
+- **Search Console (25 Kasım–22 Aralık, 28 gün):** 9 tıklama, 305 gösterim, TO %3, konum 10,9 (27 Ekim: 9 / 294 / %3,1 / 8,4). Google araması yerinde sayıyor.
+  - Sayfalar: ana sayfa 3 tıklama / 55 gösterim · anahtar teslim stüdyo 2 / 10 · kurumsal tanıtım filmi yazısı 1 / 71 · YouTube kanalı yazısı 1 / 60. Sorgular: "kurumsal tanıtım filmi" 44 gösterim / 1 tıklama · "fennix" 19 / 0.
+  - Üretken yapay zekâ raporu (yalnızca Google; ilk kez okundu): 20 gösterim, 2 tıklama; ikisi de anahtar teslim stüdyo.
+  - Dizin: 27 içeride, 21 dışarıda. 4 adet 404 ile "tarandı" listesindeki 12 adresin görünen 10'u sayfa değil (yazı tipi, simge, görsel dosyası, kaldırılmış YouTube hizmeti). **"Keşfedildi, dizinde değil" 5 adresin hepsi yeni satış içeriği: /fiyatlar, klinikler, koçlar ve eğitmenler, tiyatrolar, aylık Reels fiyatı yazısı.** Yani ChatGPT'den iş getiren tiyatrolar sayfası Google'da yok.
+  - Dış bağlantı: 0.
+- **GA4:** son 7 gün sıfır. Yalnızca çerez onayı verenleri sayıyor; 21 Aralık'taki form da görünmüyor. Trafik ölçüsü olarak kullanılamaz.
+- **Vercel Analytics:** oturum kapalı, ziyaretçi sayısı okunamadı.
+- Search Console mülkü `https://fennixmedya.com/` (URL öneki); `sc-domain:` biçimi "sahiplik doğrulanamadı" hatası verir.
+- Not: `www.fennixmedya.com` ana adrese yönlenmiyor, 200 dönüyor (canonical doğru).
