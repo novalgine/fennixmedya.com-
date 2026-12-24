@@ -178,6 +178,11 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
   - Dizin: 27 içeride, 21 dışarıda. 4 adet 404 ile "tarandı" listesindeki 12 adresin görünen 10'u sayfa değil (yazı tipi, simge, görsel dosyası, kaldırılmış YouTube hizmeti). **"Keşfedildi, dizinde değil" 5 adresin hepsi yeni satış içeriği: /fiyatlar, klinikler, koçlar ve eğitmenler, tiyatrolar, aylık Reels fiyatı yazısı.** Yani ChatGPT'den iş getiren tiyatrolar sayfası Google'da yok.
   - Dış bağlantı: 0.
 - **GA4:** son 7 gün sıfır. Yalnızca çerez onayı verenleri sayıyor; 21 Aralık'taki form da görünmüyor. Trafik ölçüsü olarak kullanılamaz.
-- **Vercel Analytics:** oturum kapalı, ziyaretçi sayısı okunamadı.
+- **Vercel Analytics, son 30 gün:** 132 ziyaretçi (önceki 30 güne göre +%9; 27 Ekim'de 89), 391 sayfa görüntüleme (+%31; 27 Ekim'de 213), hemen çıkma %22. Son 7 gün: 52 ziyaretçi (+%63), 129 görüntüleme, hemen çıkma %37.
+  - Kaynak (30 gün): l.instagram.com 35 · google.com 11 (+1 .com.tr) · linkedin 3+2 · facebook 4 · **chatgpt.com 2**; kalan doğrudan ya da bilinmiyor.
+  - Sayfalar (30 gün): ana sayfa 69 · **/fiyatlar 16 · tiyatrolar 13** · hakkımda 8 · **koçlar 8** · sosyal medya video 7 · portfolyo 7. Aralık'ta açılan üç sayfa ana sayfadan sonraki ilk beşte.
+  - Ülke: Türkiye %67 (27 Ekim'de %53), ABD %15, Singapur %5, Hong Kong %4 (bot payı düşmüş görünüyor).
+  - Doğru adres: `vercel.com/semihs-projects-e3b3066a/fennix-vision-craft-main/analytics`.
 - Search Console mülkü `https://fennixmedya.com/` (URL öneki); `sc-domain:` biçimi "sahiplik doğrulanamadı" hatası verir.
 - Not: `www.fennixmedya.com` ana adrese yönlenmiyor, 200 dönüyor (canonical doğru).
+- **25 Aralık'ta beş sayfa için dizine ekleme isteği gönderildi** (Search Console → URL denetimi; beşi de "Dizine eklenmesi istendi" onayı aldı): tiyatrolar, /fiyatlar, klinikler, koçlar ve eğitmenler, aylık Reels fiyatı yazısı. Ocak ölçümünde dizine girip girmediklerine bakılacak.
