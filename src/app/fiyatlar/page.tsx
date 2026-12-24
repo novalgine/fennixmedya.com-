@@ -15,7 +15,7 @@ import { packages, pricingNotes, PRICES_CHECKED } from "@/data/pricing";
  * (data/pricing.ts) gelir; bu sayfada yeni rakam uydurulmaz.
  */
 const AYLIK = packages.find((p) => p.id === "aylik")!;
-// Video başına düşen tutar başlangıç fiyatından hesaplanır (30.000 ₺ / 8 = 3.750 ₺) — elle yazılmaz.
+// Video başına düşen tutar başlangıç fiyatından hesaplanır (40.000 ₺ / 8 = 5.000 ₺) — elle yazılmaz.
 const AYLIK_VIDEO = 8;
 const VIDEO_BASI = `${(Number(AYLIK.price.replace(/[^0-9]/g, "")) / AYLIK_VIDEO).toLocaleString("tr-TR")} ₺`;
 const TAM = packages.find((p) => p.id === "tam")!;

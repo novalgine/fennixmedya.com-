@@ -75,7 +75,7 @@ mevzuat bilgisiyle yazılır.
 **Yazım kuralı:** yuvarlak/yaklaşık rakam yazılmaz ("civarı", "yaklaşık 20"). Sayı ya kesin
 bilinir ya hiç yazılmaz.
 
-**Fiyat (sitede açık):** Aylık üretim 30.000 ₺'den başlar · Tam kapsam 50.000 ₺ bandı
+**Fiyat (sitede açık):** Aylık üretim 40.000 ₺'den başlar · Tam kapsam 60.000 ₺ bandı
 (üretim + sosyal medya yönetimi + Meta reklam yönetimi) · Tek seferlik proje kapsama göre,
 sabit fiyat verilmiyor.
 
@@ -89,7 +89,7 @@ sabit fiyat verilmiyor.
 elemeye ayarlanacak; mevcut denge korunur, yapısal değişiklik yerine iyileştirme yapılır.
 (Onay: 2026-08-17)
 
-**Odak:** Önümüzdeki dönemde sitenin getirmesi istenen iş **aylık üretim (30.000 ₺)** koludur.
+**Odak:** Önümüzdeki dönemde sitenin getirmesi istenen iş **aylık üretim (40.000 ₺)** koludur.
 Diğer üç kol (tam kapsam, tek seferlik kurumsal proje, anahtar teslim stüdyo) durur ama
 öncelik değildir. (Onay: 2026-08-17)
 

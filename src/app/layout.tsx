@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Semih Hasanoğlu · Fennix Medya",
   },
   description:
-    "İstanbul'da markalar için dikey sosyal medya videosu çekiyorum: Reels, TikTok, Shorts. Metinden kurguya tek elden, kamera önü koçluğu dahil. Ayda iki çekim günü, sekiz video, 30.000 ₺'den.",
+    "İstanbul'da markalar için dikey sosyal medya videosu çekiyorum: Reels, TikTok, Shorts. Metinden kurguya tek elden, kamera önü koçluğu dahil. Ayda iki çekim günü, sekiz video, 40.000 ₺'den.",
   keywords: [
     "video prodüksiyon İstanbul",
     "kurumsal tanıtım filmi",
@@ -96,7 +96,7 @@ export default function RootLayout({
               alternateName: ["Fennix Medya: Semih Hasanoğlu", "Semih Hasanoğlu"],
               image: "https://fennixmedya.com/opengraph-image",
               logo: "https://fennixmedya.com/apple-icon",
-              description: "İstanbul'da işletmeler ve kişisel markalar için Instagram Reels, TikTok ve YouTube Shorts'a dikey video çekiyorum; metin, çekim ve kurgu tek elden. Aylık üretim 30.000 ₺'den başlıyor. Kurumsal tanıtım filmi ve anahtar teslim stüdyo kurulumu da yapıyorum.",
+              description: "İstanbul'da işletmeler ve kişisel markalar için Instagram Reels, TikTok ve YouTube Shorts'a dikey video çekiyorum; metin, çekim ve kurgu tek elden. Aylık üretim 40.000 ₺'den başlıyor. Kurumsal tanıtım filmi ve anahtar teslim stüdyo kurulumu da yapıyorum.",
               url: "https://fennixmedya.com",
               legalName: "Semih Hasanoğlu (şahıs şirketi)",
               telephone: "+905467407084",
@@ -104,7 +104,7 @@ export default function RootLayout({
               address: { "@type": "PostalAddress", addressLocality: "İstanbul", addressCountry: "TR" },
               serviceType: ["Video Prodüksiyon", "Sosyal Medya Video Çekimi", "Kurumsal Tanıtım Filmi", "Anahtar Teslim Stüdyo Kurulumu"],
               founder: { "@type": "Person", "@id": "https://fennixmedya.com/#person", name: "Semih Hasanoğlu", jobTitle: "Videograf", url: "https://fennixmedya.com/hakkimizda", sameAs: ["https://www.youtube.com/@fennixmedya"] },
-              priceRange: "Aylık 30.000 ₺ – 50.000 ₺",
+              priceRange: "Aylık 40.000 ₺ – 60.000 ₺",
               sameAs: [
                 "https://www.instagram.com/fennixmedya",
                 "https://www.linkedin.com/company/fennix-medya",

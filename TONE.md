@@ -378,7 +378,7 @@ Müşteri sözleri **hiçbir koşulda** bu kurallara uydurulmaz. Referans alınt
 - "Başlayan fiyatlarla" yazıp rakamı gizleme.
 - Aciliyet ve kıtlık cümlesi kurma.
 
-**Example opening sentence in this channel:** "Aylık 30.000 ₺: iki çekim günü, sekiz video. Ödemeyi çekim gününün sonunda alıyorum."
+**Example opening sentence in this channel:** "Aylık 40.000 ₺: iki çekim günü, sekiz video. Ödemeyi çekim gününün sonunda alıyorum."
 
 ---
 

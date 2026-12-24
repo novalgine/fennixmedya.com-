@@ -13,7 +13,7 @@ export const packages: Package[] = [
   {
     id: "aylik",
     name: "Aylık Üretim",
-    price: "30.000 ₺",
+    price: "40.000 ₺",
     unit: "/ ay başlangıç",
     includes: [
       "Ayda 8 video",
@@ -27,7 +27,7 @@ export const packages: Package[] = [
   {
     id: "tam",
     name: "Tam Kapsam",
-    price: "50.000 ₺",
+    price: "60.000 ₺",
     unit: "/ ay bandı",
     includes: [
       "Aylık üretimin tamamı",
@@ -53,7 +53,7 @@ export const packages: Package[] = [
  * değiştiğinde veya Semih yeniden teyit ettiğinde güncellenir — süs olsun diye ilerletilmez.
  * Yapay zekâ asistanları tarihli fiyatı daha güvenilir buluyor (GEO raporu, 2 Aralık 2026).
  */
-export const PRICES_CHECKED = "2026-12-02";
+export const PRICES_CHECKED = "2026-12-25";
 const pricesCheckedTr = new Date(PRICES_CHECKED).toLocaleDateString("tr-TR", {
   day: "numeric",
   month: "long",
