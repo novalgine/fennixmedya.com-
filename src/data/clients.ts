@@ -23,13 +23,14 @@ export const clientGroups: ClientGroup[] = [
       { name: "Afife Tiyatro Oyunu", marquee: "Afife Tiyatro", note: "Ocak 2026'dan beri sürüyor" },
       { name: "Zuhal", note: "Edinburgh Festivali'ne katılmaya hak kazandı — Öykü Su Okur" },
       { name: "Atopos Tiyatro", note: "Bovary oyunu" },
-      { name: "Pürtelaş Tiyatrosu", note: "PSM Atölye videosu" },
+      { name: "Pürtelaş Tiyatro", note: "PSM Atölye videosu" },
     ],
   },
   {
     sector: "Sağlık & Medikal",
     clients: [
       { name: "Vethouse Pet Sağlık Merkezi", marquee: "Vethouse", note: "Aylık düzenli, sürüyor" },
+      { name: "VetMR Pet Görüntüleme Merkezi", marquee: "VetMR", note: "Tanıtım ve röportaj videoları" },
       { name: "Petadress Veteriner Kliniği", marquee: "Petadress", note: "Tanıtım filmi" },
       { name: "Dt. Ayzıt Umay", note: "Klinik ve ressamlık sayfası" },
     ],

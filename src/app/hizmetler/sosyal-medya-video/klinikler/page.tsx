@@ -58,7 +58,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Hangi kliniklerle çalıştınız?",
-    a: "Vet House veteriner kliniğiyle her ay düzenli çalışıyorum, iş sürüyor. Diş hekimi Ayzıt Umay ile Ankara'da üç ay çalıştım. Petadress veteriner kliniği için tanıtım filmi çektim. Üçünün de videoları bu sayfada.",
+    a: "Vet House veteriner kliniğiyle her ay düzenli çalışıyorum, iş sürüyor. Diş hekimi Ayzıt Umay ile Ankara'da üç ay çalıştım. Petadress veteriner kliniği için tanıtım filmi, VetMR Pet Görüntüleme Merkezi için tanıtım ve röportaj videoları çektim. Hepsinin videoları bu sayfada.",
   },
   {
     q: "Hasta görüntüsü olmadan video çekilir mi?",
@@ -138,8 +138,8 @@ export default function KliniklerPage() {
       <ServiceWorks
         eyebrow="Teslim edilen işler"
         heading="Klinik İşleri"
-        sub="Diş hekimi Ayzıt Umay için Ankara'da çektiğim video başta; ardından Vet House ve Petadress veteriner klinikleri. Hepsini ben çektim, ben kurguladım."
-        ids={["umay", "vethouse-eylul", "vethouse-koray", "vethouse", "petadress"]}
+        sub="Diş hekimi Ayzıt Umay için Ankara'da çektiğim video başta; ardından Vet House ve Petadress veteriner klinikleri ile VetMR Pet Görüntüleme Merkezi. Hepsini ben çektim, ben kurguladım."
+        ids={["umay", "vethouse-eylul", "vethouse-koray", "vethouse", "vetmr-merkez", "vetmr-rapor", "petadress"]}
       />
       <ServiceSteps
         eyebrow="Bir çekim günü"

@@ -22,8 +22,8 @@
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/purtelas-psm.jpg</video:thumbnail_loc>
-      <video:title>Pürtelaş Tiyatrosu</video:title>
-      <video:description>Pürtelaş Tiyatrosu için Zorlu PSM'de çekilen dikey video: PSM Atölye'nin 6. dönem açılışı. Küratör Serdar Biliş.</video:description>
+      <video:title>Pürtelaş Tiyatro</video:title>
+      <video:description>Pürtelaş Tiyatro için Zorlu PSM'de çekilen dikey video: PSM Atölye'nin 6. dönem açılışı. Küratör Serdar Biliş.</video:description>
       <video:content_loc>https://fennixmedya.com/videos/portfolyo/purtelas-psm.mp4</video:content_loc>
       <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
@@ -34,6 +34,15 @@
       <video:title>ZaKofi</video:title>
       <video:description>Fatih'teki ZaKofi kafesi için çekilen dikey video: çekirdek kahvenin tartılıp öğütülmesi ve paketlenmesi.</video:description>
       <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-paket.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/vetmr-merkez.jpg</video:thumbnail_loc>
+      <video:title>VetMR</video:title>
+      <video:description>VetMR Pet Görüntüleme Merkezi için çekilen dikey tanıtım videosu: MR odası, cihazlar ve eğitim bölümü.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/vetmr-merkez.mp4</video:content_loc>
       <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
@@ -80,6 +89,15 @@
       <video:description>Vet House veteriner kliniği için çekilen bilgilendirme videosu: kedilerde megakolon hastalığı. Anlatan: Prof. Dr. Suphi Erdem Acar.</video:description>
       <video:content_loc>https://fennixmedya.com/videos/portfolyo/vethouse-eylul.mp4</video:content_loc>
       <video:publication_date>2026-09-22</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/vetmr-rapor.jpg</video:thumbnail_loc>
+      <video:title>VetMR</video:title>
+      <video:description>VetMR Pet Görüntüleme Merkezi için çekilen röportaj videosu: tahliller ve MR tek raporda toplanabilir mi? Anlatan: Başhekim Vet. Hek. Edip Kocaman.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/vetmr-rapor.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>

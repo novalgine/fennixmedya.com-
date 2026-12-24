@@ -44,6 +44,7 @@ export const filmStripOrder: string[] = [
   "boogold",
   "melis",
   "vethouse-eylul", "vethouse-koray", "vethouse",
+  "vetmr-merkez", "vetmr-rapor",
   "petadress",
   "buzdagi",
   "herwish-1", "herwish-birkin",
@@ -52,7 +53,7 @@ export const filmStripOrder: string[] = [
 ];
 
 export const portfolioData: PortfolioItem[] = [
-  // Aralık 2026 — Atopos Tiyatro, MK Fashion ve Pürtelaş Tiyatrosu
+  // Aralık 2026 — Atopos Tiyatro, MK Fashion ve Pürtelaş Tiyatro
   {
     id: "bovary-1",
     sector: "tiyatro",
@@ -81,8 +82,8 @@ export const portfolioData: PortfolioItem[] = [
     id: "purtelas-psm",
     sector: "tiyatro",
     uploadDate: "2026-12-25",
-    description: "Pürtelaş Tiyatrosu için Zorlu PSM'de çekilen dikey video: PSM Atölye'nin 6. dönem açılışı. Küratör Serdar Biliş.",
-    title: "Pürtelaş Tiyatrosu",
+    description: "Pürtelaş Tiyatro için Zorlu PSM'de çekilen dikey video: PSM Atölye'nin 6. dönem açılışı. Küratör Serdar Biliş.",
+    title: "Pürtelaş Tiyatro",
     subtitle: "Tiyatro · PSM Atölye, 6. dönem",
     category: "Sosyal Medya",
     format: "Dikey",
@@ -100,6 +101,18 @@ export const portfolioData: PortfolioItem[] = [
     format: "Dikey",
     videoSrc: "/videos/portfolyo/zakofi-paket.mp4",
     thumbnailSrc: "/videos/portfolyo/zakofi-paket.jpg",
+  },
+  {
+    id: "vetmr-merkez",
+    sector: "klinik",
+    uploadDate: "2026-12-25",
+    description: "VetMR Pet Görüntüleme Merkezi için çekilen dikey tanıtım videosu: MR odası, cihazlar ve eğitim bölümü.",
+    title: "VetMR",
+    subtitle: "Pet görüntüleme merkezi · Merkez tanıtımı",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/vetmr-merkez.mp4",
+    thumbnailSrc: "/videos/portfolyo/vetmr-merkez.jpg",
   },
   {
     id: "bovary-2",
@@ -161,6 +174,18 @@ export const portfolioData: PortfolioItem[] = [
     format: "Dikey",
     videoSrc: "/videos/portfolyo/vethouse-eylul.mp4",
     thumbnailSrc: "/videos/portfolyo/vethouse-eylul.jpg",
+  },
+  {
+    id: "vetmr-rapor",
+    sector: "klinik",
+    uploadDate: "2026-12-25",
+    description: "VetMR Pet Görüntüleme Merkezi için çekilen röportaj videosu: tahliller ve MR tek raporda toplanabilir mi? Anlatan: Başhekim Vet. Hek. Edip Kocaman.",
+    title: "VetMR",
+    subtitle: "Pet görüntüleme merkezi · Tahliller ve MR tek raporda",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/vetmr-rapor.mp4",
+    thumbnailSrc: "/videos/portfolyo/vetmr-rapor.jpg",
   },
   {
     id: "zakofi-dukkan",

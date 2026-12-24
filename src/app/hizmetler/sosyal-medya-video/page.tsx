@@ -203,7 +203,7 @@ export default function SosyalMedyaVideoPage() {
               </h3>
               <p className="text-muted-foreground">
                 Konular hasta sorularından çıkar, metin sağlık tanıtımının sınırında kalır, çekim
-                klinikte olur. Bir diş hekimi ve iki veteriner kliniğiyle yaptığım işler orada.
+                klinikte olur. Bir diş hekimi, iki veteriner kliniği ve bir pet görüntüleme merkeziyle yaptığım işler orada.
               </p>
             </Link>
             <Link
@@ -233,7 +233,7 @@ export default function SosyalMedyaVideoPage() {
               </h3>
               <p className="text-muted-foreground">
                 Sezon teaser&apos;ı, turne ve sahne duyurusu. Afife, Bovary ve Zuhal oyunları ile
-                Pürtelaş Tiyatrosu için çektiğim işler orada.
+                Pürtelaş Tiyatro için çektiğim işler orada.
               </p>
             </Link>
           </div>
