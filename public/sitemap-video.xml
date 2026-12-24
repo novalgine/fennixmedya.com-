@@ -30,10 +30,28 @@
       <video:live>no</video:live>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-paket.jpg</video:thumbnail_loc>
+      <video:title>ZaKofi</video:title>
+      <video:description>Fatih'teki ZaKofi kafesi için çekilen dikey video: çekirdek kahvenin tartılıp öğütülmesi ve paketlenmesi.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-paket.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/bovary-2.jpg</video:thumbnail_loc>
       <video:title>Bovary</video:title>
       <video:description>Atopos Tiyatro'nun tek kişilik oyunu Bovary için, oyun akışından çekilen ikinci dikey video.</video:description>
       <video:content_loc>https://fennixmedya.com/videos/portfolyo/bovary-2.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-kahve.jpg</video:thumbnail_loc>
+      <video:title>ZaKofi</video:title>
+      <video:description>ZaKofi için çekilen kısa dikey tanıtım videosu: kahve, çikolata ve kafenin havası.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-kahve.mp4</video:content_loc>
       <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
@@ -66,6 +84,15 @@
       <video:live>no</video:live>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-dukkan.jpg</video:thumbnail_loc>
+      <video:title>ZaKofi</video:title>
+      <video:description>ZaKofi'nin Fatih'teki dükkânını, kahve ve çikolata çeşitlerini gösteren dikey tanıtım videosu.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-dukkan.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/uyaran-yuzme.jpg</video:thumbnail_loc>
       <video:title>Uyaran Spor Kulübü</video:title>
       <video:description>Uyaran Spor Kulübü için çekilen dikey video: otizmli çocuklar için yüzme eğitimi.</video:description>
@@ -93,6 +120,15 @@
       <video:live>no</video:live>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-matcha.jpg</video:thumbnail_loc>
+      <video:title>ZaKofi</video:title>
+      <video:description>ZaKofi için çekilen dikey içecek videosu: buzlu matcha'nın adım adım hazırlanışı.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-matcha.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/vethouse-koray.jpg</video:thumbnail_loc>
       <video:title>Vet House</video:title>
       <video:description>Vet House veteriner kliniği için çekilen bilgilendirme videosu: evde fark edilebilecek ilk belirtiler. Anlatan: Vet. Hek. Koray Tekin.</video:description>
@@ -116,6 +152,15 @@
       <video:description>Herwish Home için çekilen dikey çanta tanıtım videosu.</video:description>
       <video:content_loc>https://fennixmedya.com/videos/portfolyo/herwish-birkin.mp4</video:content_loc>
       <video:publication_date>2026-09-22</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-buzlu.jpg</video:thumbnail_loc>
+      <video:title>ZaKofi</video:title>
+      <video:description>ZaKofi'nin buzlu kahve çeşitleri için çekilen dikey ürün videosu.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/zakofi-buzlu.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
