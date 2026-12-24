@@ -3,6 +3,42 @@
   <url>
     <loc>https://fennixmedya.com/portfolyo</loc>
     <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/bovary-1.jpg</video:thumbnail_loc>
+      <video:title>Bovary</video:title>
+      <video:description>Atopos Tiyatro'nun Bovary oyunu (Bir Madam Bovary Yankısı) için çekilen dikey tanıtım videosu. Sahnede Bahar Hacıbektaşoğlu.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/bovary-1.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/mkfashion-palto.jpg</video:thumbnail_loc>
+      <video:title>MK Fashion</video:title>
+      <video:description>Deri ve kürk giyim markası MK Fashion için çekilen Rusça dikey ürün videosu: Medine Kaya deri paltoyu anlatıyor. Rusça altyazı ve hareketli yazılarla.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/mkfashion-palto.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/bovary-2.jpg</video:thumbnail_loc>
+      <video:title>Bovary</video:title>
+      <video:description>Atopos Tiyatro'nun tek kişilik oyunu Bovary için, oyun akışından çekilen ikinci dikey video.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/bovary-2.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/mkfashion-ceket.jpg</video:thumbnail_loc>
+      <video:title>MK Fashion</video:title>
+      <video:description>MK Fashion için çekilen Rusça dikey ürün videosu: Medine Kaya deri ceketi kameraya anlatıyor.</video:description>
+      <video:content_loc>https://fennixmedya.com/videos/portfolyo/mkfashion-ceket.mp4</video:content_loc>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://fennixmedya.com/videos/portfolyo/zakofi-1.jpg</video:thumbnail_loc>
       <video:title>ZaKofi</video:title>
       <video:description>Fatih'teki ZaKofi kafesi için çekilen dikey tanıtım videosu.</video:description>

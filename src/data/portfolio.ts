@@ -30,10 +30,13 @@ export interface PortfolioItem {
  * Ana sayfadaki film şeridinin sırası (Semih, 2026-09-22): Afife → Zuhal → Vavelya →
  * ZaKofi → Ayzıt Umay → Boogold → Melis → Vet House → Petadress → Buzdağı →
  * Herwish, Uyaran → Berke en sonda. Listede olmayan iş şeride girmez.
+ * 2026-12-25: Bovary (Atopos Tiyatro) Afife'nin, MK Fashion Zuhal'in arkasına eklendi.
  */
 export const filmStripOrder: string[] = [
   "afife-3sezon", "afife-turne", "afife-harbiye", "afife",
+  "bovary-1", "bovary-2",
   "zuhal",
+  "mkfashion-palto", "mkfashion-ceket",
   "vavelya-2", "vavelya-karpuz", "vavelya-cilek", "vavelya-limon", "vaveyla",
   "zakofi-1", "zakofi-3", "zakofi-6",
   "umay",
@@ -48,7 +51,56 @@ export const filmStripOrder: string[] = [
 ];
 
 export const portfolioData: PortfolioItem[] = [
-  // 2026-09 çekimleri — en yeniler üstte
+  // Aralık 2026 — Atopos Tiyatro ve MK Fashion
+  {
+    id: "bovary-1",
+    sector: "tiyatro",
+    uploadDate: "2026-12-25",
+    description: "Atopos Tiyatro'nun Bovary oyunu (Bir Madam Bovary Yankısı) için çekilen dikey tanıtım videosu. Sahnede Bahar Hacıbektaşoğlu.",
+    title: "Bovary",
+    subtitle: "Tiyatro oyunu · Atopos Tiyatro",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/bovary-1.mp4",
+    thumbnailSrc: "/videos/portfolyo/bovary-1.jpg",
+  },
+  {
+    id: "mkfashion-palto",
+    sector: "butik",
+    uploadDate: "2026-12-25",
+    description: "Deri ve kürk giyim markası MK Fashion için çekilen Rusça dikey ürün videosu: Medine Kaya deri paltoyu anlatıyor. Rusça altyazı ve hareketli yazılarla.",
+    title: "MK Fashion",
+    subtitle: "Deri ve kürk giyim · Deri palto, Rusça",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/mkfashion-palto.mp4",
+    thumbnailSrc: "/videos/portfolyo/mkfashion-palto.jpg",
+  },
+  {
+    id: "bovary-2",
+    sector: "tiyatro",
+    uploadDate: "2026-12-25",
+    description: "Atopos Tiyatro'nun tek kişilik oyunu Bovary için, oyun akışından çekilen ikinci dikey video.",
+    title: "Bovary",
+    subtitle: "Tiyatro oyunu · Oyundan sahneler",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/bovary-2.mp4",
+    thumbnailSrc: "/videos/portfolyo/bovary-2.jpg",
+  },
+  {
+    id: "mkfashion-ceket",
+    sector: "butik",
+    uploadDate: "2026-12-25",
+    description: "MK Fashion için çekilen Rusça dikey ürün videosu: Medine Kaya deri ceketi kameraya anlatıyor.",
+    title: "MK Fashion",
+    subtitle: "Deri ve kürk giyim · Deri ceket, Rusça",
+    category: "Sosyal Medya",
+    format: "Dikey",
+    videoSrc: "/videos/portfolyo/mkfashion-ceket.mp4",
+    thumbnailSrc: "/videos/portfolyo/mkfashion-ceket.jpg",
+  },
+  // 2026-09 çekimleri
   {
     id: "zakofi-1",
     sector: "kafe",
