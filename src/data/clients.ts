@@ -56,7 +56,10 @@ export const clientGroups: ClientGroup[] = [
   },
   {
     sector: "Kafe & Yeme-İçme",
-    clients: [{ name: "ZaKofi", note: "Fatih'te kafe" }],
+    clients: [
+      { name: "ZaKofi", note: "Fatih'te kafe" },
+      { name: "Handilicake", note: "Ev yapımı kek" },
+    ],
   },
   {
     sector: "Spor & Etkinlik",
