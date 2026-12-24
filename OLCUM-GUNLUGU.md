@@ -165,3 +165,11 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - **"Semih Hasanoğlu kimdir?":** ChatGPT tanımıyor, Hasanoğlu İnşaat'ı anlatıyor. → Karar: marka adı kademeli olarak "Semih Hasanoğlu" (PRODUCT.md). 1. adım aynı gün yayında (a1a56ab).
 - **Google yapay zekâ modu (oturumsuz çalışıyor, `udm=50`), 1'er deneme:** "Reels, aylık" → yok (TalkStudio, Baret Stüdyo, Fikir Creative, EN-T Media, Vidimax, Sezer Tez); "kamera karşısında rahat değilim" → yok (ilk öneri Portakal Prodüksiyon). Google'ın önerileri Haritalar kaydı ve yorum ağırlıklı; ChatGPT'de 3'te 3 geçtiğimiz iki soruda Google'da 0.
 - **Perplexity:** oturumsuz soru kabul etmiyor ("Kaydolun ve isteğinizi tekrar edin") — ölçülemiyor.
+
+## 2026-12-25 — CHATGPT'DEN GELEN TALEP (ilk kez kayıtla doğrulandı)
+
+- **21 Aralık 2026, 15:03:** sihirbazdan form geldi; 3 dakika sonra Cal.com'dan 22 Aralık 09:00 görüşmesi alındı. Talep: dikey video, tek seferlik, sadece çekim ve kurgu; bir tiyatro.
+- **Kaynak:** form e-postasında `utm: chatgpt.com`, ilk açılan sayfa **`/hizmetler/sosyal-medya-video/tiyatrolar`**. Bu sayfa 14 Aralık'ta yayına girdi (3b7bb72); talep 7 gün sonra geldi. "Beni nereden buldu" alanı boş bırakılmış; kaynağı otomatik kayıt yakaladı.
+- Semih 25 Aralık'ta siteden bir müşteri geldiğini söyledi. 15 Kasım'dan beri gelen kutusundaki tek form ve tek Cal.com kaydı bu olduğu için aynı kişi olduğu varsayılıyor; Semih'in teyidi bekleniyor.
+- Site dışı işler (yorum, İşletme Profili, LinkedIn metinleri, ilk yapay zekâ müşterisine soru) bu tarihte yapılmamıştı.
+- Vercel, Search Console ve GA4 rakamları: oturumlar kapalıydı, okunamadı.
