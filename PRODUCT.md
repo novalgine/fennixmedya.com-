@@ -75,7 +75,7 @@ mevzuat bilgisiyle yazılır.
 **Yazım kuralı:** yuvarlak/yaklaşık rakam yazılmaz ("civarı", "yaklaşık 20"). Sayı ya kesin
 bilinir ya hiç yazılmaz.
 
-**Fiyat (sitede açık):** Aylık üretim 40.000 ₺ · Tam kapsam 60.000 ₺. Net yazılır: "'den", "başlangıç", "bandı" ve video başı rakam kullanılmaz (Semih, 29 Aralık 2026)
+**Fiyat (sitede açık):** Aylık üretim 40.000 ₺ · Tam kapsam 60.000 ₺. Net yazılır: "'den", "başlangıç", "bandı" ve video başı rakam kullanılmaz (Semih, 29 Aralık 2026). Reklam harcaması tam kapsama dahil değil, tutarına müşteri karar verir. KDV hariçtir ama SİTEYE YAZILMAZ: Semih görüşmede kendisi söyler; "KDV dahil" de yazılmaz (karar: 29 Aralık 2026)
 (üretim + sosyal medya yönetimi + Meta reklam yönetimi) · Tek seferlik proje kapsama göre,
 sabit fiyat verilmiyor.
 

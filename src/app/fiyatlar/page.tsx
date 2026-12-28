@@ -73,10 +73,11 @@ const SATIRLAR: { ad: string; not?: string; aylik: Deger; tam: Deger }[] = [
   },
   { ad: "Revizyon", aylik: "Her videoda 2", tam: "Her videoda 2" },
   { ad: "Sosyal medya yönetimi", aylik: false, tam: true },
-  { ad: "Meta reklam yönetimi", aylik: false, tam: true },
+  { ad: "Meta reklam yönetimi", not: "Reklam harcaması hariç", aylik: false, tam: true },
 ];
 
 const AYRICA = [
+  { ad: "Reklam harcaması", durum: "Meta'ya ödenen tutar ayrıdır, ne kadar olacağına siz karar verirsiniz." },
   { ad: "Drone çekimi", durum: "Gerekirse eklenir, günlük ayrı fiyatlanır." },
   { ad: "İstanbul dışı çekim", durum: "Yol ve konaklama size ait." },
   {
@@ -108,6 +109,10 @@ const FAQS: Faq[] = [
   {
     q: "Aylık pakete neler dahil?",
     a: "Metnin yazılması, iki çekim günü, sette kamera önü koçluğu, kurgu, renk ve altyazı, her video için iki revizyon ve videoların kullanım hakkı. Başka tekliflerle karşılaştırırken metni kimin yazdığını, kaç çekim günü olduğunu ve kaç revizyon hakkı verildiğini sorun.",
+  },
+  {
+    q: "Reklam harcaması tam kapsam fiyatına dahil mi?",
+    a: `Hayır. ${TAM.price} reklamların yönetimini kapsıyor; Meta'ya ödenen reklam harcaması ayrı. Ne kadar harcanacağına siz karar verirsiniz.`,
   },
   {
     q: "Ödemeyi ne zaman yapıyorum?",
@@ -206,6 +211,7 @@ export default function FiyatlarPage() {
                   </li>
                 ))}
               </ul>
+              {p.note && <p className="mt-6 text-sm text-muted-foreground">{p.note}</p>}
             </div>
           ))}
         </div>
@@ -276,7 +282,7 @@ export default function FiyatlarPage() {
           <h3 className="mt-14 mb-5 font-heading text-2xl font-bold text-foreground">
             Pakete Dahil Olmayanlar
           </h3>
-          <dl className="grid gap-6 md:grid-cols-3">
+          <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {AYRICA.map((x) => (
               <div key={x.ad} className="border-t border-border/60 pt-4">
                 <dt className="font-medium text-foreground">{x.ad}</dt>

@@ -38,6 +38,7 @@ export const packages: Package[] = [
       "Sosyal medya yönetimi",
       "Meta reklam yönetimi",
     ],
+    note: "Reklam harcaması fiyata dahil değil; tutarına siz karar verirsiniz.",
   },
   {
     id: "proje",
