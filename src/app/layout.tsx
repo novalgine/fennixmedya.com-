@@ -20,8 +20,8 @@ const bigShoulders = Big_Shoulders({
 export const metadata: Metadata = {
   metadataBase: new URL("https://fennixmedya.com"),
   title: {
-    default: "Semih Hasanoğlu | İstanbul'da Reels ve Sosyal Medya Videosu · Fennix Medya",
-    template: "%s | Semih Hasanoğlu · Fennix Medya",
+    default: "Semih Hasanoğlu · Fennix Medya | İstanbul'da Reels Çekimi",
+    template: "%s | Semih Hasanoğlu",
   },
   description:
     "İstanbul'da markalar için dikey sosyal medya videosu çekiyorum: Reels, TikTok, Shorts. Metinden kurguya tek elden, kamera önü koçluğu dahil. Ayda iki çekim günü, sekiz video, 40.000 ₺'den.",

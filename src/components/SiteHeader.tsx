@@ -16,6 +16,7 @@ const navLinks = [
       { label: "Klinikler için Video", href: "/hizmetler/sosyal-medya-video/klinikler" },
       { label: "Koçlar ve Eğitmenler için", href: "/hizmetler/sosyal-medya-video/koclar-ve-egitmenler" },
       { label: "Tiyatrolar için Video", href: "/hizmetler/sosyal-medya-video/tiyatrolar" },
+      { label: "Butik Markalar için Video", href: "/hizmetler/sosyal-medya-video/butik-markalar" },
       { label: "Kurumsal Tanıtım Filmi", href: "/hizmetler/kurumsal-tanitim-filmi" },
       { label: "Anahtar Teslim Stüdyo", href: "/hizmetler/anahtar-teslim-studyo" },
     ],
@@ -53,6 +54,8 @@ export default function SiteHeader() {
             </defs>
           </svg>
           <span className="bg-gradient-to-br from-foreground to-foreground/70 bg-clip-text text-transparent hidden sm:inline">Fennix Medya</span>
+          {/* Telefonda yalnızca "F" kalıyordu; dar ekranda ad yazılır */}
+          <span className="sm:hidden text-foreground text-base tracking-[0.06em]">Semih Hasanoğlu</span>
         </Link>
 
         {/* Desktop Navigation */}

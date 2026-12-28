@@ -37,7 +37,8 @@ export function createBlogMetadata(slug: string): Metadata {
   const post = getPost(slug);
   const url = `${SITE_URL}/blog/${slug}`;
   return {
-    title: post.title,
+    // Marka eki yok: yazı başlıkları zaten uzun, ek Google'da sonunu kestiriyordu
+    title: { absolute: post.title },
     description: post.description,
     authors: [{ name: "Semih Hasanoğlu" }],
     alternates: { canonical: url },

@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import ServiceHero from "@/components/ServiceHero";
 import ServiceSteps from "@/components/ServiceSteps";
 import ServiceFaq, { type Faq } from "@/components/ServiceFaq";
 import ServiceCta from "@/components/ServiceCta";
 import OtherServices from "@/components/OtherServices";
+import SectorLinks from "@/components/SectorLinks";
 import ServiceWorks from "@/components/ServiceWorks";
 import ServicePrice from "@/components/ServicePrice";
 import TestimonialsStrip from "@/components/TestimonialsStrip";
@@ -17,10 +17,10 @@ const AYLIK = packages.find((p) => p.id === "aylik")!;
 const OZET =
   `İstanbul'da Reels ve dikey video prodüksiyonu: Instagram Reels, TikTok ve YouTube Shorts için metin, çekim ve kurgu tek elden. Bir çekim gününde dört video, ayda iki çekim günü, sekiz video. Aylık ${AYLIK.price}'den başlar.`;
 
-const TITLE = `Reels ve Sosyal Medya Video Çekimi İstanbul · Aylık ${AYLIK.price}'den`;
+const TITLE = `İstanbul Reels ve Sosyal Medya Video Çekimi · ${AYLIK.price}'den`;
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: OZET,
   alternates: { canonical: "https://fennixmedya.com/hizmetler/sosyal-medya-video" },
   openGraph: {
@@ -184,61 +184,7 @@ export default function SosyalMedyaVideoPage() {
         sub="Kafe, veteriner kliniği, spor kulübü, çanta markası, diş hekimi, beslenme uzmanı, kuyumcu, ev tekstili, içecek markası, tiyatro. Hepsini ben çektim, ben kurguladım."
         ids={["zakofi-1", "vethouse-eylul", "uyaran-yuzme", "herwish-1", "umay", "melis", "boogold", "vavelya-2", "buzdagi", "afife-3sezon", "zuhal", "vethouse-koray"]}
       />
-      <section className="section-spacing bg-surface">
-        <div className="container-page">
-          <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-3">
-            Sektöre göre
-          </p>
-          <h2 className="text-display-2 text-foreground mb-8">Sizin İşiniz İçin</h2>
-          <div className="grid gap-6 md:grid-cols-3">
-            <Link
-              href="/hizmetler/sosyal-medya-video/klinikler"
-              className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
-            >
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary mb-3">
-                Klinikler ve hekimler
-              </p>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                Diş hekimi ve veteriner klinikleri için →
-              </h3>
-              <p className="text-muted-foreground">
-                Konular hasta sorularından çıkar, metin sağlık tanıtımının sınırında kalır, çekim
-                klinikte olur. Bir diş hekimi, iki veteriner kliniği ve bir pet görüntüleme merkeziyle yaptığım işler orada.
-              </p>
-            </Link>
-            <Link
-              href="/hizmetler/sosyal-medya-video/koclar-ve-egitmenler"
-              className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
-            >
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary mb-3">
-                Koçlar ve eğitmenler
-              </p>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                Koç, eğitmen ve danışmanlar için →
-              </h3>
-              <p className="text-muted-foreground">
-                Konular size en çok sorulan sorulardan çıkar, sette karşınızda bir dinleyici olur.
-                Butik marka ya da kafeyseniz işler yukarıda ve portfolyoda.
-              </p>
-            </Link>
-            <Link
-              href="/hizmetler/sosyal-medya-video/tiyatrolar"
-              className="card-surface p-6 md:p-8 hover:border-primary/40 transition-colors group"
-            >
-              <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary mb-3">
-                Tiyatrolar
-              </p>
-              <h3 className="font-heading text-2xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                Tiyatro oyunları için →
-              </h3>
-              <p className="text-muted-foreground">
-                Sezon teaser&apos;ı, turne ve sahne duyurusu. Afife, Bovary ve Zuhal oyunları ile
-                Pürtelaş Tiyatro için çektiğim işler orada.
-              </p>
-            </Link>
-          </div>
-        </div>
-      </section>
+      <SectorLinks detailed className="bg-surface" />
       <ServiceSteps
         eyebrow="Bir çekim günü"
         heading="Nasıl İşliyor"

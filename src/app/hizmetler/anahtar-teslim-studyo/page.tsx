@@ -108,34 +108,20 @@ export default function AnahtarTeslimStudyoPage() {
           items={[{ name: "Hizmetler", href: "/hizmetler" }, { name: "Anahtar Teslim Stüdyo" }]}
         />
 
-        <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-14 items-center mt-8">
-          <Reveal>
+        <div className="grid gap-y-8 lg:gap-y-0 lg:gap-x-14 lg:grid-cols-[1.1fr_0.9fr] lg:grid-rows-[1fr_auto_auto_1fr] mt-8">
+          <Reveal className="lg:col-start-1 lg:row-start-2">
             <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-4">
               Tek seferlik kurulum
             </p>
-            <h1 className="text-poster mb-8">
+            <h1 className="text-poster lg:mb-8">
               <span className="block text-foreground">Otur.{" "}</span>
               <span className="block text-primary">Işığı Aç.{" "}</span>
               <span className="block text-foreground">Kaydet.</span>
             </h1>
-            <div className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-xl mb-8 space-y-4">
-              <p>
-                Kamera karşısına geçmemenizin asıl sebebi çoğu zaman prodüksiyonun kendisi: her
-                çekimden önce ışık kurmak, açı aramak, mikrofon denemek.
-              </p>
-              <p>
-                Kendi içeriğinizi kendiniz çekmek istiyorsanız, mekânınıza bunu bir kere kuruyorum.
-                Sonrasında yapmanız gereken tek şey sandalyeye oturup kayıt tuşuna basmak.
-              </p>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <StudioWizardCta text="Mekân Analizi İsteyin" />
-              <PdfDownloadCta />
-            </div>
           </Reveal>
 
-          <Reveal delay={80}>
-            <figure className="max-w-[300px] mx-auto lg:max-w-none">
+          <Reveal delay={80} className="lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-center">
+            <figure className="max-w-[230px] sm:max-w-[300px] mx-auto lg:max-w-none">
               <div className="relative w-full aspect-[9/16] max-w-[300px] mx-auto overflow-hidden rounded-[2.5rem] border border-white/10 bg-black">
                 <LazyHeroVideo
                   src="/videos/portfolyo/studyo.mp4"
@@ -153,6 +139,23 @@ export default function AnahtarTeslimStudyoPage() {
                 </span>
               </figcaption>
             </figure>
+          </Reveal>
+
+          <Reveal className="lg:col-start-1 lg:row-start-3">
+            <div className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-xl mb-8 space-y-4">
+              <p>
+                Kamera karşısına geçmemenizin asıl sebebi çoğu zaman prodüksiyonun kendisi: her
+                çekimden önce ışık kurmak, açı aramak, mikrofon denemek.
+              </p>
+              <p>
+                Kendi içeriğinizi kendiniz çekmek istiyorsanız, mekânınıza bunu bir kere kuruyorum.
+                Sonrasında yapmanız gereken tek şey sandalyeye oturup kayıt tuşuna basmak.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <StudioWizardCta text="Mekân Analizi İsteyin" />
+              <PdfDownloadCta />
+            </div>
           </Reveal>
         </div>
       </section>

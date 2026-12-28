@@ -27,7 +27,7 @@ const OZET = `Tiyatro oyunları ve topluluklar için dikey sosyal medya videosu:
 const TITLE = "Tiyatro Oyunları için Teaser ve Sosyal Medya Videosu · İstanbul";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: OZET,
   alternates: { canonical: URL },
   openGraph: {

@@ -5,6 +5,7 @@ import Image from "next/image";
 import VideoLightbox from "@/components/VideoLightbox";
 import { Quote, Play } from "lucide-react";
 import SectionHeading from "./SectionHeading";
+import GoogleReviews from "./GoogleReviews";
 import { testimonialsData } from "@/data/testimonials";
 
 /* ── Video Modal ── */
@@ -30,11 +31,12 @@ const TestimonialsStrip = () => {
                         sub="Kendi ağızlarından. Kurgusuz, senaryosuz."
                     />
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {/* Telefonda yana kaydırılır: alt alta dört kart sayfayı çok uzatıyordu */}
+                    <div className="md:grid md:grid-cols-2 gap-4 md:gap-6 max-md:flex max-md:overflow-x-auto max-md:snap-x max-md:snap-mandatory max-md:-mx-5 max-md:px-5 max-md:pb-3">
                         {testimonialsData.map((t, i) => (
                             <div
                                 key={i}
-                                className="group card-surface p-6 sm:p-8 flex flex-col justify-between gap-5 hover:border-primary/30 transition-all duration-500"
+                                className="max-md:w-[85%] max-md:shrink-0 max-md:snap-center group card-surface p-6 sm:p-8 flex flex-col justify-between gap-5 hover:border-primary/30 transition-all duration-500"
                             >
                                 {/* Quote */}
                                 <div className="flex items-start gap-3">
@@ -65,6 +67,7 @@ const TestimonialsStrip = () => {
                             </div>
                         ))}
                     </div>
+                    <GoogleReviews />
                 </div>
             </section>
 

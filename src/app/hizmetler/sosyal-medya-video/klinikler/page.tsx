@@ -16,10 +16,10 @@ const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/klinikler";
 
 const OZET = `Diş hekimi ve veteriner klinikleri için dikey sosyal medya videosu. Klinikte, planlı bir çekim gününde; tedavi sonucu vaat etmeyen, bilgilendiren metinle. Ayda iki gün, sekiz video, ${AYLIK.price}'den.`;
 
-const TITLE = "Diş Kliniği ve Veteriner Kliniği için Instagram Videosu · İstanbul";
+const TITLE = "Diş ve Veteriner Kliniği için Instagram Videosu · İstanbul";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: OZET,
   alternates: { canonical: URL },
   openGraph: {

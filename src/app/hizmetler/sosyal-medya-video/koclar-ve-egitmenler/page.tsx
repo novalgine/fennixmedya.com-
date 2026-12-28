@@ -22,7 +22,7 @@ const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/koclar-ve-egit
 const OZET = `Koçlar, eğitmenler ve danışmanlar için dikey sosyal medya videosu. Bildiğiniz şeyi kamera karşısında kendi sesinizle anlatmanız için metin, çekim ve kurgu tek elden. Ayda iki gün, sekiz video, ${AYLIK.price}'den.`;
 
 export const metadata: Metadata = {
-  title: "Koçlar ve Eğitmenler için Sosyal Medya Videosu · İstanbul",
+  title: { absolute: "Koçlar ve Eğitmenler için Sosyal Medya Videosu · İstanbul" },
   description: OZET,
   alternates: { canonical: URL },
   openGraph: {

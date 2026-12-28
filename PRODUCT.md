@@ -123,8 +123,8 @@ Hepsi gerçek ve elde mevcut:
   listenin kendisi kanıt olarak kullanılıyor.
 - **4 referans, isim ve unvanla** (`src/data/testimonials.ts`): Esranur Umurbeyli, Orhan Yardım
   (Boogold), Mukaddes Gün, Berke Derelioğlu (Sistemler.io). Sözler birebir; tona uydurulmaz.
-- **32 set fotoğrafı** kontakt föy olarak (`public/foto/set-01…32`, sıra `SetWall.tsx`'te) + portre (`semih-portre-4x5-v2.jpg`, Eylül 2026).
-- **Telefon/sinematik karşılaştırma karesi** — aynı kişi, aynı gün (`src/assets/ornek-*.jpg`).
+- **32 set fotoğrafı** (`public/foto/set-01…32`); ana sayfada iş başında olan 12'si (`SetWall.tsx`) + portre (`semih-portre-4x5-v2.jpg`, Eylül 2026).
+- **Google yorumları** — 17 yorum, 5,0 (29 Aralık 2026; `src/data/google-reviews.ts`). Sayı elle güncellenir.
 - **Hero videosu** — Semih'in kendi hesabından, sesli (`public/videos/hero-semih.mp4`).
 - **18 blog yazısı** (`src/data/blog-posts.json`), 5 kategori (`?kategori=` filtresi).
 - **Google İşletme Profili** — 23 Eylül 2026'da açıldı ve doğrulandı (kategori: Video Prodüksiyon Hizmeti; logo, portre kapak, 14 set karesi; rezervasyon → Cal.com). Profil bağlantısı (share.google/veTnGkrDVmErLOFpO, KG `/g/11zyxpr6h9`) 24 Eylül'de şemaya eklendi. LinkedIn şirket sayfası: `linkedin.com/company/fennix-medya` (açıklaması eski, yenilenecek).
@@ -132,7 +132,7 @@ Hepsi gerçek ve elde mevcut:
 - **Sayaçlar: 500+ üretilen video, 10M+ toplam erişim, 9 sektör** — Semih'in kendi kayıtlarıyla
   doğrulanmış (onay: 2026-08-17; 9. sektör kafe/ZaKofi ile, onay: 2026-09-22). Korunur; büyütülmez, yuvarlanmaz.
 
-**Elde olmayan ve uydurulmaması gerekenler:** vaka çalışması / ölçülmüş müşteri sonucu
+**Elde olmayan ve uydurulmaması gerekenler:** telefon/sinematik karşılaştırma karesi (eskisi 29 Aralık 2026'da kaldırıldı; gerçek çekim olduğu doğrulanmadı), vaka çalışması / ölçülmüş müşteri sonucu
 (dönüşüm, satış, takipçi artışı) yok. Basın, ödül, sertifika görseli yok. Yukarıda sayılmayan
 hiçbir müşteri, rakam veya alıntı üretilmez.
 

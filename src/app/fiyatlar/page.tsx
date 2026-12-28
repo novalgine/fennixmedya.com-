@@ -24,7 +24,7 @@ const URL = "https://fennixmedya.com/fiyatlar";
 const OZET = `Fennix Medya fiyatları: aylık sosyal medya video üretimi ${AYLIK.price}'den başlar (ayda 8 dikey video, 2 çekim günü). Sosyal medya ve Meta reklam yönetimi dahil tam kapsam ${TAM.price} bandı. Ne dahil, ne dahil değil, ödeme, fatura ve revizyon.`;
 
 export const metadata: Metadata = {
-  title: `Fiyatlar · Aylık Sosyal Medya Video Paketi ${AYLIK.price}'den`,
+  title: { absolute: `Fiyatlar · Aylık Sosyal Medya Video Paketi ${AYLIK.price}'den` },
   description: OZET,
   alternates: { canonical: URL },
   openGraph: {

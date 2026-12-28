@@ -196,3 +196,11 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - **Search Console (29 Kasım–26 Aralık):** 8 tıklama, 285 gösterim, TO %2,8, konum 10,6.
 - **Dizin:** 27 içeride, 21 dışarıda; "keşfedildi, dizinde değil" 4, "tarandı" 13. Rapor tarihi 23 Aralık, yani 25 Aralık'taki isteklerin sonucunu henüz göstermiyor.
 - **Google İşletme Profili, Kasım raporu (e-posta):** 0 görüntülenme.
+
+## 2026-12-29 — Site turu (ölçüm değil, değişiklik kaydı)
+
+- **Google yorumları:** 17 yorum, 5,0 (14 Aralık'ta 0). Siteye eklendi (referanslar bölümü, `llms.txt`); sayı elle güncellenir: `src/data/google-reviews.ts`.
+- **Yeni sayfa:** `/hizmetler/sosyal-medya-video/butik-markalar`. Ana sayfaya ve portfolyoya dört sektör sayfasına giden kartlar kondu.
+- **Google başlıkları:** marka eki kısaldı ("| Semih Hasanoğlu"); blog, fiyat ve sektör sayfalarında ek yok. Ana sayfa başlığı değişti. Search Console'da tıklanma oranı 29 Aralık öncesi/sonrası karşılaştırılacak.
+- **Düzeltme:** ham HTML'de sayaçlar "0" yazıyordu, artık gerçek rakam. `www` 308 ile ana adrese gidiyor.
+- **Edita Yapı:** iş alındı (28 Aralık görüşmesi). Kayıtla doğrulanan ikinci ChatGPT işi.

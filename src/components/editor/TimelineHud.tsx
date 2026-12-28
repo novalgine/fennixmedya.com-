@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
  * Kurgu masası HUD'u: sayfanın altında sabit bir NLE timeline'ı.
  *
  * Tasarım notları:
+ * - Telefonda gösterilmez: metnin üstüne biniyordu (29 Aralık 2026)
  * - Klip genişlikleri bölümlerin GERÇEK yüksekliğiyle orantılı → çubuk sayfanın haritası
  * - Aktif klibin içi, o bölümde ne kadar ilerlediğine göre dolar
  * - Scroll sırasında React state GÜNCELLENMEZ; timecode/playhead/dolgu doğrudan DOM'a
@@ -25,11 +26,9 @@ function toTimecode(progress: number): string {
 
 export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
   const tcRef = useRef<HTMLSpanElement>(null);
-  const tcMobileRef = useRef<HTMLSpanElement>(null);
   const playheadRef = useRef<HTMLDivElement>(null);
   const clipRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const fillRefs = useRef<(HTMLSpanElement | null)[]>([]);
-  const fillMobileRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const rangesRef = useRef<{ start: number; end: number }[]>([]);
   const rafRef = useRef(0);
   const activeRef = useRef(-1);
@@ -71,7 +70,6 @@ export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
 
       const tc = toTimecode(progress);
       if (tcRef.current) tcRef.current.textContent = tc;
-      if (tcMobileRef.current) tcMobileRef.current.textContent = tc;
       if (playheadRef.current) playheadRef.current.style.left = `${progress * 100}%`;
 
       // Aktif klip + içindeki ilerleme
@@ -93,7 +91,6 @@ export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
           if (i !== next) {
             const w = i < next ? "100%" : "0%";
             if (fillRefs.current[i]) fillRefs.current[i]!.style.width = w;
-            if (fillMobileRefs.current[i]) fillMobileRefs.current[i]!.style.width = w;
           }
         });
         activeRef.current = next;
@@ -103,7 +100,6 @@ export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
         const local = Math.min(1, Math.max(0, (mid - r.start) / (r.end - r.start || 1)));
         const w = `${local * 100}%`;
         if (fillRefs.current[next]) fillRefs.current[next]!.style.width = w;
-        if (fillMobileRefs.current[next]) fillMobileRefs.current[next]!.style.width = w;
       }
     };
 
@@ -122,35 +118,9 @@ export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-[55] border-t border-border/60 bg-background/92 backdrop-blur-md">
-      {/* Mobil: timecode + mini klip çubuğu */}
-      <div className="md:hidden px-4 py-2">
-        <div className="flex items-center justify-between mb-1.5">
-          <span ref={tcMobileRef} className="font-mono text-[10px] tracking-widest text-ash tabular-nums">
-            00:00:00:00
-          </span>
-          <span className="flex items-center gap-1.5 font-mono text-[10px] tracking-widest text-ash/80">
-            <span className="w-1.5 h-1.5 rounded-full bg-danger" aria-hidden /> KURGU
-          </span>
-        </div>
-        <div className="flex gap-px h-1.5" aria-hidden>
-          {clips.map((c, i) => (
-            <span
-              key={c.id}
-              style={{ width: `${widths[i]}%` }}
-              className={`relative overflow-hidden rounded-sm ${c.track === "A1" ? "bg-emerald-900/60" : "bg-border/70"}`}
-            >
-              <span
-                ref={(el) => { fillMobileRefs.current[i] = el; }}
-                className="absolute inset-y-0 left-0 w-0 bg-primary"
-              />
-            </span>
-          ))}
-        </div>
-      </div>
-
+    <div className="hidden md:block fixed bottom-0 left-0 right-0 z-[55] border-t border-border/60 bg-background/92 backdrop-blur-md">
       {/* Masaüstü: tam timeline */}
-      <div className="hidden md:flex items-stretch h-14">
+      <div className="flex items-stretch h-14">
         <div className="flex items-center px-5 border-r border-border/60 shrink-0">
           <span ref={tcRef} className="font-mono text-sm tracking-widest text-ash tabular-nums">
             00:00:00:00

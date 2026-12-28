@@ -39,6 +39,7 @@ const Footer = () => {
               <Link href="/hizmetler/sosyal-medya-video/klinikler" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Klinikler için Video</Link>
               <Link href="/hizmetler/sosyal-medya-video/koclar-ve-egitmenler" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Koçlar ve Eğitmenler için</Link>
               <Link href="/hizmetler/sosyal-medya-video/tiyatrolar" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Tiyatrolar için Video</Link>
+              <Link href="/hizmetler/sosyal-medya-video/butik-markalar" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Butik Markalar için Video</Link>
               <Link href="/hizmetler/kurumsal-tanitim-filmi" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Kurumsal Tanıtım Filmi</Link>
               <Link href="/hizmetler/anahtar-teslim-studyo" className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium">Anahtar Teslim Stüdyo</Link>
               <div className="h-px w-8 bg-border/50 my-1"></div>

@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import WizardCta from "@/components/WizardCta";
+import SectorLinks from "@/components/SectorLinks";
 import PortfolioGrid from "@/components/PortfolioGrid";
 
 export const metadata: Metadata = {
-  title: "Portfolyo: Video Prodüksiyon İşlerimiz",
+  title: "Portfolyo: Teslim Edilen Videolar",
   description:
     "Dokuz sektörden markalar için çektiğim video işlerinden bir seçki: dikey sosyal medya videoları ve kurumsal tanıtım filmleri.",
   alternates: { canonical: "https://fennixmedya.com/portfolyo" },
   openGraph: {
     type: "website",
     url: "https://fennixmedya.com/portfolyo",
-    title: "Portfolyo: Video Prodüksiyon İşlerimiz",
+    title: "Portfolyo: Teslim Edilen Videolar",
     description: "Dokuz sektörden markalar için çektiğim video işlerinden bir seçki: dikey sosyal medya videoları ve kurumsal tanıtım filmleri.",
     siteName: "Semih Hasanoğlu · Fennix Medya",
     locale: "tr_TR",
@@ -37,6 +38,8 @@ export default function PortfolioPage() {
 
         <PortfolioGrid />
       </section>
+
+      <SectorLinks />
 
       <section className="section-spacing bg-surface border-t border-border/40">
         <div className="container-page text-center">

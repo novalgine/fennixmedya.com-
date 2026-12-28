@@ -18,6 +18,7 @@
 - Ham görüntü: istenirse Drive'a yüklenir (log formatında çekildiği için renk işlemi gerekir)
 - Yasal yapı: Semih Hasanoğlu şahıs şirketi
 - Ekipman: Sony FX30, Tamron 17-70mm, DJI RS4 gimbal, Rode Wireless GO II
+- Google yorumları: 17 yorum, 5 üzerinden 5,0 puan (29 Aralık 2026) — https://www.google.com/maps?cid=6559962034234113851
 - İletişim: 15 dakikalık ücretsiz görüşme — https://fennixmedya.com/#basvuru
 
 ## Yapmadığı işler
@@ -34,6 +35,7 @@
 - [Fiyatlar](https://fennixmedya.com/fiyatlar): tüm paketler, ne dahil / ne dahil değil, ödeme, fatura, revizyon, kullanım hakkı
 - [Koçlar ve eğitmenler için sosyal medya videosu](https://fennixmedya.com/hizmetler/sosyal-medya-video/koclar-ve-egitmenler): koç, eğitmen ve danışmanlar için uyarlanmış hali
 - [Tiyatrolar için sosyal medya videosu](https://fennixmedya.com/hizmetler/sosyal-medya-video/tiyatrolar): tiyatro oyunları için sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları — Afife (Ocak 2026'dan beri), Bovary (Atopos Tiyatro), Pürtelaş Tiyatro ve Zuhal işleriyle
+- [Butik markalar için ürün videosu ve Reels](https://fennixmedya.com/hizmetler/sosyal-medya-video/butik-markalar): ev tekstili, çanta, deri giyim ve takı markaları için uyarlanmış hali — Vavelya Home, Herwish Home, MK Fashion ve Boogold işleriyle
 - [Portfolyo](https://fennixmedya.com/portfolyo): teslim edilen işler, müşteri adlarıyla
 - [Hakkımda](https://fennixmedya.com/hakkimizda): Semih Hasanoğlu'nun geçmişi ve çalışma biçimi
 - [Blog](https://fennixmedya.com/blog): video üretimi üzerine rehberler
@@ -45,4 +47,4 @@
 - [Doktorlar için video içerik rehberi](https://fennixmedya.com/blog/doktorlar-icin-video-icerik-rehberi)
 - [Sosyal medya videosu nasıl planlanır](https://fennixmedya.com/blog/sosyal-medya-videosu-nasil-planlanir)
 
-Son güncelleme: 25 Aralık 2026
+Son güncelleme: 29 Aralık 2026

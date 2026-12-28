@@ -23,7 +23,7 @@ export default function PhotoWall({ photos }: { photos: string[] }) {
         </span>
       </div>
 
-      <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-7 lg:grid-cols-9 gap-1 px-1">
+      <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-1 px-1">
         {photos.map((p, i) => (
           <button
             key={p}
@@ -35,7 +35,7 @@ export default function PhotoWall({ photos }: { photos: string[] }) {
               src={`/foto/${p}.jpg`}
               alt=""
               fill
-              sizes="(max-width: 640px) 33vw, (max-width: 768px) 20vw, (max-width: 1024px) 14vw, 11vw"
+              sizes="(max-width: 640px) 33vw, (max-width: 1024px) 25vw, 17vw"
               className="object-cover grayscale-[0.35] brightness-90 transition-all duration-500 group-hover:grayscale-0 group-hover:brightness-110 group-hover:scale-105"
             />
           </button>

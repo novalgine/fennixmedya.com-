@@ -3,12 +3,12 @@ import ClientMarquee from "@/components/ClientMarquee";
 import Reveal from "@/components/Reveal";
 import AboutMe from "@/components/AboutMe";
 import TrustCounterBand from "@/components/TrustCounterBand";
+import SectorLinks from "@/components/SectorLinks";
 import TimelineHud from "@/components/editor/TimelineHud";
 import dynamic from "next/dynamic";
 
 const FilmStripWorkRow = dynamic(() => import("@/components/FilmStripWorkRow"));
 const SetWall = dynamic(() => import("@/components/SetWall"));
-const BeforeAfter = dynamic(() => import("@/components/BeforeAfter"));
 const HowIWork = dynamic(() => import("@/components/HowIWork"));
 const NotForYou = dynamic(() => import("@/components/NotForYou"));
 const Pricing = dynamic(() => import("@/components/Pricing"));
@@ -23,7 +23,6 @@ const CLIPS = [
   { id: "portfolyo", label: "İşler", track: "V1" as const },
   { id: "ben", label: "Ben", track: "V1" as const },
   { id: "set", label: "Set", track: "V1" as const },
-  { id: "fark", label: "Fark", track: "V1" as const },
   { id: "surec", label: "Süreç", track: "V1" as const },
   { id: "referanslar", label: "Müşteriler", track: "A1" as const },
   { id: "fiyat", label: "Fiyat", track: "V1" as const },
@@ -32,7 +31,7 @@ const CLIPS = [
 
 export default function HomePage() {
   return (
-    <div className="min-h-[100dvh] bg-background pb-14">
+    <div className="min-h-[100dvh] bg-background md:pb-14">
       <div className="film-grain" />
 
       {/* Kim olduğum */}
@@ -44,13 +43,11 @@ export default function HomePage() {
       {/* İşler — konuşmadan önce göster */}
       <FilmStripWorkRow />
       <TrustCounterBand />
+      <SectorLinks />
 
       {/* Ben kimim */}
       <AboutMe />
       <SetWall />
-
-      {/* Aradaki fark */}
-      <div id="fark"><BeforeAfter /></div>
 
       {/* Nasıl çalışıyorum */}
       <HowIWork />
