@@ -205,3 +205,4 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - **Google başlıkları:** marka eki kısaldı ("| Semih Hasanoğlu"); blog, fiyat ve sektör sayfalarında ek yok. Ana sayfa başlığı değişti. Search Console'da tıklanma oranı 29 Aralık öncesi/sonrası karşılaştırılacak.
 - **Düzeltme:** ham HTML'de sayaçlar "0" yazıyordu, artık gerçek rakam. `www` 308 ile ana adrese gidiyor.
 - **Edita Yapı:** iş alındı (28 Aralık görüşmesi). Kayıtla doğrulanan ikinci ChatGPT işi.
+- **Dizine ekleme isteği:** butik-markalar için 29 Aralık'ta gönderildi, "Dizine eklenmesi istendi" onayı alındı (öncesinde Google sayfayı bilmiyordu). Ocak ölçümünde 25 Aralık'taki beş sayfayla birlikte bakılacak.
