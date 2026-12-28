@@ -39,7 +39,7 @@ export default function ServiceHero({
                 key={line.text}
                 className={`block ${line.gold ? "text-primary" : "text-foreground"}`}
               >
-                {line.text}
+                {line.text}{" "}
               </span>
             ))}
           </h1>

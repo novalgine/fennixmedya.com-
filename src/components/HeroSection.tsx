@@ -129,8 +129,8 @@ const HeroSection = () => {
             </p>
 
             <h1 className="text-poster mb-8">
-              <span className="block text-foreground">Videolarınız</span>
-              <span className="block text-foreground">Dijitaldeki</span>
+              <span className="block text-foreground">Videolarınız{" "}</span>
+              <span className="block text-foreground">Dijitaldeki{" "}</span>
               <span className="block text-gradient-gold">Takım Elbiseniz.</span>
             </h1>
 

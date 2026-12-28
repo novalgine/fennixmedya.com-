@@ -26,7 +26,7 @@ export default function PortfolioPage() {
             Portfolyo
           </p>
           <h1 className="text-poster mb-6">
-            <span className="block text-foreground">Teslim</span>
+            <span className="block text-foreground">Teslim{" "}</span>
             <span className="block text-primary">Edilen İşler</span>
           </h1>
           <p className="text-muted-foreground text-lg max-w-2xl">

@@ -9,6 +9,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // www aynı siteyi ikinci bir adresten sunuyordu; tek adres kalsın (2026-12-29)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.fennixmedya.com" }],
+        destination: "https://fennixmedya.com/:path*",
+        permanent: true,
+      },
       // YouTube içerik üretimi hizmeti kaldırıldı (2026-09-22): yapılmayan iş sitede durmaz
       {
         source: "/hizmetler/youtube-icerik-uretimi",

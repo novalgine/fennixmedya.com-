@@ -126,7 +126,7 @@ export default function FiyatlarPage() {
             Fiyatlar · {tarih} itibarıyla güncel
           </p>
           <h1 className="text-poster mb-8">
-            <span className="block text-foreground">Aylık Üretim</span>
+            <span className="block text-foreground">Aylık Üretim{" "}</span>
             <span className="block text-primary">{AYLIK.price}&apos;den</span>
           </h1>
           <div className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-2xl space-y-4">

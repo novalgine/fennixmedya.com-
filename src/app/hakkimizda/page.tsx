@@ -60,8 +60,8 @@ export default function HakkimdaPage() {
               Ne savunuyorum
             </p>
             <h1 className="text-poster mb-8">
-              <span className="block text-foreground">Herkes İçerik</span>
-              <span className="block text-foreground">Üretiyor.</span>
+              <span className="block text-foreground">Herkes İçerik{" "}</span>
+              <span className="block text-foreground">Üretiyor.{" "}</span>
               <span className="block text-primary">Mesele O Değil.</span>
             </h1>
             <div className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-xl space-y-5">

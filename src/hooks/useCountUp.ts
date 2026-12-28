@@ -7,6 +7,8 @@ export function useCountUp(end: number, duration = 2000, trigger = true) {
   useEffect(() => {
     if (!trigger || hasRun.current || !nodeRef.current) return;
     hasRun.current = true;
+    // Hareket azaltma açıksa sayma; rakam zaten yazılı
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const node = nodeRef.current;
 
     const startTime = performance.now();

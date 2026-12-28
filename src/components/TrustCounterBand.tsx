@@ -17,8 +17,9 @@ const StatItem = ({ stat, index, phase }: { stat: { value: number, suffix: strin
             className={`text-center ${phase === "armed" ? "reveal-hidden" : ""} ${phase === "shown" ? "reveal-hidden reveal-visible" : ""}`}
             style={{ transitionDelay: `${index * 80}ms`, contain: "layout style paint" }}
         >
-            <p className="text-display-num text-foreground">
-                <span ref={countRef}>0</span>
+            <p className="text-display-num max-md:text-[2.6rem] max-md:leading-none text-foreground">
+                {/* Gerçek rakam ham HTML'de durur: JS çalıştırmayan tarayıcılar "0" okumasın */}
+                <span ref={countRef}>{stat.value}</span>
                 <span className="text-primary">{stat.suffix}</span>
             </p>
             <p className="text-muted-foreground text-xs md:text-sm font-medium uppercase tracking-widest mt-2">
