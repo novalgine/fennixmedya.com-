@@ -2,9 +2,9 @@ import { Star } from "lucide-react";
 import { GOOGLE_RATING, googleReviews } from "@/data/google-reviews";
 
 /** Google yorumları — puan, sayı ve dört birebir alıntı; hepsi profile bağlanır. */
-export default function GoogleReviews() {
+export default function GoogleReviews({ className = "mt-14" }: { className?: string }) {
   return (
-    <div className="mt-14">
+    <div className={className}>
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-6">
         <div>
           <h3 className="font-heading text-2xl font-bold text-foreground mb-2">Google Yorumları</h3>

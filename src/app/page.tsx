@@ -3,7 +3,6 @@ import ClientMarquee from "@/components/ClientMarquee";
 import Reveal from "@/components/Reveal";
 import AboutMe from "@/components/AboutMe";
 import TrustCounterBand from "@/components/TrustCounterBand";
-import SectorLinks from "@/components/SectorLinks";
 import TimelineHud from "@/components/editor/TimelineHud";
 import dynamic from "next/dynamic";
 
@@ -43,7 +42,6 @@ export default function HomePage() {
       {/* İşler — konuşmadan önce göster */}
       <FilmStripWorkRow />
       <TrustCounterBand />
-      <SectorLinks />
 
       {/* Ben kimim */}
       <AboutMe />

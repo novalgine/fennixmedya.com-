@@ -17,7 +17,7 @@ Object.assign(lastmodByPath, {
   '/hizmetler/sosyal-medya-video/butik-markalar': '2026-12-29T00:00:00+03:00',
   '/portfolyo': '2026-12-29T00:00:00+03:00',
   '/': '2026-12-29T00:00:00+03:00',
-  '/fiyatlar': '2026-12-14T00:00:00+03:00',
+  '/fiyatlar': '2026-12-29T00:00:00+03:00',
 });
 
 /** @type {import('next-sitemap').IConfig} */

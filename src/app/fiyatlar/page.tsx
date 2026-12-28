@@ -4,6 +4,8 @@ import { Check, X } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Reveal from "@/components/Reveal";
+import PriceHeroWall from "@/components/PriceHeroWall";
+import GoogleReviews from "@/components/GoogleReviews";
 import WizardCta from "@/components/WizardCta";
 import ServiceFaq, { type Faq } from "@/components/ServiceFaq";
 import ServiceCta from "@/components/ServiceCta";
@@ -18,6 +20,11 @@ const AYLIK = packages.find((p) => p.id === "aylik")!;
 // Video başına düşen tutar başlangıç fiyatından hesaplanır (40.000 ₺ / 8 = 5.000 ₺) — elle yazılmaz.
 const AYLIK_VIDEO = 8;
 const VIDEO_BASI = `${(Number(AYLIK.price.replace(/[^0-9]/g, "")) / AYLIK_VIDEO).toLocaleString("tr-TR")} ₺`;
+const OZET_RAKAM = [
+  { value: String(AYLIK_VIDEO), label: "video, her ay" },
+  { value: "2", label: "çekim günü" },
+  { value: VIDEO_BASI, label: "video başına" },
+];
 const TAM = packages.find((p) => p.id === "tam")!;
 const URL = "https://fennixmedya.com/fiyatlar";
 
@@ -121,31 +128,38 @@ export default function FiyatlarPage() {
 
       <section className="container-page pt-8 pb-12 md:pb-16">
         <Breadcrumbs items={[{ name: "Fiyatlar" }]} />
-        <Reveal>
-          <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-4 mt-8">
-            Fiyatlar · {tarih} itibarıyla güncel
-          </p>
-          <h1 className="text-poster mb-8">
-            <span className="block text-foreground">Aylık Üretim{" "}</span>
-            <span className="block text-primary">{AYLIK.price}&apos;den</span>
-          </h1>
-          <div className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-2xl space-y-4">
-            <p>
+        <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16 lg:items-center">
+          <Reveal>
+            <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-4">
+              Fiyatlar · {tarih} itibarıyla güncel
+            </p>
+            <h1 className="text-poster mb-6">
+              <span className="block text-foreground">Aylık Üretim{" "}</span>
+              <span className="block text-primary">{AYLIK.price}&apos;den</span>
+            </h1>
+            <p className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-xl">
               İstanbul&apos;da işletmeler ve kişisel markalar için dikey sosyal medya videosu
-              çekiyorum. Aylık üretim {AYLIK.price}&apos;den başlıyor: ayda iki çekim günü, sekiz
-              video. Sosyal medya ve reklam yönetimini de istiyorsanız tam kapsam {TAM.price}{" "}
-              bandında.
+              çekiyorum. Ayda iki çekim günü, sekiz video. Sosyal medya ve reklam yönetimini de
+              istiyorsanız tam kapsam {TAM.price} bandında.
             </p>
-            <p>
-              Başlangıç fiyatıyla video başına {VIDEO_BASI} düşüyor. Bu rakamın içinde metin, iki
-              çekim günü, sette kamera önü koçluğu, kurgu, renk, altyazı ve her video için iki
-              revizyon var. Video başı fiyatları karşılaştırırken neyin dahil olduğuna bakın.
-            </p>
-            <p>
-              Fiyatı saklamıyorum. Görüşmeye gelmeden bilmeniz ikimizin de zamanını korur.
-            </p>
-          </div>
-        </Reveal>
+            <dl className="mt-8 grid max-w-xl grid-cols-3 border-y border-border/40 py-5">
+              {OZET_RAKAM.map((r) => (
+                <div key={r.label} className="flex flex-col-reverse justify-end">
+                  <dt className="mt-1 text-sm text-muted-foreground">{r.label}</dt>
+                  <dd className="font-heading text-3xl md:text-4xl font-bold text-foreground">
+                    {r.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-8">
+              <WizardCta />
+            </div>
+          </Reveal>
+          <Reveal delay={80}>
+            <PriceHeroWall />
+          </Reveal>
+        </div>
       </section>
 
       <section className="section-spacing bg-surface">
@@ -190,7 +204,11 @@ export default function FiyatlarPage() {
       <section className="section-spacing bg-background">
         <div className="container-page grid gap-10 md:grid-cols-2">
           <div>
-            <h2 className="text-display-2 text-foreground mb-6">Aylık Pakete Dahil</h2>
+            <h2 className="text-display-2 text-foreground mb-4">Aylık Pakete Dahil</h2>
+            <p className="mb-6 text-muted-foreground leading-relaxed">
+              Video başına düşen {VIDEO_BASI} bunların hepsini kapsıyor. Başka tekliflerle
+              karşılaştırırken neyin dahil olduğuna bakın.
+            </p>
             <ul className="space-y-3">
               {DAHIL.map((d) => (
                 <li key={d} className="flex items-start gap-3 text-foreground">
@@ -225,10 +243,13 @@ export default function FiyatlarPage() {
               </Link>
               .
             </p>
-            <div className="mt-8">
-              <WizardCta />
-            </div>
           </div>
+        </div>
+      </section>
+
+      <section className="section-spacing bg-surface">
+        <div className="container-page">
+          <GoogleReviews className="" />
         </div>
       </section>
 
