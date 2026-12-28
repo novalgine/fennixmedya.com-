@@ -66,7 +66,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            Ama işte güzel haber: <strong>Kamera önünde doğal durmak doğuştan gelen bir yetenek değil, öğrenilebilen bir kas becerisidir.</strong> Fennix Medya olarak yüzlerce CEO, yönetici ve uzmanla çekim yaptık. Hepsinin ortak noktası şuydu — doğru tekniklerle, herkes kamera önünde rahat ve ikna edici olabiliyor.
+            Ama işte güzel haber: <strong>Kamera önünde doğal durmak doğuştan gelen bir yetenek değil, öğrenilebilen bir kas becerisidir.</strong> Doğru tekniklerle, herkes kamera önünde rahat ve ikna edici olabiliyor.
           </p>
 
           <h2>1. Prompter Kullanımını Ustalaştırmak</h2>

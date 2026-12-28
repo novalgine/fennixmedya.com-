@@ -16,7 +16,7 @@ export default function Pricing() {
           <SectionHeading
             eyebrow="Şeffaf fiyat"
             title="Ne Kadar?"
-            sub="Rakamı görüşmede öğrenmenizi sevmiyorum. Fiyatlarım burada."
+            sub="Görüşmeden önce bilin diye fiyatlarım burada."
             align="left"
           />
         </Reveal>
@@ -62,7 +62,7 @@ export default function Pricing() {
                   <CtaButton
                     variant={p.featured ? "primary" : "secondary"}
                     size="md"
-                    onClick={() => openWizard()}
+                    onClick={() => openWizard("funnel", p.id)}
                     className="w-full"
                   >
                     Görüşme ayarla

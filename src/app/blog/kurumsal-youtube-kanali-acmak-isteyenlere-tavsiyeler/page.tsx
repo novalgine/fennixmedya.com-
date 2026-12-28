@@ -67,7 +67,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            Fennix Medya olarak onlarca kurumsal YouTube kanalının stratejisini ve içerik üretimini yönettik. Bu süreçte edindiğimiz deneyimleri, sıfırdan başlayıp büyüyen kanallardan aldığımız dersleri ve kanıtlanmış en iyi uygulamaları bu kapsamlı rehberde bir araya getirdik.
+            Bu rehberde, sıfırdan kurumsal YouTube kanalı açacak bir şirketin baştan bilmesi gerekenleri bir araya getirdik.
           </p>
 
           <h2>1. Sadece Şirket Haberleri Paylaşmayın — Eğitici İçerik Üretin</h2>

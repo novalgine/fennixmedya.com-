@@ -4,11 +4,13 @@ export type FunnelAnswers = ContactFields & {
   format: string;
   model: string;
   content: string;
+  /** Paket butonundan gelindiyse paketin adı; adım olarak sorulmaz. */
+  paket: string;
 };
 
 export const funnelConfig: WizardConfig<FunnelAnswers> = {
   id: "funnel",
-  initialAnswers: { format: "", model: "", content: "", name: "", email: "", phone: "" },
+  initialAnswers: { format: "", model: "", content: "", paket: "", name: "", email: "", phone: "" },
   steps: [
     {
       key: "format",
@@ -47,21 +49,21 @@ export const funnelConfig: WizardConfig<FunnelAnswers> = {
     },
     {
       key: "content",
-      title: (a) => (a.format.includes("Dikey") ? "İçerik ve Senaryo" : "Video Türü"),
+      title: (a) => (a.format.includes("Dikey") ? "Metin" : "Video Türü"),
       subtitle: (a) =>
-        a.format.includes("Dikey") ? "Fikirleri kim üretecek?" : "Nasıl bir içerik planlıyorsunuz?",
+        a.format.includes("Dikey") ? "Metni kim yazsın?" : "Nasıl bir içerik planlıyorsunuz?",
       options: (a) =>
         a.format.includes("Dikey")
           ? [
               {
                 value: "Metinden kurguya bende",
-                title: "Metinden kurguya bende",
-                description: "Konuyu birlikte kurarız; metni, çekimi ve kurguyu ben yaparım",
+                title: "Metin, çekim ve kurgu",
+                description: "Konuları birlikte belirleriz, metni ben yazarım",
               },
               {
                 value: "Sadece Çekim ve Kurgu",
-                title: "Sadece Çekim & Kurgu",
-                description: "Fikir ve metin bende, siz profesyonelce çekin",
+                title: "Yalnızca çekim ve kurgu",
+                description: "Metni siz yazarsınız, ben çekip kurgularım",
               },
             ]
           : ["Tanıtım Filmi", "Etkinlik / Düğün", "Müzik Klibi", "Diğer"].map((v) => ({
@@ -71,10 +73,10 @@ export const funnelConfig: WizardConfig<FunnelAnswers> = {
     },
   ],
   contact: {
-    title: "Harika! Son bir adım...",
+    title: "Size nasıl ulaşayım?",
     subtitle:
-      "Görüşmeye hazırlanabilmem için iletişim bilgilerinizi bırakın, sonra takvimden saat seçin.",
-    submitLabel: "Randevu Oluştur →",
+      "Bilgilerinizi bırakın, ardından takvimden size uyan saati seçin.",
+    submitLabel: "Uygun Saatleri Gör →",
   },
   submit: {
     subject: (a) => `Yeni Form Başvurusu (Sihirbaz): ${a.name}`,
@@ -83,10 +85,29 @@ export const funnelConfig: WizardConfig<FunnelAnswers> = {
       "Ad Soyad": a.name,
       "E-posta": a.email,
       "Telefon": a.phone,
+      ...(a.paket ? { "Paket": a.paket } : {}),
       "Format": a.format,
       "Model": a.model,
       "İçerik/Senaryo Türü": a.content,
     }),
   },
   cal: { link: "semihhasanoglu/15min" },
+};
+
+/**
+ * Paket butonuna basan ziyaretçiye cevabı belli sorular tekrar sorulmaz.
+ * Anahtarlar data/pricing.ts'teki paket kimlikleri; değerler yukarıdaki seçeneklerle birebir aynı.
+ */
+export const PAKET_SECIMI: Record<string, Partial<FunnelAnswers>> = {
+  aylik: {
+    paket: "Aylık Üretim",
+    format: "Dikey (Sosyal Medya, Reels)",
+    model: "Uzun Soluklu / Aylık",
+  },
+  tam: {
+    paket: "Tam Kapsam",
+    format: "Dikey (Sosyal Medya, Reels)",
+    model: "Uzun Soluklu / Aylık",
+  },
+  proje: { paket: "Tek Seferlik Proje", model: "Tek Seferlik" },
 };

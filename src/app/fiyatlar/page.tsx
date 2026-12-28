@@ -177,7 +177,7 @@ export default function FiyatlarPage() {
           <h1 className="text-display-2 text-foreground mb-3">Video Çekim Fiyatları</h1>
           <p className="text-muted-foreground text-lg md:text-xl leading-relaxed max-w-2xl">
             İstanbul&apos;da işletmeler ve kişisel markalar için dikey sosyal medya videosu
-            çekiyorum. İki aylık paket var; tek seferlik işler kapsamına göre.
+            çekiyorum. Aylık çalışma için iki paket var; tek seferlik işler kapsamına göre.
           </p>
         </header>
 
@@ -199,6 +199,7 @@ export default function FiyatlarPage() {
               </p>
               <WizardCta
                 text="Görüşme Ayarla"
+                paketId={p.id}
                 size="md"
                 variant={p.featured ? "primary" : "secondary"}
                 className="mt-6 h-12 w-full"

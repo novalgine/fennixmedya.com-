@@ -66,7 +66,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            <strong>Fennix Medya olarak yüzlerce B2B marka için tanıtım filmi ürettik.</strong> Bu süreçte neyin işe yarayıp neyin yaramadığını bizzat deneyimledik. Bu rehberde, gerçekten izlenen ve iş sonuçlarına dönüşen bir kurumsal tanıtım filminin anatomisini adım adım açıklıyoruz.
+            Bu rehberde, gerçekten izlenen ve iş sonuçlarına dönüşen bir kurumsal tanıtım filminin anatomisini adım adım açıklıyoruz.
           </p>
 
           <h2>1. Makineleri Değil, Vizyonu Anlatın</h2>

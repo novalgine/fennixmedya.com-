@@ -36,20 +36,24 @@ const NEREDEN_SECENEKLERI = [
 
 export default function WizardShell<A extends ContactFields>({
   config,
+  preset,
   open,
   onOpenChange,
 }: {
   config: WizardConfig<A>;
+  /** Önceden bilinen cevaplar; bu adımlar atlanır. */
+  preset?: Partial<A>;
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }) {
-  const choiceCount = config.steps.length;
+  const steps = config.steps.filter((s) => !preset?.[s.key as keyof A]);
+  const choiceCount = steps.length;
   const totalSteps = choiceCount + 1; // seçim adımları + iletişim (takvim sayaçta yok)
   const contactIdx = choiceCount;
   const calIdx = choiceCount + 1;
 
   const [stepIdx, setStepIdx] = useState(0);
-  const [answers, setAnswers] = useState<A>(config.initialAnswers);
+  const [answers, setAnswers] = useState<A>({ ...config.initialAnswers, ...preset });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
   // "Beni nereden buldunuz?" — isteğe bağlı; yapay zekâ seçilirse soru kutusu açılır
@@ -117,7 +121,7 @@ export default function WizardShell<A extends ContactFields>({
   };
 
   const isCalStep = stepIdx === calIdx;
-  const currentChoice = stepIdx < choiceCount ? config.steps[stepIdx] : null;
+  const currentChoice = stepIdx < choiceCount ? steps[stepIdx] : null;
   const fieldId = (name: string) => `${config.id}-${name}`;
 
   return (

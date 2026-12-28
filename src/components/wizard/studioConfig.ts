@@ -112,7 +112,7 @@ export const studioConfig: WizardConfig<StudioAnswers> = {
     title: "Harika! Son bir adım...",
     subtitle:
       "Size özel stüdyo planınızı oluşturabilmemiz için iletişim bilgilerinizi girin ve takvime geçin.",
-    submitLabel: "Randevu Oluştur →",
+    submitLabel: "Uygun Saatleri Gör →",
   },
   submit: {
     subject: (a) => `Yeni Stüdyo Kurulum Talebi: ${a.name}`,

@@ -4,19 +4,19 @@ import SectionHeading from "@/components/SectionHeading";
 const STEPS = [
   {
     title: "Önce metin, sonra kamera",
-    body: "Sete asla \"bugün ne çeksek\" diye gitmem. Çekilecek içerikler önceden nettir. Markanızı tanıyıp metinleri ben yazarım; siz kendi sektörünüzü benden iyi bildiğiniz için isterseniz siz yazarsınız, ya da ana konularınızdan yola çıkıp birlikte kurgularız.",
+    body: "Sete asla \"bugün ne çeksek\" diye gitmem. Metinleri ben yazarım; isterseniz siz yazarsınız ya da birlikte kurarız.",
   },
   {
     title: "Ayda iki çekim günü",
-    body: "Zamanlamayı birlikte planlarız, çekimler genelde öğleden sonra olur. Bir günde hedefim 4 Reels; günün akışına göre 3 ile 5 arasında değişir. Aylık 8 videoyu iki sete çıkarak tamamlarız.",
+    body: "Çekimler genelde öğleden sonra olur. Bir günde hedefim 4 Reels; günün akışına göre 3 ile 5 arasında değişir.",
   },
   {
     title: "Kamera önünde yalnız değilsiniz",
-    body: "Donduğunuz yerde devreye girerim. Oyunculuk ve yönetmenlik geçmişim tam da bunun için: kendi tonunuzu bulana kadar birlikte çalışırız. Konuşmalar bitince mekânın atmosferini toplayan detay çekimlerini yaparım.",
+    body: "Takıldığınızda birlikte yeniden deneriz. Oyunculuk ve yönetmenlik geçmişim tam da bunun için: kendi tonunuzu bulana kadar yanınızdayım.",
   },
   {
     title: "Ertesi gün kurguya başlarım",
-    body: "Kurguya ertesi gün başlarım. Videoları ay sonunu bekletip toplu atmam — bittikçe sırayla teslim ederim. İçeriğinizin ne zaman geleceğini bilirsiniz.",
+    body: "Videoları ay sonuna bekletip toplu göndermem, bittikçe sırayla teslim ederim.",
   },
 ];
 
@@ -38,8 +38,8 @@ export default function HowIWork() {
         <div className="max-w-4xl">
           {STEPS.map((step, i) => (
             <Reveal key={i} delay={i * 70}>
-              <div className="grid md:grid-cols-[minmax(90px,140px)_1fr] gap-3 md:gap-8 border-t border-border/40 py-8 md:py-10 items-start">
-                <span className="text-display-num text-foreground/[0.13] select-none leading-none" aria-hidden>
+              <div className="grid md:grid-cols-[minmax(90px,140px)_1fr] gap-2 md:gap-8 border-t border-border/40 py-6 md:py-10 items-start">
+                <span className="text-display-num max-md:!text-5xl text-foreground/[0.13] select-none leading-none" aria-hidden>
                   0{i + 1}
                 </span>
                 <div>

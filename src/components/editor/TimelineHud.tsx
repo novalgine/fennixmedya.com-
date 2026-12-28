@@ -174,7 +174,7 @@ export default function TimelineHud({ clips }: { clips: TimelineClip[] }) {
         <div className="flex items-center gap-2 px-5 border-l border-border/60 shrink-0">
           <span className="w-2 h-2 rounded-full bg-danger" aria-hidden />
           <span className="font-mono text-[11px] tracking-widest text-ash/80">
-            KURGU · FENNIX MEDYA
+            KURGU · SEMİH HASANOĞLU
           </span>
         </div>
       </div>

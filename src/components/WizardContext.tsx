@@ -13,7 +13,7 @@ export type WizardKind = "funnel" | "studio" | "pdf";
 
 type WizardContextType = {
   /** Varsayılan "funnel" — mevcut çağrılar değişmeden çalışır */
-  openWizard: (kind?: WizardKind) => void;
+  openWizard: (kind?: WizardKind, paketId?: string) => void;
   closeWizard: () => void;
 };
 
@@ -21,20 +21,22 @@ const WizardContext = createContext<WizardContextType | undefined>(undefined);
 
 export function WizardProvider({ children }: { children: React.ReactNode }) {
   const [active, setActive] = useState<WizardKind | null>(null);
+  const [paketId, setPaketId] = useState<string | undefined>();
   const close = () => setActive(null);
 
   return (
     <WizardContext.Provider
       value={{
-        openWizard: (kind = "funnel") => {
+        openWizard: (kind = "funnel", paket) => {
           track("wizard_open", { kind, page: window.location.pathname });
+          setPaketId(paket);
           setActive(kind);
         },
         closeWizard: close,
       }}
     >
       {children}
-      {active === "funnel" && <FunnelWizardModal isOpen onClose={close} />}
+      {active === "funnel" && <FunnelWizardModal isOpen onClose={close} paketId={paketId} />}
       {active === "studio" && <StudioWizardModal isOpen onClose={close} />}
       {active === "pdf" && <PdfLeadModal isOpen onClose={close} />}
     </WizardContext.Provider>

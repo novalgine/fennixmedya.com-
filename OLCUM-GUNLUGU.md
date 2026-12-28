@@ -206,3 +206,6 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - **Düzeltme:** ham HTML'de sayaçlar "0" yazıyordu, artık gerçek rakam. `www` 308 ile ana adrese gidiyor.
 - **Edita Yapı:** iş alındı (28 Aralık görüşmesi). Kayıtla doğrulanan ikinci ChatGPT işi.
 - **Dizine ekleme isteği:** butik-markalar için 29 Aralık'ta gönderildi, "Dizine eklenmesi istendi" onayı alındı (öncesinde Google sayfayı bilmiyordu). Ocak ölçümünde 25 Aralık'taki beş sayfayla birlikte bakılacak.
+- **Ana sayfa (29 Aralık):** yeni açılış cümlesi, telefonda video ilk ekranda, "Doğru Eşleşme" yerine "Kimlerle Çalışıyorum", imza her ekranda Semih Hasanoğlu.
+- **Form:** fiyat butonundan gelene format ve model sorulmuyor (4 adım yerine 2); e-postaya "Paket" satırı eklendi. Form sayısı 29 Aralık öncesiyle karşılaştırılacak.
+- **Blog:** üç yazıdan doğru olmayan sayı iddiaları çıkarıldı (yüzlerce B2B marka, yüzlerce CEO, onlarca YouTube kanalı).

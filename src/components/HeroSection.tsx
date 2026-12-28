@@ -4,7 +4,7 @@ import Image from "next/image";
 import MagneticWrapper from "@/components/MagneticWrapper";
 import CtaButton from "@/components/CtaButton";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import { Play, ChevronDown, Volume2, VolumeX } from "lucide-react";
+import { Pause, Play, ChevronDown, Volume2, VolumeX } from "lucide-react";
 
 import { useWizard } from "@/components/WizardContext";
 
@@ -12,6 +12,15 @@ import { useWizard } from "@/components/WizardContext";
 function PhoneFrame() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [sesAcik, setSesAcik] = useState(false);
+  const [oynuyor, setOynuyor] = useState(false);
+
+  const duraklat = () => {
+    const el = videoRef.current;
+    if (!el) return;
+    if (!el.src) el.src = "/videos/hero-semih.mp4";
+    if (el.paused) el.play().catch(() => {});
+    else el.pause();
+  };
 
   useEffect(() => {
     const el = videoRef.current;
@@ -51,7 +60,7 @@ function PhoneFrame() {
   };
 
   return (
-    <div className="relative w-[220px] sm:w-[250px] lg:w-[290px] mx-auto">
+    <div className="relative w-[210px] sm:w-[250px] lg:w-[290px] mx-auto">
       <div className="relative aspect-[9/16] rounded-[2.5rem] border border-white/15 ring-1 ring-white/5 shadow-2xl shadow-black/60 overflow-hidden bg-black">
         <span className="absolute top-4 right-4 z-10 flex items-center gap-1.5 font-mono text-[9px] tracking-widest text-white/80">
           <span className="w-1.5 h-1.5 rounded-full bg-danger animate-pulse" aria-hidden /> REC
@@ -63,11 +72,25 @@ function PhoneFrame() {
           muted
           loop
           playsInline
+          onPlay={() => setOynuyor(true)}
+          onPause={() => setOynuyor(false)}
           preload="none"
           poster="/videos/hero-semih.jpg"
           className="absolute inset-0 w-full h-full object-cover"
           aria-label="Semih Hasanoğlu kamera karşısında konuşurken"
         />
+        <button
+          type="button"
+          onClick={duraklat}
+          aria-label={oynuyor ? "Videoyu duraklat" : "Videoyu oynat"}
+          className="absolute bottom-4 left-4 z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full border border-white/20 bg-black/55 backdrop-blur-sm text-white/90 hover:text-primary hover:border-primary/50 transition-colors cursor-pointer after:absolute after:-inset-2"
+        >
+          {oynuyor ? (
+            <Pause className="w-3 h-3 fill-current" aria-hidden />
+          ) : (
+            <Play className="w-3 h-3 fill-current" aria-hidden />
+          )}
+        </button>
         <button
           type="button"
           onClick={sesiDegistir}
@@ -120,40 +143,53 @@ const HeroSection = () => {
         }}
       />
 
-      <div className="container-page relative z-10 my-auto pt-24 pb-16 lg:pt-20">
-        <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-8 items-center">
-          {/* Sol: mesaj */}
-          <div className="text-left">
-            <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-6">
-              Semih Hasanoğlu · İstanbul
+      <div className="container-page relative z-10 my-auto pt-20 pb-16">
+        <div className="grid gap-y-8 lg:gap-x-8 lg:grid-cols-[1.15fr_0.85fr] lg:grid-rows-[1fr_auto_auto_1fr]">
+          {/* Telefonda sıra: başlık → video → metin. Masaüstünde metin solda, video sağda. */}
+          <div className="lg:col-start-1 lg:row-start-2">
+            <p className="font-heading font-semibold text-sm uppercase tracking-[0.25em] text-primary mb-4 lg:mb-6">
+              Videograf · İstanbul
             </p>
-
-            <h1 className="text-poster mb-8">
-              <span className="block text-foreground">Videolarınız{" "}</span>
-              <span className="block text-foreground">Dijitaldeki{" "}</span>
-              <span className="block text-gradient-gold">Takım Elbiseniz.</span>
+            <h1 className="text-poster">
+              <span className="block text-foreground">İşinizi anlatmak{" "}</span>
+              <span className="block text-gradient-gold">
+                bu kadar zor{" "}
+                <br />
+                olmamalı.
+              </span>
             </h1>
+          </div>
 
+          <div className="lg:col-start-2 lg:row-start-1 lg:row-span-4 lg:self-center">
+            <PhoneFrame />
+          </div>
+
+          <div className="lg:col-start-1 lg:row-start-3">
             <div className="text-muted-foreground text-lg md:text-xl max-w-xl mb-8 leading-relaxed space-y-4">
               <p>
-                Çoğu kişi kamera karşısında olduğundan daha iyi görünmeye çalışıyor. Oysa işe
-                yarayan tek şey kendiniz gibi görünmek — ve bunu tek başına bulmak zor.
+                İşinizi yıllardır yapıyorsunuz. Ama konu bunu bir dakikalık bir videoda anlatmaya
+                geldiğinde işler biraz değişiyor.
               </p>
               <p>
-                Benim işim o alanı açmak. Metni birlikte kurarız, çekimi ve kurguyu ben yaparım.
+                Ne anlatacağınızı birlikte belirliyor, kamera karşısında sizi yönlendiriyor ve
+                çekimden kurguya kadar tüm süreci üstleniyorum.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-5">
               <MagneticWrapper>
-                <CtaButton onClick={handleCTAClick} aria-label="Görüşme ayarlayın" className="w-full sm:w-auto">
-                  <span className="hidden sm:inline">Görüşme Ayarlayalım →</span>
-                  <span className="sm:hidden">Görüşelim →</span>
+                <CtaButton href="#portfolyo" className="w-full sm:w-auto">
+                  İşlerimi İzleyin
                 </CtaButton>
               </MagneticWrapper>
               <MagneticWrapper>
-                <CtaButton variant="secondary" href="#portfolyo" className="w-full sm:w-auto">
-                  Portfolyomu İncele
+                <CtaButton
+                  variant="secondary"
+                  onClick={handleCTAClick}
+                  aria-label="Görüşelim: 15 dakikalık görüşme ayarlayın"
+                  className="w-full sm:w-auto"
+                >
+                  Görüşelim →
                 </CtaButton>
               </MagneticWrapper>
             </div>
@@ -186,9 +222,6 @@ const HeroSection = () => {
               </span>
             </a>
           </div>
-
-          {/* Sağ: kanıt */}
-          <PhoneFrame />
         </div>
       </div>
 

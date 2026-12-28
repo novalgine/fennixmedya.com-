@@ -14,10 +14,10 @@ const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-2">
             <h3 className="font-heading text-3xl md:text-4xl font-bold text-foreground uppercase tracking-[0.08em] mb-1">
-              Fennix Medya
+              Semih Hasanoğlu
             </h3>
             <p className="font-heading text-[11px] font-semibold uppercase tracking-[0.3em] text-muted-foreground/60 mb-3">
-              Semih Hasanoğlu · İstanbul · {new Date().getFullYear()}
+              Fennix Medya · İstanbul · {new Date().getFullYear()}
             </p>
             <p className="text-base text-muted-foreground font-medium">
               İstanbul · Video çekimi ve kurgu

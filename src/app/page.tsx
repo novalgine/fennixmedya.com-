@@ -9,7 +9,7 @@ import dynamic from "next/dynamic";
 const FilmStripWorkRow = dynamic(() => import("@/components/FilmStripWorkRow"));
 const SetWall = dynamic(() => import("@/components/SetWall"));
 const HowIWork = dynamic(() => import("@/components/HowIWork"));
-const NotForYou = dynamic(() => import("@/components/NotForYou"));
+const WhoItsFor = dynamic(() => import("@/components/WhoItsFor"));
 const Pricing = dynamic(() => import("@/components/Pricing"));
 const TestimonialsStrip = dynamic(() => import("@/components/TestimonialsStrip"));
 const FAQSection = dynamic(() => import("@/components/FAQSection"));
@@ -50,8 +50,8 @@ export default function HomePage() {
       {/* Nasıl çalışıyorum */}
       <HowIWork />
 
-      {/* Kimlerle çalışıyorum / çalışmıyorum */}
-      <NotForYou />
+      {/* Kimlerle çalışıyorum */}
+      <WhoItsFor />
 
       {/* Müşteriler */}
       <Reveal><TestimonialsStrip /></Reveal>

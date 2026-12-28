@@ -8,6 +8,8 @@ interface WizardCtaProps {
   className?: string;
   variant?: "primary" | "secondary";
   size?: "md" | "lg";
+  /** Paket butonuysa paketin kimliği: form bildiği soruları atlar. */
+  paketId?: string;
 }
 
 export default function WizardCta({
@@ -15,13 +17,14 @@ export default function WizardCta({
   className,
   variant,
   size,
+  paketId,
 }: WizardCtaProps) {
   const { openWizard } = useWizard();
   return (
     <CtaButton
       variant={variant}
       size={size}
-      onClick={() => openWizard("funnel")}
+      onClick={() => openWizard("funnel", paketId)}
       className={className}
     >
       {text}

@@ -30,8 +30,8 @@ const faqs = [
         answer: "Hayır. Farkım sadece kurgu değil, sette olan şey: kamera önünde nasıl durduğunuz, nasıl konuştuğunuz. Telefonla çekilmiş bir görüntüyü ne kadar iyi kurgularsam kurgulayayım o fark kapanmıyor. Bu yüzden metinden teslime kadar işi tek başıma yürütüyorum.",
     },
     {
-        question: "Hangi sektördeki markaları kabul ediyorsunuz?",
-        answer: "Tek bir sektöre bağlı değilim: işini Instagram'da göstermek isteyen işletme sahipleri ve kişisel markalarla çalışıyorum — kafeler, klinikler, koçlar ve eğitmenler, danışmanlar, butik markalar, tiyatrolar. Kimlerle çalışmadığımı da sayfada açıkça yazdım — okumanızı öneririm.",
+        question: "Hangi sektörlerle çalışıyorsunuz?",
+        answer: "Tek bir sektöre bağlı değilim: işini Instagram'da göstermek isteyen işletme sahipleri ve kişisel markalarla çalışıyorum — kafeler, klinikler, koçlar ve eğitmenler, danışmanlar, butik markalar, tiyatrolar.",
     }
 ];
 
