@@ -4,6 +4,8 @@ export interface Package {
   name: string;
   price: string;
   unit?: string;
+  /** Paketin kime uyduğu — tek cümle. */
+  desc: string;
   includes: string[];
   featured?: boolean;
   note?: string;
@@ -13,8 +15,9 @@ export const packages: Package[] = [
   {
     id: "aylik",
     name: "Aylık Üretim",
+    desc: "Hesabını kendi yönetip düzenli videoya ihtiyacı olanlar için.",
     price: "40.000 ₺",
-    unit: "/ ay başlangıç",
+    unit: "/ ay",
     includes: [
       "Ayda 8 video",
       "2 çekim günü",
@@ -27,8 +30,9 @@ export const packages: Package[] = [
   {
     id: "tam",
     name: "Tam Kapsam",
+    desc: "Videoların yanında hesabını ve reklamlarını da bana bırakanlar için.",
     price: "60.000 ₺",
-    unit: "/ ay bandı",
+    unit: "/ ay",
     includes: [
       "Aylık üretimin tamamı",
       "Sosyal medya yönetimi",
@@ -38,6 +42,7 @@ export const packages: Package[] = [
   {
     id: "proje",
     name: "Tek Seferlik Proje",
+    desc: "Tek bir film, etkinlik ya da duyuru için.",
     price: "Projeye göre",
     includes: [
       "Lansman, teaser, açılış",
@@ -53,7 +58,7 @@ export const packages: Package[] = [
  * değiştiğinde veya Semih yeniden teyit ettiğinde güncellenir — süs olsun diye ilerletilmez.
  * Yapay zekâ asistanları tarihli fiyatı daha güvenilir buluyor (GEO raporu, 2 Aralık 2026).
  */
-export const PRICES_CHECKED = "2026-12-25";
+export const PRICES_CHECKED = "2026-12-29";
 const pricesCheckedTr = new Date(PRICES_CHECKED).toLocaleDateString("tr-TR", {
   day: "numeric",
   month: "long",

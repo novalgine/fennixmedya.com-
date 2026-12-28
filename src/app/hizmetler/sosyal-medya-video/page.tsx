@@ -15,9 +15,9 @@ import { packages, PRICES_CHECKED } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 
 const OZET =
-  `İstanbul'da Reels ve dikey video prodüksiyonu: Instagram Reels, TikTok ve YouTube Shorts için metin, çekim ve kurgu tek elden. Bir çekim gününde dört video, ayda iki çekim günü, sekiz video. Aylık ${AYLIK.price}'den başlar.`;
+  `İstanbul'da Reels ve dikey video prodüksiyonu: Instagram Reels, TikTok ve YouTube Shorts için metin, çekim ve kurgu tek elden. Bir çekim gününde dört video, ayda iki çekim günü, sekiz video. Aylık ${AYLIK.price}.`;
 
-const TITLE = `İstanbul Reels ve Sosyal Medya Video Çekimi · ${AYLIK.price}'den`;
+const TITLE = `İstanbul Reels ve Sosyal Medya Video Çekimi · ${AYLIK.price}`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -55,7 +55,7 @@ const STEPS = [
 const FAQS: Faq[] = [
   {
     q: "Sosyal medya video çekimi ne kadar tutuyor?",
-    a: `Aylık üretim ${AYLIK.price}'den başlıyor: ayda sekiz video, iki çekim günü; senaryo, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
+    a: `Aylık üretimin fiyatı ${AYLIK.price}: ayda sekiz video, iki çekim günü; senaryo, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
   },
   {
     q: "En az ne kadar süre çalışıyoruz?",
@@ -140,7 +140,7 @@ export default function SosyalMedyaVideoPage() {
             "@type": "Offer",
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
-            description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            description: "Aylık üretim: ayda 8 video, 2 çekim günü",
             validFrom: PRICES_CHECKED,
           },
         }}
@@ -158,7 +158,7 @@ export default function SosyalMedyaVideoPage() {
               kurguluyorum. Bir çekim gününde hedefim dört video.
             </p>
             <p>
-              Aylık üretim {AYLIK.price}&apos;den başlıyor: ayda iki çekim günü, sekiz video; metin,
+              Aylık üretimin fiyatı {AYLIK.price}: ayda iki çekim günü, sekiz video; metin,
               çekim, kurgu ve kamera önü koçluğu dahil.
             </p>
             <p>

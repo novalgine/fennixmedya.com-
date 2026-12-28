@@ -19,7 +19,7 @@ import { packages } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/koclar-ve-egitmenler";
 
-const OZET = `Koçlar, eğitmenler ve danışmanlar için dikey sosyal medya videosu. Bildiğiniz şeyi kamera karşısında kendi sesinizle anlatmanız için metin, çekim ve kurgu tek elden. Ayda iki gün, sekiz video, ${AYLIK.price}'den.`;
+const OZET = `Koçlar, eğitmenler ve danışmanlar için dikey sosyal medya videosu. Bildiğiniz şeyi kamera karşısında kendi sesinizle anlatmanız için metin, çekim ve kurgu tek elden. Ayda iki gün, sekiz video, ${AYLIK.price}.`;
 
 export const metadata: Metadata = {
   title: { absolute: "Koçlar ve Eğitmenler için Sosyal Medya Videosu · İstanbul" },
@@ -69,7 +69,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Fiyatı ne kadar? Koçlar için ayrı paket var mı?",
-    a: `Ayrı paket yok: aylık üretim ${AYLIK.price}'den başlıyor — ayda iki çekim günü, sekiz video; metin, çekim, kurgu ve kamera önü koçluğu dahil. Her video için iki revizyon hakkınız var, fatura kesiyorum.`,
+    a: `Ayrı paket yok: aylık üretimin fiyatı ${AYLIK.price} — ayda iki çekim günü, sekiz video; metin, çekim, kurgu ve kamera önü koçluğu dahil. Her video için iki revizyon hakkınız var, fatura kesiyorum.`,
   },
   {
     q: "Ne zaman sonuç alırım?",
@@ -95,7 +95,7 @@ export default function KoclarEgitmenlerPage() {
             "@type": "Offer",
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
-            description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            description: "Aylık üretim: ayda 8 video, 2 çekim günü",
           },
         }}
       />

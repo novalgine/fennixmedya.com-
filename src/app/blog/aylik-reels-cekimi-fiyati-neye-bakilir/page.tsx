@@ -16,8 +16,6 @@ const SLUG = "aylik-reels-cekimi-fiyati-neye-bakilir";
 const TITLE = "Aylık Reels Çekimi Fiyatı: Teklifleri Karşılaştırırken Neye Bakmalı?";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const TAM = packages.find((p) => p.id === "tam")!;
-const AYLIK_VIDEO = 8;
-const VIDEO_BASI = `${(Number(AYLIK.price.replace(/[^0-9]/g, "")) / AYLIK_VIDEO).toLocaleString("tr-TR")} ₺`;
 
 export const metadata = createBlogMetadata(SLUG);
 
@@ -59,7 +57,7 @@ export default function BlogPost() {
         <TldrSummary
           points={[
             "Aylık Reels tekliflerinde asıl fark rakamda değil, rakamın içinde: metin, çekim günü sayısı, sette yönlendirme, kurgu ve revizyon.",
-            `Benim fiyatım: aylık ${AYLIK.price}'den, ayda iki çekim günü ve sekiz video. Video başına ${VIDEO_BASI}.`,
+            `Benim fiyatım: aylık ${AYLIK.price}, ayda iki çekim günü ve sekiz video.`,
             "Teklif alırken sormanız gereken on soru bu yazıda; cevabı yazılı olmayan her madde, sonradan ek ücret ya da tartışma demek.",
           ]}
         />
@@ -79,8 +77,7 @@ export default function BlogPost() {
             ayrıca istiyor olabilir. O zaman ucuz olan rakam değil, sizin vaktiniz olur.
           </p>
           <p>
-            Benim fiyatımla hesap şöyle: aylık {AYLIK.price}, sekiz video, video başına{" "}
-            {VIDEO_BASI}. Bu tutarın içinde metin, iki çekim günü, sette kamera önü koçluğu, kurgu,
+            Benim fiyatım aylık {AYLIK.price}, karşılığı sekiz video. Bu tutarın içinde metin, iki çekim günü, sette kamera önü koçluğu, kurgu,
             renk, altyazı ve her video için iki revizyon var.
           </p>
 
@@ -118,7 +115,7 @@ export default function BlogPost() {
           <h2 className="text-3xl mt-12 mb-6">Yönetim de İsterseniz</h2>
           <p>
             Videoların yanında sosyal medya hesabınızın ve Meta reklamlarınızın yönetimini de
-            istiyorsanız tam kapsam {TAM.price} bandında. Karşılaştırırken bunu ayrı tutun: yalnızca
+            istiyorsanız tam kapsam {TAM.price}. Karşılaştırırken bunu ayrı tutun: yalnızca
             video üretimi ile hesap yönetimini içeren teklifler aynı iş değil.
           </p>
 

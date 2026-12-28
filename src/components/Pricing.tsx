@@ -16,7 +16,7 @@ export default function Pricing() {
           <SectionHeading
             eyebrow="Şeffaf fiyat"
             title="Ne Kadar?"
-            sub="Rakamı görüşmede öğrenmenizi sevmiyorum. Başlangıç fiyatlarım burada."
+            sub="Rakamı görüşmede öğrenmenizi sevmiyorum. Fiyatlarım burada."
             align="left"
           />
         </Reveal>

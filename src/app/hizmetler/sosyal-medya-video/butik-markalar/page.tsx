@@ -18,7 +18,7 @@ import { packages } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/butik-markalar";
 
-const OZET = `İstanbul'da butik markalar için dikey ürün videosu ve Reels: ev tekstili, çanta, deri giyim, takı. Vavelya Home, Herwish Home, MK Fashion ve Boogold için çektim. Metin, çekim ve kurgu bende; aylık ${AYLIK.price}'den.`;
+const OZET = `İstanbul'da butik markalar için dikey ürün videosu ve Reels: ev tekstili, çanta, deri giyim, takı. Vavelya Home, Herwish Home, MK Fashion ve Boogold için çektim. Metin, çekim ve kurgu bende; aylık ${AYLIK.price}.`;
 
 const TITLE = "Butik Markalar için Ürün Videosu ve Reels · İstanbul";
 
@@ -70,7 +70,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Fiyat ne kadar?",
-    a: `Aylık üretim ${AYLIK.price}'den başlıyor: ayda iki çekim günü, sekiz video; metin, çekim, kurgu ve kamera önü koçluğu dahil. Tek bir koleksiyon ya da lansman için tek seferlik de çalışırım; kapsamı görüşmede netleştirip fiyatı söylerim.`,
+    a: `Aylık üretimin fiyatı ${AYLIK.price}: ayda iki çekim günü, sekiz video; metin, çekim, kurgu ve kamera önü koçluğu dahil. Tek bir koleksiyon ya da lansman için tek seferlik de çalışırım; kapsamı görüşmede netleştirip fiyatı söylerim.`,
   },
   {
     q: "Videoları reklamda kullanabilir miyim?",
@@ -104,7 +104,7 @@ export default function ButikMarkalarPage() {
             "@type": "Offer",
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
-            description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            description: "Aylık üretim: ayda 8 video, 2 çekim günü",
           },
         }}
       />
@@ -119,7 +119,7 @@ export default function ButikMarkalarPage() {
               deri giyim, takı. Metni yazan, çeken ve kurgulayan aynı kişi.
             </p>
             <p>
-              Aylık üretim {AYLIK.price}&apos;den başlıyor: ayda iki çekim günü, sekiz video. Ürünü
+              Aylık üretimin fiyatı {AYLIK.price}: ayda iki çekim günü, sekiz video. Ürünü
               siz de anlatabilirsiniz, yalnızca görüntüyle de gidebiliriz.
             </p>
           </>

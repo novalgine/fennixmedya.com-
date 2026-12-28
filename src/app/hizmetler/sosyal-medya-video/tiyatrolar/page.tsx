@@ -22,7 +22,7 @@ import { packages } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/tiyatrolar";
 
-const OZET = `Tiyatro oyunları ve topluluklar için dikey sosyal medya videosu: sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları. Afife, Bovary ve Zuhal oyunları ile Pürtelaş Tiyatro için çektim. Sezon boyunca aylık ${AYLIK.price}'den ya da tek seferlik.`;
+const OZET = `Tiyatro oyunları ve topluluklar için dikey sosyal medya videosu: sezon teaser'ı, turne ve sahne duyurusu, oyuncu videoları. Afife, Bovary ve Zuhal oyunları ile Pürtelaş Tiyatro için çektim. Sezon boyunca aylık ${AYLIK.price} ya da tek seferlik.`;
 
 const TITLE = "Tiyatro Oyunları için Teaser ve Sosyal Medya Videosu · İstanbul";
 
@@ -70,7 +70,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Tek bir oyun için teaser çekiyor musunuz, yoksa aylık mı çalışıyorsunuz?",
-    a: `İkisi de olur. Sezon boyunca düzenli video istiyorsanız aylık üretim ${AYLIK.price}'den başlıyor: ayda iki çekim günü, sekiz video. Tek bir teaser ya da turne duyurusu için tek seferlik çalışırım; kapsamı görüşmede netleştirip fiyatı söylerim.`,
+    a: `İkisi de olur. Sezon boyunca düzenli video istiyorsanız aylık üretimin fiyatı ${AYLIK.price}: ayda iki çekim günü, sekiz video. Tek bir teaser ya da turne duyurusu için tek seferlik çalışırım; kapsamı görüşmede netleştirip fiyatı söylerim.`,
   },
   {
     q: "Çekim nerede oluyor?",
@@ -104,7 +104,7 @@ export default function TiyatrolarPage() {
             "@type": "Offer",
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
-            description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            description: "Aylık üretim: ayda 8 video, 2 çekim günü",
           },
         }}
       />

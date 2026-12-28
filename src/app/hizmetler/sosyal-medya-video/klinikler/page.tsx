@@ -14,7 +14,7 @@ import { packages } from "@/data/pricing";
 const AYLIK = packages.find((p) => p.id === "aylik")!;
 const URL = "https://fennixmedya.com/hizmetler/sosyal-medya-video/klinikler";
 
-const OZET = `Diş hekimi ve veteriner klinikleri için dikey sosyal medya videosu. Klinikte, planlı bir çekim gününde; tedavi sonucu vaat etmeyen, bilgilendiren metinle. Ayda iki gün, sekiz video, ${AYLIK.price}'den.`;
+const OZET = `Diş hekimi ve veteriner klinikleri için dikey sosyal medya videosu. Klinikte, planlı bir çekim gününde; tedavi sonucu vaat etmeyen, bilgilendiren metinle. Ayda iki gün, sekiz video, ${AYLIK.price}.`;
 
 const TITLE = "Diş ve Veteriner Kliniği için Instagram Videosu · İstanbul";
 
@@ -82,7 +82,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Ne kadar tutuyor?",
-    a: `Klinikler için ayrı bir paket yok: aylık üretim ${AYLIK.price}'den başlıyor — ayda sekiz video, iki çekim günü, senaryo, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
+    a: `Klinikler için ayrı bir paket yok: aylık üretimin fiyatı ${AYLIK.price} — ayda sekiz video, iki çekim günü, senaryo, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
   },
 ];
 
@@ -107,7 +107,7 @@ export default function KliniklerPage() {
             "@type": "Offer",
             price: AYLIK.price.replace(/[^0-9]/g, ""),
             priceCurrency: "TRY",
-            description: "Aylık üretim başlangıç fiyatı: ayda 8 video, 2 çekim günü",
+            description: "Aylık üretim: ayda 8 video, 2 çekim günü",
           },
         }}
       />

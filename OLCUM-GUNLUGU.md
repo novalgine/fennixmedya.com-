@@ -201,7 +201,7 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 
 - **Google yorumları:** 17 yorum, 5,0 (14 Aralık'ta 0). Siteye eklendi (referanslar bölümü, `llms.txt`); sayı elle güncellenir: `src/data/google-reviews.ts`.
 - **Yeni sayfa:** `/hizmetler/sosyal-medya-video/butik-markalar`. Portfolyoya ve sosyal medya video sayfasına dört sektör sayfasına giden kartlar kondu (ana sayfaya da konmuştu, Semih aynı gün kaldırttı).
-- **Fiyatlar sayfası:** girişe sekiz iş karesi, üç rakam ve görüşme butonu; aşağıya Google yorumları. Fiyatlar aynı.
+- **Fiyatlar sayfası baştan kuruldu:** paketler ilk ekranda, karşılaştırma tablosu, sekiz iş karesi, Google yorumları. "'den", "bandı" ve video başı rakam bütün siteden kalktı.
 - **Google başlıkları:** marka eki kısaldı ("| Semih Hasanoğlu"); blog, fiyat ve sektör sayfalarında ek yok. Ana sayfa başlığı değişti. Search Console'da tıklanma oranı 29 Aralık öncesi/sonrası karşılaştırılacak.
 - **Düzeltme:** ham HTML'de sayaçlar "0" yazıyordu, artık gerçek rakam. `www` 308 ile ana adrese gidiyor.
 - **Edita Yapı:** iş alındı (28 Aralık görüşmesi). Kayıtla doğrulanan ikinci ChatGPT işi.
