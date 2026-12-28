@@ -186,3 +186,13 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - Search Console mülkü `https://fennixmedya.com/` (URL öneki); `sc-domain:` biçimi "sahiplik doğrulanamadı" hatası verir.
 - Not: `www.fennixmedya.com` ana adrese yönlenmiyor, 200 dönüyor (canonical doğru).
 - **25 Aralık'ta beş sayfa için dizine ekleme isteği gönderildi** (Search Console → URL denetimi; beşi de "Dizine eklenmesi istendi" onayı aldı): tiyatrolar, /fiyatlar, klinikler, koçlar ve eğitmenler, aylık Reels fiyatı yazısı. Ocak ölçümünde dizine girip girmediklerine bakılacak.
+
+## 2026-12-28 — ChatGPT'den ikinci form ve ara ölçüm
+
+- **25 Aralık 2026, 16:20:** sihirbazdan form geldi, 38 saniye sonra Cal.com'dan 28 Aralık 11:00 görüşme onayı. Talep: dikey video, uzun soluklu / aylık, metinden kurguya. Kaynak iki yoldan doğrulandı: kişi "Yapay zekâ asistanı" seçti, `utm: chatgpt.com`. İlk açılan sayfa `/hizmetler/sosyal-medya-video`. ChatGPT'ye ne sorduğu boş. Sonuç henüz belli değil.
+- **Vercel, son 30 gün:** 149 ziyaretçi (+%48), 447 görüntüleme (+%64), hemen çıkma %23. Son 7 gün: 57 ziyaretçi (+%16), 153 görüntüleme (-%22), hemen çıkma %37.
+  - Kaynak (30 gün): l.instagram.com 40 · google.com 7 (+1 .com.tr) · linkedin 3+2 · facebook 4 · chatgpt.com 2.
+  - Sayfalar (30 gün): ana sayfa 73 · /fiyatlar 20 · tiyatrolar 15 · koçlar 11 · hakkımda 9 · sosyal medya video 8 · portfolyo 7. Ülke: Türkiye %64, ABD %15, Singapur %6.
+- **Search Console (29 Kasım–26 Aralık):** 8 tıklama, 285 gösterim, TO %2,8, konum 10,6.
+- **Dizin:** 27 içeride, 21 dışarıda; "keşfedildi, dizinde değil" 4, "tarandı" 13. Rapor tarihi 23 Aralık, yani 25 Aralık'taki isteklerin sonucunu henüz göstermiyor.
+- **Google İşletme Profili, Kasım raporu (e-posta):** 0 görüntülenme.
