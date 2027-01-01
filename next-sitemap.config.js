@@ -13,6 +13,7 @@ const lastmodByPath = Object.fromEntries(
 Object.assign(lastmodByPath, {
   '/hizmetler/sosyal-medya-video': '2027-01-02T00:00:00+03:00',
   '/hizmetler/sosyal-medya-video/klinikler': '2027-01-01T00:00:00+03:00',
+  '/hizmetler/sosyal-medya-video/koclar-ve-egitmenler': '2027-01-02T00:00:00+03:00',
   '/hizmetler/sosyal-medya-video/tiyatrolar': '2027-01-02T00:00:00+03:00',
   '/hizmetler/sosyal-medya-video/butik-markalar': '2026-12-29T00:00:00+03:00',
   '/portfolyo': '2027-01-01T00:00:00+03:00',

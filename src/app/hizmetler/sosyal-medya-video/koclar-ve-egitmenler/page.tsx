@@ -143,7 +143,11 @@ export default function KoclarEgitmenlerPage() {
             <Link href="/fiyatlar" className="text-primary hover:underline">
               fiyatlar sayfasında
             </Link>
-            .
+            . Konu arıyorsanız{" "}
+            <Link href="/blog/kocum-instagramda-ne-paylasmaliyim" className="text-primary hover:underline">
+              koçlar için bir aylık video planına
+            </Link>{" "}
+            bakın.
           </>
         }
       />

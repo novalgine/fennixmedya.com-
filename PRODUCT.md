@@ -107,7 +107,7 @@ otomatik deploy. `vercel.json` silinemez (proje eski "Vite" preset'iyle kurulu, 
 - **Açılış cümlesi (Semih, 29 Aralık 2026):** "İşinizi anlatmak bu kadar zor olmamalı." Eski "Takım Elbiseniz" başlığı kalktı. Üst menüde ve sayfa altında imza **Semih Hasanoğlu**; "Fennix Medya" alt satırda ve şemada durur.
 - **Müşteri eleme dili yok:** "şununla çalışmam" listesi yerine kime yaradığı anlatılır (`WhoItsFor.tsx`).
 - **WhatsApp iki tık (Semih, 2 Ocak 2027):** düğme önce küçük pencere açar, oradaki düğme WhatsApp'a gider. Sebep: yanlışlıkla dokunan siteden çıkmasın. Tek tıka geri çevrilmez.
-- **Blog (2 Ocak 2027):** yazılar müşterinin derdinden çıkar, kısa cümleyle akar; her yazı tek ve özel bir soruya cevap verir, "Kısa cevap:" ile açılır (`ShortAnswer.tsx`). Haftada bir yazı; toplu üretim yok. Sıradakiler: "koçum, Instagram'da ne paylaşmalıyım", "butik mağazam var, videoda ben mi konuşayım ürünü mü göstereyim", "kendimi videoda izleyemiyorum", "video çektirdim, kimse izlemedi".
+- **Blog (2 Ocak 2027):** yazılar müşterinin derdinden çıkar, kısa cümleyle akar; her yazı tek ve özel bir soruya cevap verir, "Kısa cevap:" ile açılır (`ShortAnswer.tsx`). Haftada bir yazı; toplu üretim yok. Sıradakiler: "butik mağazam var, videoda ben mi konuşayım ürünü mü göstereyim", "kendimi videoda izleyemiyorum", "video çektirdim, kimse izlemedi".
 - **Ses:** `TONE.md` **bağlayıcıdır** ve bu dosyadan önce gelir. Kullanıcıya görünen her Türkçe
   metin — başlık, buton, form etiketi, hata mesajı, meta açıklaması, `alt` metni — ona uyar.
   Marka **ben** der, okuyucuya **siz** der, "biz" hiç kullanılmaz. Yasaklı terim tablosu
