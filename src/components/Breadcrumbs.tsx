@@ -32,7 +32,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
         className="flex items-center gap-2 text-sm text-muted-foreground mb-8"
       >
         {all.map((c, i) => (
-          <span key={i} className="flex items-center gap-2 min-w-0">
+          <span key={i} className={`flex items-center gap-2 ${c.href ? "shrink-0" : "min-w-0"}`}>
             {i > 0 && <ChevronRight className="w-4 h-4 shrink-0" aria-hidden />}
             {c.href ? (
               <Link href={c.href} className="hover:text-primary transition-colors whitespace-nowrap">

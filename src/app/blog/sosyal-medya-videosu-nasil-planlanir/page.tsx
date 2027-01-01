@@ -177,7 +177,7 @@ export default function BlogPost1() {
           </p>
 
           <ul className="text-muted-foreground space-y-2">
-            <li><strong className="text-foreground">Hafta 1 - Planlama:</strong> Konuları belirleyin, senaryoları yazın, moodboard hazırlayın.</li>
+            <li><strong className="text-foreground">Hafta 1 - Planlama:</strong> <Link href="/blog/videoda-ne-anlatacagim">Konuları belirleyin</Link>, senaryoları yazın, moodboard hazırlayın.</li>
             <li><strong className="text-foreground">Hafta 2 - Çekim günü:</strong> Tek bir günde 8-12 kısa video çekin. Kıyafet değişiklikleri ile farklı günlerde çekilmiş gibi görünen içerikler oluşturun.</li>
             <li><strong className="text-foreground">Hafta 3 - Post-prodüksiyon:</strong> Kurgu, renk düzeltme, altyazı ekleme ve müzik seçimi.</li>
             <li><strong className="text-foreground">Hafta 4 - Yayınlama:</strong> İçerik takvimi doğrultusunda planlı paylaşım. Later, Buffer veya Meta Business Suite gibi araçları kullanın.</li>

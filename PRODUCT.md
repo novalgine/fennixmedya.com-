@@ -106,6 +106,8 @@ otomatik deploy. `vercel.json` silinemez (proje eski "Vite" preset'iyle kurulu, 
 - **İsim:** Fennix Medya → **Semih Hasanoğlu** (karar: Semih, 14 Aralık 2026; ek yok — Stüdyo/Films/Medya değil). Geçiş kademeli: 1. adım (14 Aralık) sitede ad öne alındı, Google profili "Fennix Medya: Semih Hasanoğlu"; 2. adım semihhasanoglu.com'a taşınma + fennixmedya.com yönlendirmesi; yorum kampanyası isim oturduktan sonra. Sebep: "Fenix Medya" adıyla İstanbul ve Konya'da aynı işi yapan başka işletmeler var. Tek kişi: Semih Hasanoğlu. İstanbul.
 - **Açılış cümlesi (Semih, 29 Aralık 2026):** "İşinizi anlatmak bu kadar zor olmamalı." Eski "Takım Elbiseniz" başlığı kalktı. Üst menüde ve sayfa altında imza **Semih Hasanoğlu**; "Fennix Medya" alt satırda ve şemada durur.
 - **Müşteri eleme dili yok:** "şununla çalışmam" listesi yerine kime yaradığı anlatılır (`WhoItsFor.tsx`).
+- **WhatsApp iki tık (Semih, 2 Ocak 2027):** düğme önce küçük pencere açar, oradaki düğme WhatsApp'a gider. Sebep: yanlışlıkla dokunan siteden çıkmasın. Tek tıka geri çevrilmez.
+- **Blog (2 Ocak 2027):** yazılar müşterinin derdinden çıkar, kısa cümleyle akar; sayı değil nitelik, ayda iki yazı. Sıradakiler: "kendimi videoda izleyemiyorum", "video çektirdim, kimse izlemedi".
 - **Ses:** `TONE.md` **bağlayıcıdır** ve bu dosyadan önce gelir. Kullanıcıya görünen her Türkçe
   metin — başlık, buton, form etiketi, hata mesajı, meta açıklaması, `alt` metni — ona uyar.
   Marka **ben** der, okuyucuya **siz** der, "biz" hiç kullanılmaz. Yasaklı terim tablosu

@@ -90,7 +90,7 @@ export default function BlogPost() {
           <h2>2. Beden Dili ve Eller</h2>
 
           <p>
-            İzleyici sizi yalnızca kelimelerinizden değil, ses tonunuzdan ve beden dilinizden de okur. Kamera önünde <strong>ne söylediğiniz kadar, nasıl durduğunuz da önemlidir.</strong>
+            İzleyici sizi yalnızca kelimelerinizden değil, ses tonunuzdan ve beden dilinizden de okur. Kamera önünde <strong><Link href="/blog/videoda-ne-anlatacagim">ne söylediğiniz</Link> kadar, nasıl durduğunuz da önemlidir.</strong>
           </p>
 
           <p>

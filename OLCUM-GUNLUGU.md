@@ -279,3 +279,11 @@ Bugünün ikinci ölçümü: gece elle yapılan ölçümden (yukarıda) birkaç 
 - (Sektör: tiyatro) → yok. Performax Production, BMA Film, Eren Öztürk Agency.
 
 **Okuma:** ChatGPT'de 6 kategori sorusunun 3'ünde geçtik; 14 Aralık'ta ve bu gece 4'tü. Aynı gün içinde iki soru 3'te 3'ten 3'te 0'a indiği için 3 denemelik sonuç tek başına eğilim sayılmaz; sektör sorusu da her ölçümde değişiyor. Üç ölçümün üçünde de geçtiğimiz kategori soruları kamera-çekingen (hep 3'te 3) ve fiyat (3, 1, 2). Yeni ve en güçlü sonuç tiyatro: diş kliniği ve koç sorularında 3'te 0'ken burada üç denemede de ilk sıradayız. ChatGPT'nin fiyatımızı yazdığı 11 cevabın 11'inde eski fiyat var; Google'da kategori sorularında yine 0. Günlükte ilk kez görülen siteler: kalfmedia.com, erbeon.com, 314agency.com, artxcut.com, madproduction.com.tr, studyo-v.com, thoruz.com, bionluk.com, davincimedya.com, dmb-agency.com, edvido.
+
+## 2027-01-02 — Danışman notları sonrası değişiklikler (ölçüm değil)
+
+- **WhatsApp:** iki tık. `whatsapp_open` (pencere) ve `whatsapp_click` (gerçek geçiş) ayrı sayılır; öncesinde tek olay vardı. Telefonda çerez şeridi düğmeyi kapatıyordu, düzeldi.
+- **İç link:** ana sayfa gövdesinden giden iç link 1'den 10'a çıktı (fiyatlar, hakkımda, hizmet, dört sektör sayfası, iki yazı).
+- **Sosyal medya video sayfası:** 1.771 kelimeden 1.444'e; tekrar eden sorular birleşti, bilgi eksilmedi.
+- **Yeni yazı:** `/blog/videoda-ne-anlatacagim`.
+- **Site haritası:** sayfa olmayan `/apple-icon` çıkarıldı.

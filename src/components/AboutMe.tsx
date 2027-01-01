@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 
 export default function AboutMe() {
@@ -29,6 +30,9 @@ export default function AboutMe() {
                 <p className="text-foreground font-medium">
                   Projeleri arada temsilciler veya ajans katmanları olmadan, doğrudan birebir
                   yürütüyorum.
+                </p>
+                <p>
+                  <Link href="/hakkimizda" className="text-primary underline underline-offset-4 decoration-primary/40 hover:decoration-primary">Tiyatrodan kameraya nasıl geçtiğimi okuyun</Link>
                 </p>
               </div>
             </div>

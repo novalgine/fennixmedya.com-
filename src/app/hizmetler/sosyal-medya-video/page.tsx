@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import ServiceHero from "@/components/ServiceHero";
 import ServiceSteps from "@/components/ServiceSteps";
@@ -36,90 +37,66 @@ export const metadata: Metadata = {
 const STEPS = [
   {
     title: "Önce metin, sonra kamera",
-    body: "Sete \"bugün ne çeksek\" diye gitmem. Markanızı tanıyıp metinleri ben yazarım; siz kendi sektörünüzü benden iyi bildiğiniz için isterseniz siz yazarsınız, ya da ana konularınızdan yola çıkıp birlikte kurgularız. Çekim gününe geldiğimizde ne söyleyeceğiniz bellidir.",
+    body: "Sete \"bugün ne çeksek\" diye gitmem. Metinleri ben yazarım; isterseniz siz yazarsınız ya da birlikte kurarız. Çekim günü geldiğinde ne söyleyeceğiniz bellidir.",
   },
   {
     title: "Ayda iki çekim günü",
-    body: "Zamanlamayı birlikte planlarız, çekimler genelde öğleden sonra olur. Bir günde hedefim dört Reels; günün akışına göre üç ile beş arasında değişir. Aylık sekiz videoyu iki sete çıkarak tamamlarız.",
+    body: "Çekimler genelde öğleden sonra olur. Bir günde hedefim dört video; günün akışına göre üç ile beş arasında değişir.",
   },
   {
     title: "Kamera önünde yalnız değilsiniz",
-    body: "Donduğunuz yerde devreye girerim. Oyunculuk ve yönetmenlik geçmişim tam da bunun için: kendi tonunuzu bulana kadar birlikte çalışırız. Konuşmalar bitince mekânın atmosferini toplayan detay çekimlerini yaparım.",
+    body: "Takıldığınızda birlikte yeniden deneriz. Oyunculuk ve yönetmenlik geçmişim tam da bunun için: kendi tonunuzu bulana kadar yanınızdayım.",
   },
   {
     title: "Ertesi gün kurguya başlarım",
-    body: "Kurguya ertesi gün başlarım. Videoları ay sonunu bekletip toplu atmam — bittikçe sırayla teslim ederim, böylece paylaşım takviminiz boş kalmaz.",
+    body: "Videoları bittikçe sırayla gönderirim. Ay sonunu beklemezsiniz, paylaşım takviminiz boş kalmaz.",
   },
 ];
 
 const FAQS: Faq[] = [
   {
     q: "Sosyal medya video çekimi ne kadar tutuyor?",
-    a: `Aylık üretimin fiyatı ${AYLIK.price}: ayda sekiz video, iki çekim günü; senaryo, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
+    a: `Aylık üretim ${AYLIK.price}: iki çekim günü, sekiz video. Metin, çekim, kurgu ve kamera önü koçluğu dahil. Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum.`,
   },
   {
-    q: "En az ne kadar süre çalışıyoruz?",
-    a: "En az bir ay: iki çekim günü, sekiz video. Sosyal medyada sonuç düzenli üretimle geldiği için tek çekim günü satmıyorum; ama sizi bir yıla bağlayan sözleşme de yok, aydan aya devam ederiz.",
-  },
-  {
-    q: "İstanbul dışına geliyor musunuz?",
-    a: "Evet. Diş hekimi Ayzıt Umay için üç ay boyunca Ankara'ya gidip geldim. Yol ve konaklama karşılandığında Marmara ve yakın iller benim için rahat; daha uzak şehirler için önce konuşuruz.",
-  },
-  {
-    q: "Hangi sektörlerle çalıştınız?",
-    a: "Tek bir sektöre bağlı değilim. Bugüne kadar kafe, veteriner kliniği, diş hekimi, beslenme uzmanı, şan eğitmeni, matematik koçu, storytelling eğitmeni, spor kulübü, kuyumcu, çanta ve ev tekstili markaları, içecek markası ve tiyatro oyunlarıyla çalıştım. İşlerin bir kısmı bu sayfada, tamamı portfolyoda duruyor.",
-  },
-  {
-    q: "Ajans mısınız? Sete kim geliyor?",
-    a: "Ajans değilim. Reels prodüksiyonunun her adımını ben yapıyorum: metni yazan, sete gelip çeken ve kurgulayan aynı kişi. Arada temsilci ya da hesap yöneticisi yok; görüşmede konuştuğunuz kişiyle çekim günü de karşılaşırsınız.",
-  },
-  {
-    q: "Kimler için uygun?",
-    a: "Kendi işini Instagram'da anlatmak isteyen ama kamera karşısında rahat olmayan ya da bununla uğraşacak vakti olmayan işletme sahipleri ve kişisel markalar için. Metni önceden hazırlıyoruz, sette kendi tonunuzu bulana kadar birlikte çalışıyoruz.",
-  },
-  {
-    q: "Videoyu beğenmezsem ne oluyor? Revizyon hakkım var mı?",
-    a: "Her video için iki revizyon hakkınız var: kurgu, ritim, renk, altyazı gibi aşamalarda. Videoları ay sonunu beklemeden bittikçe gönderdiğim için geri bildiriminizi erken alır, sonraki videolarda da uygularım.",
-  },
-  {
-    q: "Fatura kesiyor musunuz? Videoların kullanım hakkı kimde?",
-    a: "Evet, şirketim üzerinden fatura kesiyorum. Teslim ettiğim videoların kullanım hakkı sizde; kendi hesaplarınızda, reklamlarınızda ve sitenizde dilediğiniz gibi kullanabilirsiniz.",
-  },
-  {
-    q: "Ham görüntüleri de teslim ediyor musunuz?",
-    a: "İsterseniz ham görüntüleri Drive'a yüklerim. Yalnız log formatında çekiyorum: renk işlenmeden görüntü soluk ve düz görünür, bu yüzden ham kayıtları kullanabilmek için renk düzeltmesi bilen birinin kurgulaması gerekir. Teslim ettiğim videolar ise renk ve kurgusu bitmiş, paylaşıma hazır hâlde gelir.",
+    q: "En az ne kadar süre çalışıyoruz? Sözleşme var mı?",
+    a: "En az bir ay. Tek çekim günü satmıyorum, çünkü sosyal medyada sonuç düzenli üretimle geliyor. Yıllık sözleşme yok, aydan aya devam ederiz.",
   },
   {
     q: "Kamera karşısında rahat değilim, yine de çekebilir miyiz?",
-    a: "Evet, işimin asıl kısmı bu. Dört yıl tiyatro oyunculuğu ve yaratıcı drama liderliği geçmişim var; sette donduğunuz yerde devreye girerim. Metin çekimden önce hazır olur, ne söyleyeceğinizi bilerek gelirsiniz; kendi tonunuzu bulana kadar birlikte tekrar ederiz.",
+    a: "Evet, işimin asıl kısmı bu. Dört yıl tiyatro oyunculuğu yaptım, yaratıcı drama lideriyim. Ne söyleyeceğinizi bilerek gelirsiniz; takıldığınız yerde durur, kendi tonunuzu bulana kadar birlikte tekrar ederiz.",
   },
   {
-    q: "Ödemeyi ne zaman yapıyorum, sözleşme var mı?",
-    a: "Ödemeyi ilk çekim gününün sonunda, ayın tamamı için alıyorum. Yıllık sözleşme yok; aydan aya devam ediyoruz.",
+    q: "Ajans mısınız? Sete kim geliyor?",
+    a: "Ajans değilim. Metni yazan, sete gelip çeken ve kurgulayan aynı kişi. Görüşmede kiminle konuştuysanız çekim günü de onunla karşılaşırsınız.",
   },
   {
-    q: "Bir çekim gününde kaç video çıkıyor?",
-    a: "Hedefim dört Reels. Konuların uzunluğuna, mekân değişimine ve günün akışına göre üç ile beş arasında değişiyor. Ayda iki çekim gününde toplam sekiz video teslim ediyorum.",
+    q: "Hangi sektörlerle çalıştınız?",
+    a: "Kafe, veteriner kliniği, diş hekimi, beslenme uzmanı, şan eğitmeni, matematik koçu, storytelling eğitmeni, spor kulübü, kuyumcu, çanta, ev tekstili ve içecek markaları, tiyatro oyunları. Tek bir sektöre bağlı değilim; işlerin tamamı portfolyoda.",
   },
   {
-    q: "Metinleri kim yazıyor?",
-    a: "Genelde ben yazıyorum. Ama siz kendi sektörünüzü benden iyi biliyorsunuz; isterseniz siz yazarsınız ya da ana konularınızı verirsiniz, birlikte kurgularız. Hangisi olursa olsun metin çekimden önce hazır olur.",
+    q: "Videoyu beğenmezsem ne oluyor? Revizyon hakkım var mı?",
+    a: "Her video için iki revizyon hakkınız var: kurgu, ritim, renk, altyazı. Videolar bittikçe geldiği için ilkinde söylediğinizi sonrakilerde de uygularım.",
   },
   {
-    q: "Hangi platformlara uygun çekiyorsunuz?",
-    a: "Dikey 9:16 formatta çekiyorum; Instagram Reels, TikTok, YouTube Shorts ve LinkedIn'de aynı video kullanılabiliyor.",
+    q: "Fatura kesiyor musunuz? Videoların kullanım hakkı kimde?",
+    a: "Evet, şirketim üzerinden fatura kesiyorum. Videoların kullanım hakkı sizde: hesaplarınızda, reklamlarınızda ve sitenizde dilediğiniz gibi kullanırsınız.",
   },
   {
-    q: "Videolar ne zaman elime geçiyor?",
-    a: "Kurguya ertesi gün başlıyorum ve videoları bittikçe sırayla gönderiyorum. Toplu teslimat için ay sonunu beklemenize gerek kalmıyor.",
+    q: "İstanbul dışına geliyor musunuz?",
+    a: "Evet. Diş hekimi Ayzıt Umay için üç ay boyunca Ankara'ya gidip geldim. Yol ve konaklama sizin tarafınızda; Marmara ve yakın iller rahat, daha uzağı için önce konuşuruz.",
   },
   {
-    q: "Hangi ekipmanla çekiyorsunuz?",
-    a: "Sony FX30 kamera, Tamron 17-70mm lens, DJI RS4 gimbal, tripod ve Rode Wireless GO II yaka mikrofonu. Drone pakete dahil değil; gerekirse günlük ayrı kalem olarak ekliyorum.",
+    q: "Ham görüntüleri de teslim ediyor musunuz?",
+    a: "İsterseniz Drive'a yüklerim. Log formatında çektiğim için ham görüntü soluk ve düz görünür, renk düzeltmesi bilen birinin kurgulaması gerekir. Teslim ettiğim videolar ise paylaşıma hazır gelir.",
+  },
+  {
+    q: "Hangi platformlara uygun çekiyorsunuz, hangi ekipmanla?",
+    a: "Dikey 9:16 çekiyorum; aynı video Instagram Reels, TikTok, YouTube Shorts ve LinkedIn'de kullanılır. Ekipmanım Sony FX30, Tamron 17-70mm, DJI RS4 gimbal, tripod ve Rode Wireless GO II mikrofon. Drone pakete dahil değil, gerekirse günlük ayrı kalem.",
   },
   {
     q: "Kapak görseli veya grafik tasarım yapıyor musunuz?",
-    a: "Hayır, grafik tasarım ve statik görsel benim alanım değil. İhtiyacınız olursa güvendiğim isimlere yönlendirir, süreci sizin adınıza takip ederim.",
+    a: "Hayır. İhtiyacınız olursa güvendiğim isimlere yönlendirir, süreci sizin adınıza takip ederim.",
   },
 ];
 
@@ -154,18 +131,16 @@ export default function SosyalMedyaVideoPage() {
           <>
             <p>
               İstanbul&apos;da işletmeler ve kişisel markalar için Reels, TikTok ve Shorts&apos;a dikey
-              video çekiyorum. Reels prodüksiyonunun her adımı bende: metni yazıyorum, çekiyorum,
-              kurguluyorum. Bir çekim gününde hedefim dört video.
-            </p>
-            <p>
-              Aylık üretimin fiyatı {AYLIK.price}: ayda iki çekim günü, sekiz video; metin,
-              çekim, kurgu ve kamera önü koçluğu dahil.
+              video çekiyorum. Metni yazıyorum, çekiyorum, kurguluyorum.
             </p>
             <p>
               Sizden istediğim tek şey, belirlediğimiz gün ve saatte sette olmak.
             </p>
             <p>
-              Metni önceden yazarız, çekimde kamera karşısında sizi yalnız bırakmam, ertesi gün kurguya başlarım. Aradaki her adım bende.
+              Aylık üretim {AYLIK.price}: iki çekim günü, sekiz video.{" "}
+              <Link href="/fiyatlar" className="text-primary underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+                Fiyata neler dahil?
+              </Link>
             </p>
           </>
         }
@@ -181,7 +156,7 @@ export default function SosyalMedyaVideoPage() {
       <ServiceWorks
         eyebrow="Teslim edilen işler"
         heading="Kimlerle Çalıştım"
-        sub="Kafe, veteriner kliniği, spor kulübü, çanta markası, diş hekimi, beslenme uzmanı, kuyumcu, ev tekstili, içecek markası, tiyatro. Hepsini ben çektim, ben kurguladım."
+        sub="Hepsini ben çektim, ben kurguladım."
         ids={["zakofi-1", "vethouse-eylul", "uyaran-yuzme", "herwish-1", "umay", "melis", "boogold", "vavelya-2", "buzdagi", "afife-3sezon", "zuhal", "vethouse-koray"]}
       />
       <SectorLinks detailed className="bg-surface" />
@@ -191,9 +166,12 @@ export default function SosyalMedyaVideoPage() {
         steps={STEPS}
         note={
           <>
-            Bu hizmet aylık düzenli çalışma üzerine kurulu — sosyal medyada sonuç tek videoyla değil,
-            düzenli üretimle geliyor. Tek seferlik bir video ihtiyacınız varsa da
-            konuşabiliriz, kapsamına göre fiyatlandırıyorum.
+            Ne anlatacağınızı bilmiyorsanız{" "}
+            <Link href="/blog/videoda-ne-anlatacagim" className="text-primary underline underline-offset-4 decoration-primary/40 hover:decoration-primary">
+              ilk sekiz video için konu listesine
+            </Link>{" "}
+            bakın. Tek seferlik bir video istiyorsanız onu da konuşabiliriz, kapsamına göre
+            fiyatlandırıyorum.
           </>
         }
       />
@@ -201,7 +179,7 @@ export default function SosyalMedyaVideoPage() {
       <ServicePrice
         packageId="aylik"
         heading="Aylık Üretim Ne Kadar?"
-        sub="Fiyatı saklamıyorum. Görüşmeye gelmeden bilmeniz ikimizin de zamanını korur."
+        sub="Görüşmeden önce bilin diye burada."
       />
       <TestimonialsStrip />
       <ServiceFaq faqs={FAQS} />

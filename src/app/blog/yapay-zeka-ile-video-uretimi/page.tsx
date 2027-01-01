@@ -75,7 +75,7 @@ export default function BlogPost() {
           </p>
           <ul className="space-y-3">
             <li><strong>Ön Prodüksiyon:</strong> AI ile hızlı moodboard ve storyboard hazırlarım → Onay daha hızlı alınır.</li>
-            <li><strong>Çekim:</strong> Gerçek çekimi kameranın arkasında ben yaparım, gerçek ekipmanla → Otantiklik korunur.</li>
+            <li><strong>Çekim:</strong> <Link href="/hizmetler/sosyal-medya-video">Gerçek çekimi</Link> kameranın arkasında ben yaparım, gerçek ekipmanla → Otantiklik korunur.</li>
             <li><strong>Post-Prodüksiyon:</strong> AI destekli renk düzeltme önerileri, otomatik transkripsiyon ve alt yazı → Kurgu süresi gözle görülür kısalır.</li>
             <li><strong>Dağıtım:</strong> AI ile platform bazlı format optimizasyonu (crop, aspect ratio) → Tek video, 5 platform.</li>
           </ul>

@@ -104,7 +104,7 @@ export default function BlogPost() {
           </p>
           <ul className="space-y-3">
             <li><strong>Önce metin:</strong> Sete asla &quot;bugün ne çeksek&quot; diye gitmem. Konuları önceden netleştiririz — metinleri ben yazarım, kendi sektörünüzü benden iyi bildiğiniz için isterseniz siz yazarsınız, ya da birlikte kurarız.</li>
-            <li><strong>Ayda iki çekim günü:</strong> Çekimler genelde öğleden sonra olur. Bir günde 3-5 video çekerim; aylık 8 videoyu iki sete sığdırırız.</li>
+            <li><strong><Link href="/hizmetler/sosyal-medya-video">Ayda iki çekim günü</Link>:</strong> Çekimler genelde öğleden sonra olur. Bir günde 3-5 video çekerim; aylık 8 videoyu iki sete sığdırırız.</li>
             <li><strong>Kurgu ertesi gün başlar:</strong> Videoları ay sonunu bekletip toplu atmam — bittikçe sırayla teslim ederim. İçeriğinizin ne zaman geleceğini bilirsiniz.</li>
           </ul>
           <p>

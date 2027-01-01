@@ -1,6 +1,6 @@
 "use client";
-import { useEffect, useState } from "react";
-import { Phone, MessageCircle } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Phone, MessageCircle, X } from "lucide-react";
 import MagneticWrapper from "./MagneticWrapper";
 import CtaButton from "@/components/CtaButton";
 
@@ -15,6 +15,30 @@ const StickyCTA = () => {
   const [visible, setVisible] = useState(false);
   const [formInView, setFormInView] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  // Yanlışlıkla dokunan siteden çıkmasın: ilk tık pencereyi açar, ikinci tık WhatsApp'a gider
+  const [waOpen, setWaOpen] = useState(false);
+  const waRef = useRef<HTMLDivElement>(null);
+  const waButtonRef = useRef<HTMLButtonElement>(null);
+  const waLinkRef = useRef<HTMLAnchorElement>(null);
+
+  useEffect(() => {
+    if (!waOpen) return;
+    waLinkRef.current?.focus({ preventScroll: true });
+    const onPointer = (e: PointerEvent) => {
+      if (!waRef.current?.contains(e.target as Node)) setWaOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setWaOpen(false);
+      waButtonRef.current?.focus({ preventScroll: true });
+    };
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [waOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -53,7 +77,15 @@ const StickyCTA = () => {
     }
   };
 
+  const toggleWhatsApp = () => {
+    if (!waOpen && typeof window.trackEvent === "function") {
+      window.trackEvent("whatsapp_open", { source: "sticky_cta" });
+    }
+    setWaOpen(!waOpen);
+  };
+
   const trackWhatsApp = () => {
+    setWaOpen(false);
     if (typeof window.trackEvent === "function") {
       window.trackEvent("whatsapp_click", { source: "sticky_cta" });
     }
@@ -68,7 +100,7 @@ const StickyCTA = () => {
   if (!visible || formInView) return null;
 
   return (
-    <div className="fixed bottom-4 md:bottom-[4.5rem] right-4 sm:right-8 z-50 animate-fade-in-up flex items-center gap-2.5">
+    <div className="fixed bottom-[calc(1rem+var(--cerez-h,0px))] md:bottom-[4.5rem] right-4 sm:right-8 z-50 animate-fade-in-up flex items-center gap-2.5">
       {/* Mobile: Phone Call Link */}
       {isMobile && (
         <a
@@ -81,17 +113,53 @@ const StickyCTA = () => {
         </a>
       )}
 
-      {/* WhatsApp Link */}
-      <a
-        href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={trackWhatsApp}
-        className="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-xl transition-all active:scale-90 border border-green-400/30"
-        aria-label="WhatsApp ile yazın"
-      >
-        <MessageCircle className="w-5 h-5" aria-hidden />
-      </a>
+      {/* WhatsApp: düğme → küçük pencere → WhatsApp */}
+      <div ref={waRef}>
+        {waOpen && (
+          <div
+            role="dialog"
+            aria-label="WhatsApp'tan yazın"
+            className="absolute bottom-full right-0 mb-3 w-[min(19rem,calc(100vw-2rem))] rounded-2xl border border-border bg-card p-5 shadow-2xl"
+          >
+            <button
+              type="button"
+              onClick={() => {
+                setWaOpen(false);
+                waButtonRef.current?.focus({ preventScroll: true });
+              }}
+              aria-label="Kapat"
+              className="absolute right-2 top-2 flex h-10 w-10 items-center justify-center rounded-full text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <X className="w-4 h-4" aria-hidden />
+            </button>
+            <p className="font-heading text-xl font-bold text-foreground pr-8">WhatsApp&apos;tan yazın</p>
+            <p className="mt-1.5 mb-4 text-sm leading-relaxed text-muted-foreground">
+              Mesajınız doğrudan bana gelir, Semih&apos;e.
+            </p>
+            <a
+              ref={waLinkRef}
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={trackWhatsApp}
+              className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] font-semibold text-black hover:bg-[#20bd5a] transition-colors"
+            >
+              <MessageCircle className="w-5 h-5" aria-hidden /> WhatsApp&apos;ı aç
+            </a>
+          </div>
+        )}
+        <button
+          ref={waButtonRef}
+          type="button"
+          onClick={toggleWhatsApp}
+          aria-expanded={waOpen}
+          aria-haspopup="dialog"
+          aria-label="WhatsApp ile yazın"
+          className="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-xl transition-all active:scale-90 border border-green-400/30"
+        >
+          <MessageCircle className="w-5 h-5" aria-hidden />
+        </button>
+      </div>
 
       {/* Main CTA Button — metin JS branch'inden gelir, CSS'le gizleme yok */}
       {isMobile ? (

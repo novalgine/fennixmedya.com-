@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { Check } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
@@ -82,6 +83,10 @@ export default function Pricing() {
               </li>
             ))}
           </ul>
+          <p className="mt-5 text-muted-foreground">
+            Paketlerin farkını satır satır görmek için{" "}
+            <Link href="/fiyatlar" className="text-primary underline underline-offset-4 decoration-primary/40 hover:decoration-primary">fiyatlar sayfasına</Link> bakın.
+          </p>
         </Reveal>
       </div>
     </section>

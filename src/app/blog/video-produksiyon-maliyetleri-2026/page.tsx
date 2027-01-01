@@ -108,7 +108,7 @@ export default function BlogPost() {
 
           <h2 className="text-3xl mt-12 mb-6">5. Bütçenizi Optimize Etmenin 5 Yolu</h2>
           <ul className="space-y-3">
-            <li><strong>Toplu çekim günleri planlayın:</strong> Tek bir çekim gününde birden fazla video çekerek maliyeti düşürün. Ben de böyle çalışıyorum: bir çekim gününde 3-5 video çekerim, aylık 8 videoyu iki sete sığdırırım.</li>
+            <li><strong>Toplu çekim günleri planlayın:</strong> Tek bir çekim gününde birden fazla video çekerek maliyeti düşürün. <Link href="/fiyatlar">Aylık paketimde</Link> ben de böyle çalışıyorum: bir çekim gününde 3-5 video çekerim, aylık 8 videoyu iki sete sığdırırım.</li>
             <li><strong>İçerik yeniden kullanımı (Repurposing):</strong> Bir uzun form videodan 5-8 kısa form içerik çıkarabilirsiniz. Böylece tek bir prodüksiyon maliyetiyle çoklu platform varlığı yaratırsınız.</li>
             <li><strong>Aylık retainer anlaşması yapın:</strong> Tek seferlik projeler yerine aylık paket anlaşmaları, birim maliyeti düşürür ve tutarlı içerik akışı sağlar.</li>
             <li><strong>Önceliklendirme yapın:</strong> Her video türünü aynı anda üretmeye çalışmayın. Önce en yüksek ROI potansiyeli olan video türüyle başlayın (genellikle sosyal medya içerikleri veya müşteri referans videoları).</li>

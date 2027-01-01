@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { Cookie, X } from "lucide-react";
 
@@ -19,6 +19,20 @@ export default function CookieBanner() {
     }
   }, []);
 
+  // Yüzen düğmeler (StickyCTA) şeridin altında kalmasın: yükseklik CSS değişkeniyle bildirilir
+  const barRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = barRef.current;
+    if (!showBanner || !el) return;
+    const root = document.documentElement;
+    const ro = new ResizeObserver(() => root.style.setProperty("--cerez-h", `${el.offsetHeight}px`));
+    ro.observe(el);
+    return () => {
+      ro.disconnect();
+      root.style.removeProperty("--cerez-h");
+    };
+  }, [showBanner]);
+
   const setConsent = (value: "accepted" | "declined") => {
     localStorage.setItem("fennix-cookie-consent", value);
     // FacebookPixel bu event'i dinler — karar, sayfa yenilenmeden anında uygulanır
@@ -33,7 +47,7 @@ export default function CookieBanner() {
 
   // İnce şerit: hero'nun ve alt HUD'un üstüne kart gibi binmez; tek satır bilgi + iki seçenek.
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-[70] animate-in slide-in-from-bottom-4 fade-in duration-500">
+    <div ref={barRef} className="fixed bottom-0 left-0 right-0 z-[70] animate-in slide-in-from-bottom-4 fade-in duration-500">
       <div className="border-t border-border/60 bg-background/95 backdrop-blur-md">
         <div className="container-page flex items-center gap-3 py-2.5 min-h-12">
           <Cookie className="w-4 h-4 text-primary shrink-0 hidden sm:block" aria-hidden />
