@@ -241,3 +241,11 @@ Zamanlanmış görev kapalı olduğu için Semih'in isteğiyle elle yapıldı. C
 **Google dizini (`site:` sorgusu; kesin rakam değil, Search Console'a bakılmadı):** /hizmetler altında dört sayfa görünüyor (hizmetler, sosyal medya video, kurumsal film, anahtar teslim stüdyo). Dört sektör sayfası (klinikler, koçlar ve eğitmenler, tiyatrolar, butik markalar), /fiyatlar ve aylık Reels fiyatı yazısı görünmüyor; yani 25 ve 29 Aralık istekleri bu sorguya henüz yansımamış.
 
 **Okuma:** ChatGPT'de 6 kategori sorusunun yine 4'ünde geçtik, ama fiyat sorusu 3'te 3'ten 3'te 1'e düştü; sektör sorusu (bu ay koç/eğitmen) ve ajans sorusu yine 3'te 0. Kamera-çekingen sorusunda ilk sıra korunuyor, "Semih Hasanoğlu" 0'dan 3'te 1'e çıktı. En önemli bulgu: ChatGPT'nin fiyatımızı andığı 16 cevabın 16'sında eski fiyat var. Canlı sitede ve `llms.txt`'de eski paket fiyatı kalmadı, Google güncel fiyatı veriyor; ChatGPT sitenin 25 Aralık öncesi hâlini kullanıyor. Google yapay zekâ modunda 6 kategori sorusunda 0, iki isim sorusunda 2. Yeni görülen siteler: emrekazak.com, gmndijital.com, goodcompany.com.tr, webixtan.com, kargadijital.com.tr, diyaframpro.com, decalgo.com, dlabfilm.com, kfefilm.com.tr, cumasafak.com, ferox.studio.
+
+## 2027-01-01 — Müşteri kanıtları siteye bağlandı (değişiklik kaydı)
+
+- **Sebep:** ChatGPT güven sorusunda "bağımsız yorum doğrulanamadı" diyor. Doğrudan sorulunca Google yorum sayısını bulamadı; Google Haritalar da oturumsuz ziyaretçiye 22 yorumun 5'ini gösteriyor.
+- **Portfolyo sayfasına "Kimlerle Çalıştım" listesi:** 20 müşteri; 18'inde açılıp doğrulanmış Instagram hesabı, 7'sinde kendi sitesi, 4'ünde Google yorumunun sahibi. Aynı liste `llms.txt`'de. Herwish Home ve MK Fashion'ın hesabı bulunamadı, boş bırakıldı.
+- **Google yorumları:** 17 → 22 (5,0). Alıntılara Atopos Tiyatro ve Derya Kayaalp eklendi, bilinenlerde yorumu yazanın işi yazıyor.
+- **Düzeltme:** "Petadress" → "Pet Address" (tabelası, sitesi ve Instagram hesabı böyle).
+- Şubat ölçümünde 7. soruda (güvenilir mi) "doğrulanamadı" cümlesinin değişip değişmediğine bakılacak.

@@ -1,7 +1,7 @@
 import { Star } from "lucide-react";
 import { GOOGLE_RATING, googleReviews } from "@/data/google-reviews";
 
-/** Google yorumları — puan, sayı ve dört birebir alıntı; hepsi profile bağlanır. */
+/** Google yorumları — puan, sayı ve birebir alıntılar; hepsi profile bağlanır. */
 export default function GoogleReviews({ className = "mt-14" }: { className?: string }) {
   return (
     <div className={className}>
@@ -35,7 +35,7 @@ export default function GoogleReviews({ className = "mt-14" }: { className?: str
             <blockquote className="text-foreground/80 leading-relaxed">
               &quot;{r.quote}&quot;
             </blockquote>
-            <figcaption className="mt-2 text-sm text-muted-foreground">{r.name}</figcaption>
+            <figcaption className="mt-2 text-sm text-muted-foreground">{r.client ? `${r.name} · ${r.client}` : r.name}</figcaption>
           </figure>
         ))}
       </div>

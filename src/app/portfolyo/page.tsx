@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import WizardCta from "@/components/WizardCta";
 import SectorLinks from "@/components/SectorLinks";
 import PortfolioGrid from "@/components/PortfolioGrid";
+import ClientList from "@/components/ClientList";
 
 export const metadata: Metadata = {
   title: "Portfolyo: Teslim Edilen Videolar",
@@ -38,6 +39,8 @@ export default function PortfolioPage() {
 
         <PortfolioGrid />
       </section>
+
+      <ClientList />
 
       <SectorLinks />
 

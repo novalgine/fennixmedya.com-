@@ -28,7 +28,7 @@ export interface PortfolioItem {
 
 /**
  * Ana sayfadaki film şeridinin sırası (Semih, 2026-09-22): Afife → Zuhal → Vavelya →
- * ZaKofi → Ayzıt Umay → Boogold → Melis → Vet House → Petadress → Buzdağı →
+ * ZaKofi → Ayzıt Umay → Boogold → Melis → Vet House → Pet Address → Buzdağı →
  * Herwish, Uyaran → Berke en sonda. Listede olmayan iş şeride girmez.
  * 2026-12-25: Bovary (Atopos Tiyatro) ve Pürtelaş Afife'nin, MK Fashion Zuhal'in arkasına eklendi.
  */
@@ -516,8 +516,8 @@ export const portfolioData: PortfolioItem[] = [
     id: "petadress",
     sector: "klinik",
     uploadDate: "2026-05-29",
-    description: "Petadress için çekilen yatay formatta kurumsal tanıtım filmi.",
-    title: "Petadress",
+    description: "Pet Address için çekilen yatay formatta kurumsal tanıtım filmi.",
+    title: "Pet Address",
     subtitle: "Veteriner kliniği · Tanıtım filmi",
     category: "Kurumsal",
     format: "Yatay",
