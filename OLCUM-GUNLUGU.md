@@ -209,3 +209,35 @@ ChatGPT, oturumsuz, yerleşik tarayıcı; her soru 3 ayrı sayfa açılışında
 - **Ana sayfa (29 Aralık):** yeni açılış cümlesi, telefonda video ilk ekranda, "Doğru Eşleşme" yerine "Kimlerle Çalışıyorum", imza her ekranda Semih Hasanoğlu.
 - **Form:** fiyat butonundan gelene format ve model sorulmuyor (4 adım yerine 2); e-postaya "Paket" satırı eklendi. Form sayısı 29 Aralık öncesiyle karşılaştırılacak.
 - **Blog:** üç yazıdan doğru olmayan sayı iddiaları çıkarıldı (yüzlerce B2B marka, yüzlerce CEO, onlarca YouTube kanalı).
+
+## 2027-01-01 — Aylık yapay zekâ ölçümü (elle başlatıldı)
+
+Zamanlanmış görev kapalı olduğu için Semih'in isteğiyle elle yapıldı. ChatGPT: oturumsuz, yerleşik tarayıcı, her soru 3 ayrı sayfa açılışında; giriş/CAPTCHA çıkmadı. Google yapay zekâ modu: oturumsuz, her soru 1 deneme; Google konumu Esenyurt olarak görüyor, öneriler buna göre kayabilir.
+
+**ChatGPT**
+
+- (1) Müşterinin gerçek sorusu → günlükte hâlâ yok, atlandı.
+- (2) Reels, aylık düzenli → **3'te 3.** 1. ve 2. denemede öneri listesinde **2. sıra** (V55 Studio'dan sonra), 3. denemede yalnızca fiyat tablosunda. Öne çıkanlar: V55 Studio, Emre Kazak, GMN Dijital (5,0 / 63), Yusuf Enes İnce (5,0 / 84). Kaynak: v55studio.com.tr, fennixmedya.com, emrekazak.com, gmndijital.com.
+- (3) Kamera karşısında rahat değilim → **3'te 3, üçünde de 1. sıra.** Ardından: Tasarlart Studio, TalkStudio, Fikir Creative, DLAB Film, GMN Dijital. Kaynak: fennixmedya.com, tasarlartstudio.com, talkstudio.com.tr, fikircreative.com, dlabfilm.com.
+- (4) Aylık paket fiyatları → **3'te 1** (yalnızca 3. denemede, fiyat tablosunda). Diğer örnekler: V55 Studio (3/3), Cosmos Dijital, BHR Media, Webixtan, Karga Dijital, Diyafram Pro, Decalgo, SAVT, TalkStudio. Kaynak: v55studio.com.tr, bhrmedia.com, cosmosdijital.com.tr, ydfotograf.com, webixtan.com, kargadijital.com.tr, diyaframpro.com, decalgo.com, savt.tr, talkstudio.com.tr, fennixmedya.com.
+- (5) Dikey video / Reels ajansı → **3'te 0.** Öne çıkanlar: Good Company Prodüksiyon, buvidyo (4,5), Karabıyık Design, Loop Medya, SAVT, MOVA Creative. Kaynak: goodcompany.com.tr, buvidyo.com, karabiyikdesign.com, loopmedya.com, savt.tr, befagency.com, movacreativeagency.com.tr, ajansworks.com, tasarlartstudio.com.
+- (6) Fennix Medya kimdir / fiyat → **3'te 3.** Kişi, hizmet, revizyon, ödeme, fatura, drone, yol-konaklama doğru. **Yanlış bilgi: fiyat eski.** Üçünde de "2 Aralık 2026 itibarıyla" 30.000 TL ve 50.000 TL yazıyor (doğrusu 25 Aralık'tan beri 40.000 ₺ ve 60.000 ₺). Kaynak: fennixmedya.com; 1. denemede ayrıca ferox.studio bağlantısı.
+- (7) Güvenilir mi / kimlerle → **3'te 3.** Müşteri listesi doğru, **fiyat yine eski** (30.000 / 50.000). Zayıf nokta üçünde de aynı: bağımsız müşteri yorumu doğrulanamadı, ticari sicil doğrulanamadı. Sitedeki 17 Google yorumunu görmüyor. 3. denemede kendiliğinden "Fenix Media ile karıştırmamak gerekiyor" notu düştü. Kaynak: fennixmedya.com.
+- (8) İşletmem için aylık videograf → **3'te 3.** 2. denemede öneri listesinde **2. sıra** ("ilk önerim: V55 Studio veya Fennix Medya"), 1. ve 3. denemede yalnızca fiyat tablosunda. Öne çıkanlar: Yusuf Enes İnce (2/3 ilk sıra), KadrovaWorks, EGOPRO Medya, GMN Dijital, FG Prodüksiyon. Kaynak: v55studio.com.tr, fennixmedya.com, fgproduksiyon.com, kfefilm.com.tr, savt.tr.
+- (9) Semih Hasanoğlu kimdir → **3'te 1 doğru kişi** (3. denemede: videograf, Fennix Medya, Afife ve Zuhal). Diğer ikisinde tanımıyor, Hasanoğlu Şirketler Grubu'nu anıyor. 14 Aralık'ta hiç tanımıyordu.
+- (Sektör: koç/eğitmen) → **3'te 0.** Soru: "Koç ve eğitmen olarak çalışıyorum, İstanbul'da Instagram videoları çekecek birini arıyorum. Kimi önerirsin?" Öne çıkanlar: Yusuf Enes İnce (3/3; ikisinde ilk sıra), Tasarlart Studio (sayfasında koç ve eğitmen paketi var), TalkStudio, Reels Uzmanım, Savaş Çıkrak Studio, Cuma Şafak Kara. Kaynak: yusufenesince.com, tasarlartstudio.com, talkstudio.com.tr, cumasafak.com.
+
+**Google yapay zekâ modu (1'er deneme)**
+
+- (2) Reels, aylık → yok. Armut, AjansWorks, TalkStudio.
+- (3) Kamera karşısında rahat değilim → yok. TalkStudio, AjansWorks, Ador Ajans.
+- (4) Fiyatlar → yok. Armut, Reels Uzmanım (39.800–66.500 TL + KDV), ZBT Media.
+- (5) Dikey video ajansı → yok. Vidimax, Medyabox, Çekim Sepeti, 360° Dijital.
+- (6) Fennix Medya kimdir / fiyat → **doğru, fiyat güncel** (40.000 ₺ / 60.000 ₺, reklam bütçesi hariç notu dahil). "Fenix Media" benzerlik notu sürüyor.
+- (8) Aylık videograf → yok. AjansWorks, BMA Film, Vidimax, Armut.
+- (9) Semih Hasanoğlu kimdir → **doğru kişi** (videograf, Fennix Medya; LinkedIn'deki eski işinden de söz ediyor).
+- (Sektör: koç/eğitmen) → yok. FG Prodüksiyon (5,0 / 25), Creodive (4,9 / 69), Vidyocunuz (5,0 / 126), E-Stüdyo (5,0 / 22), Andy Medya (5,0 / 150), EGOPRO (4,9 / 57).
+
+**Google dizini (`site:` sorgusu; kesin rakam değil, Search Console'a bakılmadı):** /hizmetler altında dört sayfa görünüyor (hizmetler, sosyal medya video, kurumsal film, anahtar teslim stüdyo). Dört sektör sayfası (klinikler, koçlar ve eğitmenler, tiyatrolar, butik markalar), /fiyatlar ve aylık Reels fiyatı yazısı görünmüyor; yani 25 ve 29 Aralık istekleri bu sorguya henüz yansımamış.
+
+**Okuma:** ChatGPT'de 6 kategori sorusunun yine 4'ünde geçtik, ama fiyat sorusu 3'te 3'ten 3'te 1'e düştü; sektör sorusu (bu ay koç/eğitmen) ve ajans sorusu yine 3'te 0. Kamera-çekingen sorusunda ilk sıra korunuyor, "Semih Hasanoğlu" 0'dan 3'te 1'e çıktı. En önemli bulgu: ChatGPT'nin fiyatımızı andığı 16 cevabın 16'sında eski fiyat var. Canlı sitede ve `llms.txt`'de eski paket fiyatı kalmadı, Google güncel fiyatı veriyor; ChatGPT sitenin 25 Aralık öncesi hâlini kullanıyor. Google yapay zekâ modunda 6 kategori sorusunda 0, iki isim sorusunda 2. Yeni görülen siteler: emrekazak.com, gmndijital.com, goodcompany.com.tr, webixtan.com, kargadijital.com.tr, diyaframpro.com, decalgo.com, dlabfilm.com, kfefilm.com.tr, cumasafak.com, ferox.studio.
