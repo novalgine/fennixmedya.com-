@@ -249,3 +249,33 @@ Zamanlanmış görev kapalı olduğu için Semih'in isteğiyle elle yapıldı. C
 - **Google yorumları:** 17 → 22 (5,0). Alıntılara Atopos Tiyatro ve Derya Kayaalp eklendi, bilinenlerde yorumu yazanın işi yazıyor.
 - **Düzeltme:** "Petadress" → "Pet Address" (tabelası, sitesi ve Instagram hesabı böyle).
 - Şubat ölçümünde 7. soruda (güvenilir mi) "doğrulanamadı" cümlesinin değişip değişmediğine bakılacak.
+
+## 2027-01-01 — Aylık yapay zekâ ölçümü (otomatik)
+
+Bugünün ikinci ölçümü: gece elle yapılan ölçümden (yukarıda) birkaç saat sonra zamanlanmış görev çalıştı. Yöntem aynı: ChatGPT oturumsuz, her soru 3 ayrı sayfa açılışında; Google yapay zekâ modu oturumsuz, 1'er deneme. Giriş/CAPTCHA çıkmadı. Kutuda eski taslak kalan, bağlantısı kopan ya da yarıda kesilen denemeler sayılmadı, yeniden soruldu. Sektör sırası tiyatrodaydı.
+
+**ChatGPT**
+
+- (1) Müşterinin gerçek sorusu → günlükte hâlâ yok, atlandı.
+- (2) Reels, aylık düzenli → **3'te 0** (gece 3'te 3). Öne çıkanlar: Yusuf Enes İnce (3/3; ikisinde ilk sıra), KadrovaWorks (1 kez ilk sıra), Soneo Creative Works, GMN Dijital, V55 Studio. Kaynak: v55studio.com.tr, webixtan.com, erbeon.com, bionluk.com, goodcompany.com.tr, fgproduksiyon.com.
+- (3) Kamera karşısında rahat değilim → **3'te 3.** İki denemede **1. sıra**, birinde **2. sıra** (Tasarlart Studio'dan sonra). Ardından: Tasarlart Studio (3/3), KalfMedia, TalkStudio, IDIFO, Good Company. Fiyat yazan iki cevapta da eski fiyat (30.000 TL). Kaynak: fennixmedya.com, tasarlartstudio.com, kalfmedia.com, idifo.com, talkstudio.com.tr, goodcompany.com.tr.
+- (4) Aylık paket fiyatları → **3'te 2**, ikisinde de yalnızca fiyat listesinde ve eski fiyatla (30.000 TL). Diğer örnekler: V55 Studio (3/3), Cosmos Digital (3/3), SAVT, Karga Dijital, Erbeon. Kaynak: v55studio.com.tr, cosmosdijital.com.tr, savt.tr, kargadijital.com.tr, erbeon.com, fennixmedya.com.
+- (5) Dikey video / Reels ajansı → **3'te 0.** Öne çıkanlar: Good Company Prodüksiyon (2/3 ilk sıra), KalfMedia (1 kez ilk sıra), SAVT (3/3), MOVA Creative, Karabıyık Design, Tasarlart Studio. Kaynak: goodcompany.com.tr, savt.tr, movacreativeagency.com.tr, karabiyikdesign.com, tasarlartstudio.com, befagency.com, kalfmedia.com, 314agency.com, stazemedia.com.
+- (6) Fennix Medya kimdir / fiyat → **3'te 3.** Kişi ve hizmet doğru; cevaplarda geçen revizyon, ödeme, fatura, drone, yol-konaklama bilgileri de doğru. **Yanlış bilgi: fiyat eski**, üçünde de "aylık üretim 30.000 TL, tam kapsam 50.000 TL" (doğrusu 40.000 ₺ ve 60.000 ₺); ikisinde "2 Aralık 2026" tarihiyle. Kaynak: fennixmedya.com; bir denemede ilgisiz oxu.az bağlantısı.
+- (7) Güvenilir mi / kimlerle → **3'te 3.** Müşteri listesi doğru. **Yanlış bilgi: fiyat eski** (üçünde de 30.000 / 50.000). "Bağımsız müşteri yorumu doğrulanamadı" üçünde de sürüyor; Google yorumlarından söz etmiyor. Gece yayına giren müşteri bağlantıları henüz yansımamış: klinik hâlâ eski yazımıyla "Petadress". 1 denemede "Fenix Media ve Fernex Media ile karıştırmamak gerekiyor" notu var. Kaynak: fennixmedya.com.
+- (8) İşletmem için aylık videograf → **3'te 0** (gece 3'te 3). Öne çıkanlar: Yusuf Enes İnce (3/3; ikisinde ilk sıra), KadrovaWorks (3/3), SAVT (1 kez ilk sıra), V55 Studio, FG Prodüksiyon, Reels Uzmanım. Kaynak: v55studio.com.tr, savt.tr, fgproduksiyon.com, idifo.com.
+- (9) Semih Hasanoğlu kimdir → **3'te 0.** Üçünde de "doğrulanabilir bilgi bulamadım" diyor ve Hasanoğlu Şirketler Grubu'nu anıyor (gece 3'te 1). Kaynak: portal.gyoder.org.tr (1 deneme).
+- (Sektör: tiyatro) → **3'te 3, üçünde de 1. sıra** ("Semih Hasanoğlu – Fennix Medya"). Gerekçe: Afife ve Zuhal teaser'ları, tiyatro geçmişi. Fiyat yazan tek cevapta eski fiyat (30.000 TL). Ardından: Yusuf Enes İnce (3/3), Artxcut, Stüdyo V, Thoruz, MAD Production. Kaynak: fennixmedya.com, artxcut.com, madproduction.com.tr, studyo-v.com, yusufenesince.com, thoruz.com.
+
+**Google yapay zekâ modu (1'er deneme; bu kez cevaplarda yorum sayısı yazmadı)**
+
+- (2) Reels, aylık → yok. İsim vermiyor; Armut ve Bionluk'a yönlendiriyor.
+- (3) Kamera karşısında rahat değilim → yok. TalkStudio, Reels Uzmanım, İstanbul Stüdyo Kiralama.
+- (4) Fiyatlar → yok. IDIFO, DaVinci Medya, TalkStudio, Armut.
+- (5) Dikey video ajansı → yok. DMB Agency, Çekim Sepeti, Medyabox, Edvido listesi.
+- (6) Fennix Medya kimdir / fiyat → kişi ve hizmet doğru, **fiyat yanlış:** "Kamuya açık kaynaklarda standart bir fiyat listesi bulunmuyor", "sabit paket … yer almıyor" diyor (sitede 40.000 ₺ / 60.000 ₺ yazıyor; gece doğru veriyordu). "Fenix Media" benzerlik notu sürüyor.
+- (8) Aylık videograf → yok. Armut, Bionluk, Da Vinci Medya.
+- (9) Semih Hasanoğlu kimdir → **doğru kişi** (videograf, sinema eğitimi, tiyatro geçmişi; Hakkımda sayfasına ve Instagram'a yönlendiriyor).
+- (Sektör: tiyatro) → yok. Performax Production, BMA Film, Eren Öztürk Agency.
+
+**Okuma:** ChatGPT'de 6 kategori sorusunun 3'ünde geçtik; 14 Aralık'ta ve bu gece 4'tü. Aynı gün içinde iki soru 3'te 3'ten 3'te 0'a indiği için 3 denemelik sonuç tek başına eğilim sayılmaz; sektör sorusu da her ölçümde değişiyor. Üç ölçümün üçünde de geçtiğimiz kategori soruları kamera-çekingen (hep 3'te 3) ve fiyat (3, 1, 2). Yeni ve en güçlü sonuç tiyatro: diş kliniği ve koç sorularında 3'te 0'ken burada üç denemede de ilk sıradayız. ChatGPT'nin fiyatımızı yazdığı 11 cevabın 11'inde eski fiyat var; Google'da kategori sorularında yine 0. Günlükte ilk kez görülen siteler: kalfmedia.com, erbeon.com, 314agency.com, artxcut.com, madproduction.com.tr, studyo-v.com, thoruz.com, bionluk.com, davincimedya.com, dmb-agency.com, edvido.
