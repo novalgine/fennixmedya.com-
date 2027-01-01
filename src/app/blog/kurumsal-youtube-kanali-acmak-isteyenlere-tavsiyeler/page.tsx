@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -47,15 +47,9 @@ export default function BlogPost() {
 
         <LastUpdated date="2026-05-29" />
 
-        <TldrSummary
-          points={[
-            "YouTube dünyanın en büyük ikinci arama motoru — potansiyel müşterileriniz şu an orada sizi arıyor.",
-            "Şirket haberleri yerine, hedef kitlenizin gerçekten aradığı eğitici içerikler üretin.",
-            "Thumbnail ve başlık optimizasyonu, videonuzun tıklanma oranını (CTR) 3-5x artırabilir.",
-            "YouTube SEO ile anahtar kelime araştırması yaparak organik görünürlüğünüzü katlayın.",
-            "Tutarlılık ve sabır anahtardır — YouTube bir maraton, sprint değil.",
-          ]}
-        />
+        <ShortAnswer>
+          Şirket haberi yerine müşterinizin YouTube&apos;da aradığı soruları cevaplayan videolar yayınlayın ve yayın düzenini bozmayın. Videonun tıklanıp tıklanmayacağını en çok başlık ve kapak görseli belirler.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p>

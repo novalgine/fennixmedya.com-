@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,13 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-22" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Milyonlarca liralık mülkler, düşük kaliteli telefon videolarıyla değil; lifestyle odaklı, sinematik prodüksiyonlarla satılır.",
-            "Ev almak mantıksal değil, duygusal bir karardır. Videoda izleyiciye sadece m2 ölçüsü değil, o evde yaşayacağı 'hayat' hissettirilmelidir.",
-            "Kamera karşısına geçen gayrimenkul danışmanı, sadece portföyünü değil, 'kişisel güvenilirliğini' pazarlar ve sonraki satışlara zemin hazırlar."
-          ]}
-        />
+        <ShortAnswer>
+          Evin ölçüsünü değil, içindeki hayatı gösterin ve danışman olarak kameranın karşısına geçin. Alıcı evle birlikte size de güvenmek ister.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

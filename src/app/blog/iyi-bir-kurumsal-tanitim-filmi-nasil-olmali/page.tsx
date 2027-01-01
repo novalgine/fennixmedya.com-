@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -46,15 +46,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-29" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Kurumsal filmlerde fabrika görüntüleri yerine şirketin vizyonunu ve hikayesini anlatın.",
-            "İnsan odaklı sahneler, izleyicide duygusal bağ kurar — B2B'de bile karar veren insandır.",
-            "Profesyonel sinematografi ve color grading, markanızın premium algısını doğrudan yükseltir.",
-            "Tanıtım filmi bütçesi; süre, lokasyon sayısı ve post-prodüksiyon kapsamına göre şekillenir.",
-            "Rekabette öne çıkmak için 'neden biz' sorusuna görsel bir cevap verin.",
-          ]}
-        />
+        <ShortAnswer>
+          Binayı ve makineleri değil, işi yapan insanları ve bu işi neden yaptığınızı anlatın. Bütçeyi filmin süresi, mekân sayısı ve kurgu kapsamı belirler.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p>

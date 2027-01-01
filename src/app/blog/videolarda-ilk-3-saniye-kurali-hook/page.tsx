@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-14" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Sosyal medyada bir kullanıcının kaydırmasını (scroll) durdurmak için sadece 3 saniyeniz var. Buna 'Hook' (Kanca) denir.",
-            "Güçlü bir Hook sadece görsel değil; aynı zamanda sözel, işitsel ve psikolojik unsurlar barındırmalıdır.",
-            "'Merhaba ben...' diye başlayan girişler videonuzun anında geçilmesine neden olur; doğrudan değer önerisiyle başlayın.",
-            "Videonuzun izlenme süresini (retention) artırmak için sadece ilk 3 saniyede değil, her 8 saniyede bir mikro kancalar kullanmalısınız."
-          ]}
-        />
+        <ShortAnswer>
+          İlk 3 saniyede kendinizi tanıtmayın, izleyicinin derdini ya da cevabını söyleyin. &quot;Merhaba, ben&quot; diye başlayan video çoğu zaman o anda geçilir.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

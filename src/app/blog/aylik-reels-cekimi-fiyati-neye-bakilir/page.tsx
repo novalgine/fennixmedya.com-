@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import { packages, PRICES_CHECKED } from "@/data/pricing";
 
 /**
@@ -54,13 +54,9 @@ export default function BlogPost() {
           </div>
         </header>
 
-        <TldrSummary
-          points={[
-            "Aylık Reels tekliflerinde asıl fark rakamda değil, rakamın içinde: metin, çekim günü sayısı, sette yönlendirme, kurgu ve revizyon.",
-            `Benim fiyatım: aylık ${AYLIK.price}, ayda iki çekim günü ve sekiz video.`,
-            "Teklif alırken sormanız gereken on soru bu yazıda; cevabı yazılı olmayan her madde, sonradan ek ücret ya da tartışma demek.",
-          ]}
-        />
+        <ShortAnswer>
+          Rakama değil, içine ne girdiğine bakın: metin, çekim günü sayısı, sette yönlendirme, kurgu ve revizyon yazılı olmalı. Benim fiyatım aylık {AYLIK.price}: iki çekim günü, sekiz video.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80">
           <p className="lead font-medium text-foreground">

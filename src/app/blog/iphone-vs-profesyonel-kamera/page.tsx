@@ -2,6 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
+import ShortAnswer from "@/components/ShortAnswer";
 import { ArrowRight, Calendar, Clock, User } from "lucide-react";
 
 export const metadata = createBlogMetadata("iphone-vs-profesyonel-kamera");
@@ -24,10 +25,14 @@ export default function BlogPost2() {
           </div>
         </header>
 
+        <ShortAnswer>
+          Günlük paylaşımlar ve Stories için iPhone yeter. Tanıtım filmi, ürün çekimi ve ışığı az mekânlar için profesyonel kamera gerekir.
+        </ShortAnswer>
+
         <div className="prose prose-lg dark:prose-invert max-w-none">
 
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Bir müşterimiz geçtiğimiz ay şunu söyledi: &quot;iPhone 16 Pro Max aldım, 4K çekiyor. Profesyonel kameraya ne gerek var?&quot; Bu soruyu <strong>her hafta en az 3-4 kez duyuyoruz</strong>.
+            &quot;iPhone 16 Pro Max aldım, 4K çekiyor. Profesyonel kameraya ne gerek var?&quot; Haklı bir soru.
           </p>
 
           <p className="text-muted-foreground leading-relaxed">

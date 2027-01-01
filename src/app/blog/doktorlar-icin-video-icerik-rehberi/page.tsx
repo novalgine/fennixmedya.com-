@@ -2,6 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
+import ShortAnswer from "@/components/ShortAnswer";
 import { ArrowRight, Calendar, Clock, User } from "lucide-react";
 
 export const metadata = createBlogMetadata("doktorlar-icin-video-icerik-rehberi");
@@ -23,6 +24,10 @@ export default function BlogPost3() {
             <span className="flex items-center gap-1"><Clock className="w-4 h-4" /> 5-6 dk okuma</span>
           </div>
         </header>
+
+        <ShortAnswer>
+          Hastalarınızın size muayenede sorduğu soruları tek tek, kendi cümlelerinizle cevaplayın. Sonuç garantisi vermeyin, kampanya dili kullanmayın, yazılı izni olmadan hasta göstermeyin.
+        </ShortAnswer>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-lg text-muted-foreground leading-relaxed font-medium">

@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 
 export const metadata = createBlogMetadata("sirketler-icin-video-pazarlama-stratejisi-2026");
@@ -28,14 +28,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-29" />
         </header>
 
-        <TldrSummary
-          points={[
-            "2026'da video pazarlama artık lüks değil, zorunluluk — insanlar internette vakitlerinin giderek daha büyük kısmını video izleyerek geçiriyor.",
-            "Kısa form içerikler (Reels, Shorts, TikTok) farkındalık aşamasında, uzun form içerikler (YouTube, webinar) dönüşüm aşamasında kullanılmalı.",
-            "ROI ölçümlemesi sadece izlenme sayısıyla değil; CPL, CPA ve müşteri yaşam boyu değeri (LTV) ile yapılmalı.",
-            "Her platformun kendine özgü format kuralları var — aynı videoyu her yere yüklemek en büyük hatalardan biri."
-          ]}
-        />
+        <ShortAnswer>
+          Kısa videolarla tanının, uzun videolarla anlatın, sonucu izlenmeyle değil gelen müşteriyle ölçün. Aynı videoyu her platforma olduğu gibi yüklemeyin.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

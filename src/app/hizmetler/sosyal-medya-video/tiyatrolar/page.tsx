@@ -152,7 +152,11 @@ export default function TiyatrolarPage() {
             <Link href="/fiyatlar" className="text-primary hover:underline">
               fiyatlar sayfasında
             </Link>
-            .
+            . Takvimi kurarken{" "}
+            <Link href="/blog/tiyatro-oyunu-teaser-ne-zaman-cekilmeli" className="text-primary hover:underline">
+              teaser ne zaman çekilmeli
+            </Link>{" "}
+            yazısına bakın.
           </>
         }
       />

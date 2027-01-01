@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -46,15 +46,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-29" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Prompter, doğru kullanıldığında doğal ve profesyonel konuşmanın en büyük destekçisidir.",
-            "Beden dili ve el hareketleri, söyledikleriniz kadar — hatta daha fazla — mesaj taşır.",
-            "Nefes teknikleri ve ses kontrolü, kamera önünde otorite kurmanın temelidir.",
-            "Çekim günü öncesi hazırlık ritüelleri, gerginliği belirgin biçimde azaltır.",
-            "Mükemmeliyetçiliği bırakın — samimiyet, kusursuz sunumdan her zaman daha etkilidir.",
-          ]}
-        />
+        <ShortAnswer>
+          Çekimden önce 10-15 dakika sohbet edin, nefesinizi yavaşlatın ve kusursuz olmaya çalışmayın. Kamera önünde rahatlık doğuştan gelmez, çalışarak kazanılır.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p>

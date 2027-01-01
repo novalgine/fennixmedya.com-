@@ -3,7 +3,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import { ArrowRight, Calendar, Clock, User } from "lucide-react";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import EditorNote from "@/components/blog/EditorNote";
 
 export const metadata = createBlogMetadata("sosyal-medya-videosu-nasil-planlanir");
@@ -28,16 +28,9 @@ export default function BlogPost1() {
           </div>
         </header>
 
-        <TldrSummary
-          points={[
-            "Her videonun bir hedefi olmalı: farkındalık, etkileşim veya dönüşüm.",
-            "Platform seçimi format, süre ve ton belirler — tek bir video her yere uymaz.",
-            "Senaryo yazımı, çekim öncesi en kritik adımdır — doğaçlama profesyonel değildir.",
-            "Hook stratejisi, videonuzun izlenip izlenmeyeceğini ilk 3 saniyede belirler.",
-            "Batch production ile haftada 1 gün çekim yaparak aylık içerik ihtiyacınızı karşılayabilirsiniz.",
-            "Performans analizi yapmadan içerik üretmek, karanlıkta ok atmaktır.",
-          ]}
-        />
+        <ShortAnswer>
+          Önce videonun amacını ve platformunu seçin, sonra metni yazın ve çekimleri tek güne toplayın. Yayından sonra sonuçlara bakın, sonraki ayı ona göre planlayın.
+        </ShortAnswer>
 
         {/* Content */}
         <div className="prose prose-lg dark:prose-invert max-w-none">

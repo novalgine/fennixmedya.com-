@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 
 /**
  * Dert odaklı yazıların ilki (2 Ocak 2027). Kısa cümle, her paragraf bir sonrakini okutur.
@@ -41,13 +41,9 @@ export default function BlogPost() {
           </div>
         </header>
 
-        <TldrSummary
-          points={[
-            "Video konusu bulmanın en kısa yolu, müşterilerinizin size son bir ayda sorduğu sorulara bakmak.",
-            "İlk sekiz video: en çok sorulan soru, müşterinin çekindiği şey, sık yapılan hata, işin görünmeyen kısmı, nasıl başladığınız, fiyatı ne değiştirir, kimin size ihtiyacı yok, ilk ziyaret nasıl geçer.",
-            "Her video tek soruya cevap versin: soruyu söyleyin, cevabı verin, sonra nedenini anlatın.",
-          ]}
-        />
+        <ShortAnswer>
+          Müşterilerinizin son bir ayda size sorduğu soruları yazın, her soru bir video olsun. Videoda önce soruyu söyleyin, hemen cevabı verin, sonra nedenini anlatın.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80">
           <p className="lead font-medium text-foreground">

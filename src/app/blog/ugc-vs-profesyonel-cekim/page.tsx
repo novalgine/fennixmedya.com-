@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-26" />
         </header>
 
-        <TldrSummary
-          points={[
-            "UGC (User Generated Content), markanın değil kullanıcıların ürettiği doğal içeriklerdir ve özellikle B2C ürünlerinde yüksek güven sağlar.",
-            "Profesyonel çekim ise markanın premium algısını, otoritesini ve güvenilirliğini inşa eden yüksek kaliteli prodüksiyonlardır.",
-            "Hangi yöntemin seçileceği, ürününüzün fiyatına (High-Ticket vs Low-Ticket) ve huninin (funnel) hangi aşamasında olduğunuza bağlıdır.",
-            "2026'nın en başarılı stratejisi 'Hibrit Model'dir: Reklamlarda UGC ile dikkat çekmek, web sitesinde profesyonel video ile satışı kapatmak."
-          ]}
-        />
+        <ShortAnswer>
+          Uygun fiyatlı, hızlı karar verilen ürünlerde kullanıcı videosu (UGC); pahalı ve güven isteyen işlerde profesyonel çekim. İkisi birlikte de çalışır: reklamda kullanıcı videosu, sitede profesyonel video.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

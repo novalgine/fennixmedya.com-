@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-29" />
         </header>
 
-        <TldrSummary
-          points={[
-            "2026 algoritmaları izlenme süresi, tamamlama oranı ve paylaşma metriklerini beğeniden çok daha fazla önemsiyor.",
-            "İlk 3 saniyedeki 'hook' (kanca) videonuzun keşfete düşüp düşmeyeceğini belirleyen en kritik faktör.",
-            "Orijinal ses ve yüze konuşma formatları, trend müzikli içeriklere göre izleyiciyi daha uzun tutuyor.",
-            "Hashtag stratejisi 2026'da tamamen değişti: Mikro-niş etiketler, genel etiketlerden daha işe yarıyor."
-          ]}
-        />
+        <ShortAnswer>
+          Beğeniden çok, videonun sonuna kadar izlenmesi ve paylaşılması önemli. Bu yüzden iyi bir ilk 3 saniye ve konuşan bir yüz, popüler müzikten daha çok iş görür.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

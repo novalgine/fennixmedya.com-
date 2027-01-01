@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 
 export const metadata = createBlogMetadata("saglik-turizminde-video-kullanimi");
@@ -28,13 +28,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-24" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Yurtdışından gelen hastalar için en büyük bariyer güvensizliktir; video bu bariyeri saniyeler içinde yıkar.",
-            "Doktorun İngilizce veya altyazılı olarak kamera karşısına geçip prosedürleri anlatması, dönüşüm (satış) oranlarını organik olarak artırır.",
-            "Sadece ameliyat görüntüleri değil, hastanın uçaktan inişinden VIP transferine kadar olan 'hasta yolculuğu (patient journey)' belgesel tadında sunulmalıdır."
-          ]}
-        />
+        <ShortAnswer>
+          Hekim, hastanın sorularını onun dilinde ya da altyazıyla kamera karşısında cevaplasın. Yurt dışından gelecek kişi önce kime geleceğini, sonra yolculuğun nasıl geçeceğini görmek ister.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

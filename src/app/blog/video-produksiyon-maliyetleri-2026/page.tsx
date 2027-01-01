@@ -4,9 +4,13 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
+import { packages } from "@/data/pricing";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
+
+// Fiyat tek kaynaktan: data/pricing.ts
+const AYLIK = packages.find((p) => p.id === "aylik")!;
 
 export const metadata = createBlogMetadata("video-produksiyon-maliyetleri-2026");
 
@@ -29,14 +33,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-08-18" />
         </header>
 
-        <TldrSummary
-          points={[
-            "2026'da profesyonel bir sosyal medya video paketinin ortalama maliyeti aylık 15.000–50.000 TL arasında değişiyor; kurumsal tanıtım filmleri ise 75.000 TL'den başlıyor.",
-            "Maliyet, çekim günü sayısı, ekip büyüklüğü, lokasyon, post-prodüksiyon karmaşıklığı ve telif haklı müzik/görseller gibi faktörlere göre şekilleniyor.",
-            "En yaygın hata, sadece çekim maliyetine odaklanıp kurgu, renk düzeltme, ses tasarımı ve strateji gibi post-prodüksiyon giderlerini hesaba katmamaktır.",
-            "Videonun maliyetini, kaç ay ve kaç yerde kullanılacağına bölerek düşünün — iyi çekilmiş bir video uzun süre iş görür."
-          ]}
-        />
+        <ShortAnswer>
+          Aylık sosyal medya paketleri 15.000-50.000 TL arasında, kurumsal tanıtım filmleri 75.000 TL&apos;den başlıyor. Benim aylık fiyatım {AYLIK.price}: iki çekim günü, sekiz video.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

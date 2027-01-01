@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-06-18" />
         </header>
 
-        <TldrSummary
-          points={[
-            "LinkedIn, 2026'da B2B video içerik için en yüksek dönüşüm oranına sahip platform — video paylaşımları metin paylaşımlarından daha fazla etkileşim alıyor.",
-            "LinkedIn algoritması 'dwell time' (izlenme süresi) ve 'meaningful comments' (nitelikli yorumlar) metriklerini önceliklendiriyor; bu nedenle düşünce liderliği videoları en etkili format.",
-            "En iyi performans gösteren LinkedIn videoları 60-120 saniye aralığında, alt yazılı ve kare (1:1) formatta — çünkü kullanıcılar ofiste çoğunlukla sessiz izliyor.",
-            "CEO ve üst düzey yöneticilerin kişisel hesaplarından paylaşılan videolar, şirket sayfasından paylaşılanlara göre çok daha fazla erişim elde ediyor."
-          ]}
-        />
+        <ShortAnswer>
+          Yöneticinin kendi hesabından, 60-120 saniyelik ve altyazılı videolar paylaşın. LinkedIn&apos;e ofiste girenlerin çoğu sesi kapalı izler.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

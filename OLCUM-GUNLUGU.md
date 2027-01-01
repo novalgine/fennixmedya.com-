@@ -290,3 +290,4 @@ Bugünün ikinci ölçümü: gece elle yapılan ölçümden (yukarıda) birkaç 
 - **Yandex Webmaster:** site eklendi, doğrulama dosyası ve etiketi 2 Ocak 2027'de kondu (`public/yandex_f10b278875d403b2.html`, silinmez).
 - **Yandex:** sahiplik doğrulandı, site haritasını Semih ekledi (2 Ocak 2027). Birkaç gün sonra kaç sayfanın alındığına bakılacak.
 - **Dış bağlantı:** müşterilerden link istenmeyecek (karar: Semih). Yol: kendi profilleri ve kendi içeriği.
+- **Blog (2 Ocak):** 20 eski yazının hepsi artık bir iki cümlelik "Kısa cevap" ile açılıyor (18'inde "Hızlı Özet (TL;DR)" kutusu vardı), kutulardaki kaynaksız oranlar çıktı. Yeni yazı: `/blog/tiyatro-oyunu-teaser-ne-zaman-cekilmeli`. Şubat ölçümünde tiyatro sorusunda bu yazının kaynak gösterilip gösterilmediğine bakılacak.

@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-06-18" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Ürün sayfasındaki video, müşterinin elle dokunamadığı ürünü görmesinin en yakın yolu; fotoğrafın anlatamadığı boyutu, dokuyu ve kullanımı gösterir.",
-            "En etkili e-ticaret video formatları: 360° ürün dönüşü, 'unboxing' deneyimi, kullanım demonstrasyonu ve müşteri referans videoları.",
-            "Videolu ürün sayfaları, kullanıcıların sayfada kalma süresini 2.6 kat artırıyor — bu hem SEO sıralamasını hem de satın alma kararını doğrudan etkiliyor.",
-            "Shoppable video (alışveriş yapılabilir video) 2026'da e-ticaretin en hızlı büyüyen trendi — TikTok Shop ve Instagram Shopping entegrasyonlarıyla izleyiciler videonun içinden direkt satın alabiliyor."
-          ]}
-        />
+        <ShortAnswer>
+          İşe yarayan dört video var: ürünü her yanından gösteren, kutudan çıkışını gösteren, kullanımını gösteren ve müşterinin anlattığı. Video, fotoğrafın veremediği boyutu ve dokuyu gösterir.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

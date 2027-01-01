@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-08-18" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Tek bir 45-60 dakikalık podcast veya röportaj çekiminden, 30+ ayrı içerik parçası üretilebilir: kısa videolar, blog yazıları, sosyal medya görselleri ve podcast bölümleri.",
-            "Bu stratejinin adı 'Content Repurposing' (içerik yeniden kullanımı) ve 2026'da en verimli içerik üretim modelidir — tek çekimden çok sayıda içerik çıktığı için birim içerik maliyeti düşer.",
-            "İş akışı: Uzun form çekim → Ana video (YouTube) → 5-8 kısa klip (Reels/TikTok/Shorts) → Ses dosyası (Podcast) → Blog yazısı (SEO) → Alıntı görselleri (LinkedIn/Twitter).",
-            "Ben de benzer bir düzenle çalışıyorum: ayda iki çekim günü, aylık 8 video — kurguya ertesi gün başlarım, videoları bittikçe teslim ederim."
-          ]}
-        />
+        <ShortAnswer>
+          45-60 dakikalık tek bir konuşma çekin, sonra parçalara ayırın: uzun video, 5-8 kısa video, ses kaydı ve blog yazısı. Bir çekimden bir aylık paylaşım çıkar.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

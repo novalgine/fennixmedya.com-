@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,14 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-08-18" />
         </header>
 
-        <TldrSummary
-          points={[
-            "Yapay zeka video araçları (Sora, Runway, Kling) 2026'da inanılmaz hıza ulaştı ancak marka güvenilirliği, duygusal hikaye anlatımı ve otantik insan bağlantısı gerektiren içeriklerde profesyonel prodüksiyon hâlâ vazgeçilmez.",
-            "AI araçları, konsept görselleştirme, storyboard oluşturma ve B-roll üretiminde yardımcı araç olarak kullanıldığında prodüksiyon sürecini hızlandırabiliyor.",
-            "AI tarafından üretildiği belli olan içerik güven sorunu yaratabiliyor — özellikle B2B ve sağlık gibi güvenin her şey olduğu sektörlerde.",
-            "En akıllı strateji 'ya/ya da' değil, 'hem/hem de' yaklaşımıdır: AI araçlarını prodüksiyon iş akışınıza entegre ederek verimliliği artırırken, final çıktıda insan dokunuşunu koruyun."
-          ]}
-        />
+        <ShortAnswer>
+          İkisi birlikte. Yapay zekâ fikir, taslak ve ara görüntüde vakit kazandırır; güven isteyen videoda gerçek insan ve gerçek çekim gerekir.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">

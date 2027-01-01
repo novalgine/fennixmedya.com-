@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import { createBlogMetadata } from "@/data/blog-posts";
 import WizardCta from "@/components/WizardCta";
-import TldrSummary from "@/components/TldrSummary";
+import ShortAnswer from "@/components/ShortAnswer";
 import LastUpdated from "@/components/LastUpdated";
 import EditorNote from "@/components/blog/EditorNote";
 
@@ -29,13 +29,9 @@ export default function BlogPost() {
           <LastUpdated date="2026-05-16" />
         </header>
 
-        <TldrSummary
-          points={[
-            "High-ticket satışlar, tek bir reklamla değil, aşamalı güven inşa eden bir 'Video Funnel' mimarisi ile gerçekleşir.",
-            "Soğuk kitleye kısa 'Hook' videoları (TOFU), siteye gelene uzun satış mektubu (MOFU) ve kararsızlara referans videoları (BOFU) gösterilir.",
-            "Profesyonel kurgulanmış bir Video Funnel, 7/24 çalışan mükemmel bir satış temsilcisi gibi itirazları kırar ve otorite sağlar."
-          ]}
-        />
+        <ShortAnswer>
+          Yüksek fiyatlı bir iş tek reklamla satılmaz, adım adım güvenle satılır. Önce kısa bir tanışma videosu, sonra işi ayrıntısıyla anlatan uzun video, en son müşteri yorumları.
+        </ShortAnswer>
 
         <div className="prose prose-invert prose-lg max-w-none prose-headings:font-body prose-headings:font-bold prose-a:text-primary hover:prose-a:text-primary/80 prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-p:text-muted-foreground prose-li:text-muted-foreground">
           <p className="lead font-medium text-foreground">
