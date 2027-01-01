@@ -22,6 +22,12 @@ const nextConfig: NextConfig = {
         destination: "/hizmetler/sosyal-medya-video",
         permanent: true,
       },
+      // Başlık "Koçum," diye açılıyordu, yanlış okunuyordu; adres de değişti (2027-01-02)
+      {
+        source: "/blog/kocum-instagramda-ne-paylasmaliyim",
+        destination: "/blog/kocluk-yapiyorum-instagramda-ne-paylasmaliyim",
+        permanent: true,
+      },
     ];
   },
   async headers() {

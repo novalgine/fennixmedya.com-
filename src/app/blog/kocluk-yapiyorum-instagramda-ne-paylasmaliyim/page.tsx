@@ -10,8 +10,8 @@ import ShortAnswer from "@/components/ShortAnswer";
  * Dert odaklı üçüncü yazı (2 Ocak 2027). Konu planı bir öneridir, istatistik değil.
  * Adı geçen müşteriler koçlar sayfasında zaten yazanlardır; sonuç ya da danışan hikâyesi uydurulmaz.
  */
-const SLUG = "kocum-instagramda-ne-paylasmaliyim";
-const TITLE = "Koçum, Instagram'da Ne Paylaşmalıyım? Bir Aylık Video Planı";
+const SLUG = "kocluk-yapiyorum-instagramda-ne-paylasmaliyim";
+const TITLE = "Koçluk Yapıyorum, Instagram'da Ne Paylaşmalıyım? 8 Video Fikri";
 
 export const metadata = createBlogMetadata(SLUG);
 
