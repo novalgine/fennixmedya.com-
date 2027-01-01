@@ -18,6 +18,7 @@ const bigShoulders = Big_Shoulders({
 });
 
 export const metadata: Metadata = {
+  verification: { yandex: "f10b278875d403b2" },
   metadataBase: new URL("https://fennixmedya.com"),
   title: {
     default: "Semih Hasanoğlu · Fennix Medya | İstanbul'da Reels Çekimi",

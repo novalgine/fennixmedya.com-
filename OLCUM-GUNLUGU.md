@@ -287,3 +287,4 @@ Bugünün ikinci ölçümü: gece elle yapılan ölçümden (yukarıda) birkaç 
 - **Sosyal medya video sayfası:** 1.771 kelimeden 1.444'e; tekrar eden sorular birleşti, bilgi eksilmedi.
 - **Yeni yazı:** `/blog/videoda-ne-anlatacagim`.
 - **Site haritası:** sayfa olmayan `/apple-icon` çıkarıldı.
+- **Yandex Webmaster:** site eklendi, doğrulama dosyası ve etiketi 2 Ocak 2027'de kondu (`public/yandex_f10b278875d403b2.html`, silinmez).
