@@ -288,3 +288,5 @@ Bugünün ikinci ölçümü: gece elle yapılan ölçümden (yukarıda) birkaç 
 - **Yeni yazı:** `/blog/videoda-ne-anlatacagim`.
 - **Site haritası:** sayfa olmayan `/apple-icon` çıkarıldı.
 - **Yandex Webmaster:** site eklendi, doğrulama dosyası ve etiketi 2 Ocak 2027'de kondu (`public/yandex_f10b278875d403b2.html`, silinmez).
+- **Yandex:** sahiplik doğrulandı, site haritasını Semih ekledi (2 Ocak 2027). Birkaç gün sonra kaç sayfanın alındığına bakılacak.
+- **Dış bağlantı:** müşterilerden link istenmeyecek (karar: Semih). Yol: kendi profilleri ve kendi içeriği.
